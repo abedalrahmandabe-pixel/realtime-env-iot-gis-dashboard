@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>King Abdullah Garden Advanced GIS Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+    
+    <!-- Marker Cluster CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Leaflet Draw -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css" />
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    
+    <!-- Marker Cluster JS -->
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    
+    <!-- Leaflet Draw JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js"></script>
+</head>
+<body class="d-flex flex-column" style="height: 100vh; overflow: hidden;">
+    <!-- Top Toolbar -->
+    <div id="toolbar" class="flex-shrink-0">
+        <div id="toolbar-title">
+            <span style="font-size: 16px;">🌐</span>
+            <span class="main-title">King Abdullah Garden GIS Dashboard</span>
+            <span class="engineer-name">Eng: Abedalrahman Dabe</span>
+            <span id="connection-status" class="connection-indicator">● Online</span>
+        </div>
+        
+        <!-- Left Section: Search -->
+        <div id="left-tools" class="d-flex align-items-center flex-wrap">
+            <button class="toolbar-btn d-md-none me-2" onclick="toggleLayerPanel()" title="Toggle Layers">☰</button>
+            <div id="search-container" class="d-flex align-items-center">
+                <input type="text" id="search-input" placeholder="Search features..." class="form-control">
+                <button class="toolbar-btn" onclick="runSearch()" title="Search">🔍</button>
+                <button class="toolbar-btn" onclick="clearSearch()" title="Clear">✕</button>
+                <button class="toolbar-btn d-none d-md-inline-flex" onclick="openAdvancedSearch()" title="Advanced Search">⚡</button>
+            </div>
+        </div>
+        
+        <!-- Center Section: Controls & Presets -->
+        <div id="center-tools" class="d-flex align-items-center flex-wrap justify-content-center">
+            <div class="toggle-container">
+                <span class="toggle-label">Cluster</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="cluster-toggle" onchange="toggleClustering()" checked>
+                    <span class="toggle-slider"></span>
+                </label>
+            </div>
+            
+            <div class="toggle-container">
+                <span class="toggle-label">Dark</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="dark-toggle" onchange="toggleDarkMode()">
+                    <span class="toggle-slider"></span>
+                </label>
+            </div>
+
+            <!-- Map Theme Presets (replacing dropdown) -->
+            <div class="theme-presets-container">
+                <button class="theme-preset-btn" onclick="changeMapTheme('street')" title="Street Map">🗺️</button>
+                <button class="theme-preset-btn" onclick="changeMapTheme('satellite')" title="Satellite">🛰️</button>
+                <button class="theme-preset-btn" onclick="changeMapTheme('terrain')" title="Terrain">🏔️</button>
+                <button class="theme-preset-btn" onclick="changeMapTheme('dark')" title="Dark Theme">🌙</button>
+            </div>
+        </div>
+        
+        <!-- Right Section: Action Buttons -->
+        <div id="right-tools" class="d-flex align-items-center flex-wrap">
+            <button class="toolbar-btn d-md-none me-2" onclick="toggleSidebar()" title="Toggle Sidebar">📊</button>
+            <div class="action-buttons d-flex align-items-center flex-wrap">
+                <button class="toolbar-btn" onclick="showStatsPanel()" title="Statistics">
+                    📊 <span class="d-none d-md-inline">Stats</span>
+                </button>
+                <button class="toolbar-btn" onclick="showAttributeTablePanel()" title="Attributes">
+                    📋 <span class="d-none d-md-inline">Attributes</span>
+                </button>
+                <button class="toolbar-btn" onclick="toggleDrawingTools()" title="Drawing Tools">
+                    ✏️ <span class="d-none d-md-inline">Draw</span>
+                </button>
+                <button class="toolbar-btn d-none d-md-inline-flex" onclick="showExportPanel()" title="Export">
+                    📤 Export
+                </button>
+                <button class="toolbar-btn d-none d-md-inline-flex" onclick="zoomToAll()" title="Zoom to All">
+                    🔍 Zoom All
+                </button>
+                <button class="toolbar-btn d-none d-md-inline-flex" onclick="showAllLayers()" title="Show All Layers">
+                    👁️ Show All
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="d-flex flex-grow-1" style="margin-top: 88px; overflow: hidden;">
+        <!-- Layer Panel (Left) - Reorganized -->
+        <div id="layer-panel" class="flex-shrink-0">
+        <h3>📋 Dashboard Controls</h3>
+        
+        <!-- Data Layers Section -->
+        <div class="panel-section">
+            <div class="section-title">🗺️ Data Layers</div>
+            
+            <div class="layer-group">
+                <div class="group-title">🌱 Vegetation</div>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="chk-trees" onchange="toggleLayer('trees')" checked>
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">Trees</span>
+                    <span class="layer-count" id="count-trees">0</span>
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="chk-grass" onchange="toggleLayer('grass')" checked>
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">Grass Areas</span>
+                    <span class="layer-count" id="count-grass">0</span>
+                </label>
+            </div>
+
+            <div class="layer-group">
+                <div class="group-title">🏗️ Infrastructure</div>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="chk-buildings" onchange="toggleLayer('buildings')" checked>
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">Buildings</span>
+                    <span class="layer-count" id="count-buildings">0</span>
+                </label>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="chk-sprinklers" onchange="toggleLayer('sprinklers')" checked>
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">Sprinklers</span>
+                    <span class="layer-count" id="count-sprinklers">0</span>
+                </label>
+            </div>
+
+            <div class="layer-group">
+                <div class="group-title">🌱 Sensors</div>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="chk-sensors" onchange="toggleLayer('sensors')" checked>
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">Soil Moisture Sensors</span>
+                    <span class="layer-count" id="count-sensors">0</span>
+                </label>
+            </div>
+
+            <div class="layer-group">
+                <div class="group-title">💡 Infrastructure</div>
+                <label class="checkbox-container">
+                    <input type="checkbox" id="chk-lights" onchange="toggleLayer('lights')" checked>
+                    <span class="checkbox-custom"></span>
+                    <span class="checkbox-label">Lights</span>
+                    <span class="layer-count" id="count-lights">0</span>
+                </label>
+            </div>
+        </div>
+        
+        <!-- Analysis Tools Section -->
+        <div class="panel-section">
+            <div class="section-title">🔧 Analysis Tools</div>
+            <div class="analysis-tools">
+                <button class="analysis-btn" onclick="toggleMeasureTool()">
+                    📏 Measure
+                </button>
+                <button class="analysis-btn" onclick="toggleBufferTool()">
+                    ⭕ Buffer
+                </button>
+                <button class="analysis-btn" onclick="showStatsPanel()">
+                    📊 Statistics
+                </button>
+                <button class="analysis-btn" onclick="showAttributeTablePanel()">
+                    📋 Table
+                </button>
+            </div>
+        </div>
+        
+        <!-- Live Data Controls -->
+        <div class="panel-section">
+            <div class="section-title">⚡ Live Data</div>
+            <div class="live-data-controls">
+                <button class="refresh-btn-large" onclick="refreshAllData()">
+                    🔄 Refresh All Data
+                </button>
+                <button class="refresh-btn-large" onclick="toggleLiveUpdates()">
+                    ⏯️ <span id="live-update-label">Start Live Updates</span>
+                </button>
+                <div style="display: flex; gap: 8px; margin-top: 10px;">
+                    <label class="checkbox-container" style="flex: 1;">
+                        <input type="checkbox" id="chk-sensor-panel" onchange="toggleSensorPanel()" checked>
+                        <span class="checkbox-custom"></span>
+                        <span class="checkbox-label">Sensor Panel</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Time Controls -->
+        <div class="panel-section">
+            <div class="section-title">⏱️ Time Controls</div>
+            <div class="time-controls">
+                <input type="range" id="time-slider" min="0" max="100" value="50" class="time-slider" 
+                       oninput="updateTimeLabel(this.value)" 
+                       onchange="applyTimeFilter(this.value)">
+                <div class="time-labels">
+                    <span>Past</span>
+                    <span id="current-time-label">Now</span>
+                    <span>Future</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Layer Presets -->
+        <div class="panel-section">
+            <div class="section-title">💾 Layer Presets</div>
+            <div class="preset-buttons">
+                <button class="preset-btn" onclick="applyPreset('daytime')">🌅 Daytime</button>
+                <button class="preset-btn" onclick="applyPreset('night')">🌃 Night</button>
+                <button class="preset-btn" onclick="applyPreset('maintenance')">🛠️ Maintenance</button>
+                <button class="preset-btn" onclick="saveCurrentPreset()">💾 Save</button>
+            </div>
+        </div>
+    </div>
+
+        <!-- Map Container -->
+        <div id="map" class="flex-grow-1"></div>
+
+        <!-- Sidebar (Right Panel) - Sensor Status -->
+        <div id="sidebar" class="flex-shrink-0">
+        <h2>
+            🌱 Soil Moisture Sensors
+            <span style="font-size: 12px; font-weight: normal;" id="sensors-count">(0 sensors)</span>
+        </h2>
+        
+        <div id="sensor-controls">
+            <button class="refresh-btn" onclick="refreshSensorData()">
+                🔄 Refresh
+            </button>
+            <label class="auto-refresh-container">
+                <input type="checkbox" id="auto-refresh-toggle" onchange="toggleAutoRefresh()">
+                Auto (30s)
+            </label>
+        </div>
+        
+        <!-- Sensor Statistics -->
+        <div class="stats-summary">
+            <div class="stat-item">
+                <span class="stat-label">TOTAL</span>
+                <span class="stat-value" id="stat-total-sensors">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">AVG MOISTURE</span>
+                <span class="stat-value" id="stat-avg-moisture">0%</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">LOW</span>
+                <span class="stat-value" id="stat-low-moisture">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">GOOD</span>
+                <span class="stat-value" id="stat-good-moisture">0</span>
+            </div>
+        </div>
+        
+        <!-- Sensor Status Legend -->
+        <div class="sensor-legend">
+            <div class="legend-item">
+                <span class="legend-color" style="background: #ef4444;"></span>
+                <span>Low (&lt;30%)</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #10b981;"></span>
+                <span>Good (30-70%)</span>
+            </div>
+            <div class="legend-item">
+                <span class="legend-color" style="background: #f59e0b;"></span>
+                <span>High (&gt;70%)</span>
+            </div>
+        </div>
+        
+        <ul id="sensors-list"></ul>
+        
+        <div class="update-time" id="last-update">
+            Last updated: <span id="update-time">Never</span>
+        </div>
+    </div>
+    </div>
+
+    <!-- Statistics Dashboard -->
+    <div id="stats-panel" class="floating-panel">
+        <div class="panel-header">
+            <h3>📊 Statistics Dashboard</h3>
+            <button class="panel-close" onclick="closeStatsPanel()">✕</button>
+        </div>
+        <div class="panel-content">
+            <div class="chart-container">
+                <canvas id="sensor-moisture-chart"></canvas>
+            </div>
+            <div class="chart-container">
+                <canvas id="feature-distribution-chart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <!-- Attribute Table Drawer -->
+    <div id="attr-drawer" class="position-fixed">
+        <div id="attr-header">
+            <span id="attr-title">📋 Attribute Table</span>
+            <div class="attr-header-controls">
+                <button class="attr-btn" onclick="prevPage()" title="Previous Page">◀</button>
+                <span id="attr-page-info">Page 1/1</span>
+                <button class="attr-btn" onclick="nextPage()" title="Next Page">▶</button>
+                <button id="attr-close" onclick="closeAttributeTablePanel()">✕</button>
+            </div>
+        </div>
+        <div id="attr-controls">
+            <select id="attr-layer-select" onchange="populateAttributeTable()">
+                <option value="">Select a layer...</option>
+                <option value="trees">Trees</option>
+                <option value="grass">Grass</option>
+                <option value="sprinklers">Sprinklers</option>
+                <option value="sensors">Soil Moisture Sensors</option>
+                <option value="buildings">Buildings</option>
+            </select>
+            <input type="text" id="attr-search" placeholder="Search in table..." onkeyup="searchTable()">
+            <button class="refresh-btn" onclick="downloadAttributeCSV()">
+                📥 Export CSV
+            </button>
+        </div>
+        <div id="attr-table-container">
+            <div id="attr-table-wrapper">
+                <table id="attr-table">
+                    <thead id="attr-table-head"></thead>
+                    <tbody id="attr-table-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <!-- Drawing Tools Panel -->
+    <div id="drawing-tools" class="floating-panel position-fixed">
+        <div class="panel-header">
+            <h3>✏️ Drawing Tools</h3>
+            <button class="panel-close" onclick="closeDrawingTools()">✕</button>
+        </div>
+        <div class="panel-content">
+            <div class="drawing-controls">
+                <button class="analysis-btn" onclick="startDrawing('rectangle')">
+                    ▭ Rectangle
+                </button>
+                <button class="analysis-btn" onclick="startDrawing('polygon')">
+                    ⬢ Polygon
+                </button>
+                <button class="analysis-btn" onclick="startDrawing('circle')">
+                    ⭕ Circle
+                </button>
+                <button class="analysis-btn" onclick="startDrawing('line')">
+                    📏 Line
+                </button>
+                <button class="analysis-btn" onclick="clearDrawings()">
+                    🗑️ Clear
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sensor Status Panel -->
+    <div id="sensor-status-panel" class="sensor-status-panel position-fixed" style="display: none;">
+        <div class="sensor-status-header">
+            <span>🌱 Sensor Status</span>
+            <button onclick="document.getElementById('sensor-status-panel').style.display='none'" style="background: none; border: none; color: var(--text-secondary); cursor: pointer; font-size: 16px;">✕</button>
+        </div>
+        <div id="sensor-stats-content">
+            <div class="sensor-stat-item">
+                <span class="sensor-stat-label">Total Sensors:</span>
+                <span class="sensor-stat-value" id="stat-total-sensors">0</span>
+            </div>
+            <div class="sensor-stat-item">
+                <span class="sensor-stat-label">Avg Moisture:</span>
+                <span class="sensor-stat-value" id="stat-avg-moisture">0%</span>
+            </div>
+            <div class="sensor-stat-item">
+                <span class="sensor-stat-label">Low Moisture:</span>
+                <span class="sensor-stat-value" id="stat-low-moisture">0</span>
+            </div>
+            <div class="sensor-stat-item">
+                <span class="sensor-stat-label">Avg Battery:</span>
+                <span class="sensor-stat-value" id="stat-avg-battery">0%</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Fixed Alert System -->
+    <div id="alert-system" class="position-fixed">
+        <div class="alert-header" onclick="toggleAlertsPanel()">
+            <h4>⚠️ Alerts & Notifications</h4>
+            <button class="alert-toggle" id="alert-toggle">▼</button>
+        </div>
+        <div class="alert-content" id="alert-content">
+            <div class="alert-item">
+                <span class="alert-icon">✅</span>
+                <span class="alert-message">System ready. No active alerts.</span>
+                <span class="alert-time">Just now</span>
+                <button class="alert-close" onclick="this.parentElement.remove()">✕</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Screen -->
+    <div class="loading position-fixed" id="loading">
+        <div class="loading-content">
+            <div class="spinner"></div>
+            <div class="loading-text">Loading GIS Dashboard...</div>
+            <div class="loading-progress">
+                <div class="progress-bar" id="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+    
+    <!-- Main Application Script -->
+    <script src="app.js"></script>
+</body>
+</html>

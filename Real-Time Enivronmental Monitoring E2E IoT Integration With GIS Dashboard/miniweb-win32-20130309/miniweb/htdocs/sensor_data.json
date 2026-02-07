@@ -1,0 +1,6414 @@
+{
+  "timestamp": "2026-02-07T14:33:54.535601",
+  "sensors": [
+    {
+      "sensor_id": 1,
+      "sensor_name": "Sensor 1",
+      "timestamp": "2026-02-07T14:33:54.515633",
+      "moisture": 67.47,
+      "temperature": 33.37,
+      "humidity": 55.81,
+      "battery": 91.3,
+      "location": {
+        "lat": 24.669496507000076,
+        "lon": 46.73609112200006
+      }
+    },
+    {
+      "sensor_id": 2,
+      "sensor_name": "Sensor 2",
+      "timestamp": "2026-02-07T14:33:54.515633",
+      "moisture": 37.88,
+      "temperature": 39.45,
+      "humidity": 40.06,
+      "battery": 81.0,
+      "location": {
+        "lat": 24.66945265800007,
+        "lon": 46.73584316800003
+      }
+    },
+    {
+      "sensor_id": 3,
+      "sensor_name": "Sensor 3",
+      "timestamp": "2026-02-07T14:33:54.515633",
+      "moisture": 42.69,
+      "temperature": 37.51,
+      "humidity": 40.08,
+      "battery": 91.9,
+      "location": {
+        "lat": 24.669355928000073,
+        "lon": 46.73551204700004
+      }
+    },
+    {
+      "sensor_id": 4,
+      "sensor_name": "Sensor 4",
+      "timestamp": "2026-02-07T14:33:54.515633",
+      "moisture": 71.98,
+      "temperature": 30.12,
+      "humidity": 39.15,
+      "battery": 89.0,
+      "location": {
+        "lat": 24.669201577000024,
+        "lon": 46.73519978200005
+      }
+    },
+    {
+      "sensor_id": 5,
+      "sensor_name": "Sensor 5",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 38.31,
+      "temperature": 37.4,
+      "humidity": 66.38,
+      "battery": 84.9,
+      "location": {
+        "lat": 24.669032392000076,
+        "lon": 46.73493050800005
+      }
+    },
+    {
+      "sensor_id": 6,
+      "sensor_name": "Sensor 6",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 36.8,
+      "temperature": 26.28,
+      "humidity": 69.74,
+      "battery": 90.3,
+      "location": {
+        "lat": 24.668834110000034,
+        "lon": 46.734696179000025
+      }
+    },
+    {
+      "sensor_id": 7,
+      "sensor_name": "Sensor 7",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 67.23,
+      "temperature": 21.89,
+      "humidity": 52.16,
+      "battery": 85.8,
+      "location": {
+        "lat": 24.668658119000042,
+        "lon": 46.73455311200007
+      }
+    },
+    {
+      "sensor_id": 8,
+      "sensor_name": "Sensor 8",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 44.79,
+      "temperature": 39.18,
+      "humidity": 63.98,
+      "battery": 84.7,
+      "location": {
+        "lat": 24.668399806000025,
+        "lon": 46.73439257500007
+      }
+    },
+    {
+      "sensor_id": 9,
+      "sensor_name": "Sensor 9",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 38.87,
+      "temperature": 22.33,
+      "humidity": 58.0,
+      "battery": 91.4,
+      "location": {
+        "lat": 24.668493479000063,
+        "lon": 46.73457052400005
+      }
+    },
+    {
+      "sensor_id": 10,
+      "sensor_name": "Sensor 10",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 56.77,
+      "temperature": 33.06,
+      "humidity": 42.14,
+      "battery": 73.1,
+      "location": {
+        "lat": 24.668299459000025,
+        "lon": 46.73454173300007
+      }
+    },
+    {
+      "sensor_id": 11,
+      "sensor_name": "Sensor 11",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 50.71,
+      "temperature": 36.88,
+      "humidity": 38.2,
+      "battery": 90.5,
+      "location": {
+        "lat": 24.668449785000064,
+        "lon": 46.734733532000064
+      }
+    },
+    {
+      "sensor_id": 12,
+      "sensor_name": "Sensor 12",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 38.41,
+      "temperature": 28.22,
+      "humidity": 34.45,
+      "battery": 94.8,
+      "location": {
+        "lat": 24.668543680000028,
+        "lon": 46.73489185200003
+      }
+    },
+    {
+      "sensor_id": 13,
+      "sensor_name": "Sensor 13",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 29.19,
+      "temperature": 37.55,
+      "humidity": 44.73,
+      "battery": 77.4,
+      "location": {
+        "lat": 24.668693967000024,
+        "lon": 46.735086925000076
+      }
+    },
+    {
+      "sensor_id": 14,
+      "sensor_name": "Sensor 14",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 39.93,
+      "temperature": 30.81,
+      "humidity": 67.6,
+      "battery": 77.4,
+      "location": {
+        "lat": 24.668710952000026,
+        "lon": 46.734761787000025
+      }
+    },
+    {
+      "sensor_id": 16,
+      "sensor_name": "Sensor 16",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 57.98,
+      "temperature": 35.67,
+      "humidity": 43.71,
+      "battery": 76.7,
+      "location": {
+        "lat": 24.66879387000006,
+        "lon": 46.73530644500005
+      }
+    },
+    {
+      "sensor_id": 17,
+      "sensor_name": "Sensor 17",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 54.16,
+      "temperature": 37.87,
+      "humidity": 31.73,
+      "battery": 75.5,
+      "location": {
+        "lat": 24.668870497000057,
+        "lon": 46.735468722000064
+      }
+    },
+    {
+      "sensor_id": 18,
+      "sensor_name": "Sensor 18",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 46.0,
+      "temperature": 38.89,
+      "humidity": 66.64,
+      "battery": 72.1,
+      "location": {
+        "lat": 24.668910891000053,
+        "lon": 46.735620039000025
+      }
+    },
+    {
+      "sensor_id": 19,
+      "sensor_name": "Sensor 19",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 50.88,
+      "temperature": 28.54,
+      "humidity": 37.78,
+      "battery": 83.9,
+      "location": {
+        "lat": 24.668907138000066,
+        "lon": 46.735783326000046
+      }
+    },
+    {
+      "sensor_id": 20,
+      "sensor_name": "Sensor 20",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 67.43,
+      "temperature": 38.65,
+      "humidity": 47.49,
+      "battery": 89.9,
+      "location": {
+        "lat": 24.66850357100003,
+        "lon": 46.73508684300003
+      }
+    },
+    {
+      "sensor_id": 21,
+      "sensor_name": "Sensor 21",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 64.43,
+      "temperature": 28.86,
+      "humidity": 61.31,
+      "battery": 71.0,
+      "location": {
+        "lat": 24.668397162000076,
+        "lon": 46.735020494000025
+      }
+    },
+    {
+      "sensor_id": 22,
+      "sensor_name": "Sensor 22",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 28.99,
+      "temperature": 33.27,
+      "humidity": 31.74,
+      "battery": 77.9,
+      "location": {
+        "lat": 24.669153863000076,
+        "lon": 46.736207954000065
+      }
+    },
+    {
+      "sensor_id": 23,
+      "sensor_name": "Sensor 23",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 37.14,
+      "temperature": 21.14,
+      "humidity": 51.53,
+      "battery": 88.8,
+      "location": {
+        "lat": 24.669078467000077,
+        "lon": 46.736106421000045
+      }
+    },
+    {
+      "sensor_id": 24,
+      "sensor_name": "Sensor 24",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 36.49,
+      "temperature": 24.47,
+      "humidity": 53.94,
+      "battery": 91.8,
+      "location": {
+        "lat": 24.66902418500007,
+        "lon": 46.735998891000065
+      }
+    },
+    {
+      "sensor_id": 25,
+      "sensor_name": "Sensor 25",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 27.89,
+      "temperature": 34.63,
+      "humidity": 37.7,
+      "battery": 74.7,
+      "location": {
+        "lat": 24.66915970100007,
+        "lon": 46.73653889500008
+      }
+    },
+    {
+      "sensor_id": 26,
+      "sensor_name": "Sensor 26",
+      "timestamp": "2026-02-07T14:33:54.516671",
+      "moisture": 33.94,
+      "temperature": 23.54,
+      "humidity": 65.63,
+      "battery": 89.9,
+      "location": {
+        "lat": 24.669037846000037,
+        "lon": 46.736654517000034
+      }
+    },
+    {
+      "sensor_id": 27,
+      "sensor_name": "Sensor 27",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 45.19,
+      "temperature": 28.16,
+      "humidity": 45.92,
+      "battery": 84.8,
+      "location": {
+        "lat": 24.66899001200005,
+        "lon": 46.73648425300007
+      }
+    },
+    {
+      "sensor_id": 28,
+      "sensor_name": "Sensor 28",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 39.15,
+      "temperature": 31.53,
+      "humidity": 40.22,
+      "battery": 84.4,
+      "location": {
+        "lat": 24.668850275000068,
+        "lon": 46.73648864900008
+      }
+    },
+    {
+      "sensor_id": 29,
+      "sensor_name": "Sensor 29",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 41.65,
+      "temperature": 38.79,
+      "humidity": 59.21,
+      "battery": 94.9,
+      "location": {
+        "lat": 24.668855660000077,
+        "lon": 46.73635051300005
+      }
+    },
+    {
+      "sensor_id": 30,
+      "sensor_name": "Sensor 30",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 51.33,
+      "temperature": 30.58,
+      "humidity": 32.71,
+      "battery": 89.7,
+      "location": {
+        "lat": 24.669188791000067,
+        "lon": 46.73695024700004
+      }
+    },
+    {
+      "sensor_id": 31,
+      "sensor_name": "Sensor 31",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 38.92,
+      "temperature": 36.3,
+      "humidity": 53.0,
+      "battery": 74.8,
+      "location": {
+        "lat": 24.669299661000025,
+        "lon": 46.737193870000056
+      }
+    },
+    {
+      "sensor_id": 32,
+      "sensor_name": "Sensor 32",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 59.55,
+      "temperature": 30.07,
+      "humidity": 41.92,
+      "battery": 79.3,
+      "location": {
+        "lat": 24.669100069000024,
+        "lon": 46.73712900800007
+      }
+    },
+    {
+      "sensor_id": 33,
+      "sensor_name": "Sensor 33",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 40.92,
+      "temperature": 30.55,
+      "humidity": 42.3,
+      "battery": 85.0,
+      "location": {
+        "lat": 24.669097339000075,
+        "lon": 46.73737109700005
+      }
+    },
+    {
+      "sensor_id": 34,
+      "sensor_name": "Sensor 34",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 55.06,
+      "temperature": 28.0,
+      "humidity": 31.9,
+      "battery": 91.6,
+      "location": {
+        "lat": 24.668923213000028,
+        "lon": 46.73743418600003
+      }
+    },
+    {
+      "sensor_id": 35,
+      "sensor_name": "Sensor 35",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 45.09,
+      "temperature": 23.71,
+      "humidity": 50.39,
+      "battery": 93.2,
+      "location": {
+        "lat": 24.668983299000047,
+        "lon": 46.73767385000008
+      }
+    },
+    {
+      "sensor_id": 36,
+      "sensor_name": "Sensor 36",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 38.99,
+      "temperature": 32.16,
+      "humidity": 44.09,
+      "battery": 79.6,
+      "location": {
+        "lat": 24.668813159000024,
+        "lon": 46.73791367700005
+      }
+    },
+    {
+      "sensor_id": 37,
+      "sensor_name": "Sensor 37",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 42.64,
+      "temperature": 38.78,
+      "humidity": 43.72,
+      "battery": 93.8,
+      "location": {
+        "lat": 24.668605891000027,
+        "lon": 46.73799922100005
+      }
+    },
+    {
+      "sensor_id": 38,
+      "sensor_name": "Sensor 38",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 42.82,
+      "temperature": 28.36,
+      "humidity": 32.81,
+      "battery": 88.3,
+      "location": {
+        "lat": 24.668616497000073,
+        "lon": 46.73758906000006
+      }
+    },
+    {
+      "sensor_id": 39,
+      "sensor_name": "Sensor 39",
+      "timestamp": "2026-02-07T14:33:54.517670",
+      "moisture": 32.51,
+      "temperature": 34.25,
+      "humidity": 56.61,
+      "battery": 73.2,
+      "location": {
+        "lat": 24.668438520000052,
+        "lon": 46.73809970000008
+      }
+    },
+    {
+      "sensor_id": 40,
+      "sensor_name": "Sensor 40",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 54.26,
+      "temperature": 37.73,
+      "humidity": 53.91,
+      "battery": 74.3,
+      "location": {
+        "lat": 24.668273620000036,
+        "lon": 46.73829902400007
+      }
+    },
+    {
+      "sensor_id": 41,
+      "sensor_name": "Sensor 41",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 59.74,
+      "temperature": 20.19,
+      "humidity": 50.51,
+      "battery": 91.3,
+      "location": {
+        "lat": 24.66819038700004,
+        "lon": 46.738043996000044
+      }
+    },
+    {
+      "sensor_id": 42,
+      "sensor_name": "Sensor 42",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 71.43,
+      "temperature": 28.87,
+      "humidity": 60.11,
+      "battery": 79.6,
+      "location": {
+        "lat": 24.668003818000045,
+        "lon": 46.73825611600006
+      }
+    },
+    {
+      "sensor_id": 43,
+      "sensor_name": "Sensor 43",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 57.59,
+      "temperature": 23.88,
+      "humidity": 51.76,
+      "battery": 84.4,
+      "location": {
+        "lat": 24.667773607000072,
+        "lon": 46.73809595200004
+      }
+    },
+    {
+      "sensor_id": 44,
+      "sensor_name": "Sensor 44",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 55.61,
+      "temperature": 30.28,
+      "humidity": 40.0,
+      "battery": 86.1,
+      "location": {
+        "lat": 24.667763835000073,
+        "lon": 46.73832616400006
+      }
+    },
+    {
+      "sensor_id": 45,
+      "sensor_name": "Sensor 45",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 55.18,
+      "temperature": 30.59,
+      "humidity": 49.15,
+      "battery": 81.1,
+      "location": {
+        "lat": 24.66789271300007,
+        "lon": 46.73856348600003
+      }
+    },
+    {
+      "sensor_id": 46,
+      "sensor_name": "Sensor 46",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 36.73,
+      "temperature": 32.38,
+      "humidity": 55.98,
+      "battery": 94.4,
+      "location": {
+        "lat": 24.66762497700006,
+        "lon": 46.73876141900007
+      }
+    },
+    {
+      "sensor_id": 47,
+      "sensor_name": "Sensor 47",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 62.73,
+      "temperature": 38.37,
+      "humidity": 53.95,
+      "battery": 73.8,
+      "location": {
+        "lat": 24.66768255200003,
+        "lon": 46.73853447000005
+      }
+    },
+    {
+      "sensor_id": 48,
+      "sensor_name": "Sensor 48",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 58.7,
+      "temperature": 23.71,
+      "humidity": 47.82,
+      "battery": 94.2,
+      "location": {
+        "lat": 24.66747557800005,
+        "lon": 46.73864684500006
+      }
+    },
+    {
+      "sensor_id": 49,
+      "sensor_name": "Sensor 49",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 36.46,
+      "temperature": 30.8,
+      "humidity": 50.0,
+      "battery": 86.0,
+      "location": {
+        "lat": 24.66733840300003,
+        "lon": 46.73850888000004
+      }
+    },
+    {
+      "sensor_id": 50,
+      "sensor_name": "Sensor 50",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 37.19,
+      "temperature": 22.4,
+      "humidity": 58.3,
+      "battery": 89.3,
+      "location": {
+        "lat": 24.667249739000056,
+        "lon": 46.73831136600006
+      }
+    },
+    {
+      "sensor_id": 51,
+      "sensor_name": "Sensor 51",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 39.1,
+      "temperature": 39.77,
+      "humidity": 66.97,
+      "battery": 86.6,
+      "location": {
+        "lat": 24.667469614000026,
+        "lon": 46.73832742500008
+      }
+    },
+    {
+      "sensor_id": 52,
+      "sensor_name": "Sensor 52",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 33.21,
+      "temperature": 31.03,
+      "humidity": 68.56,
+      "battery": 93.8,
+      "location": {
+        "lat": 24.66745783400006,
+        "lon": 46.738099539000075
+      }
+    },
+    {
+      "sensor_id": 53,
+      "sensor_name": "Sensor 53",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 62.71,
+      "temperature": 22.24,
+      "humidity": 68.3,
+      "battery": 94.7,
+      "location": {
+        "lat": 24.66750540000004,
+        "lon": 46.73791171800008
+      }
+    },
+    {
+      "sensor_id": 54,
+      "sensor_name": "Sensor 54",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 37.92,
+      "temperature": 37.92,
+      "humidity": 36.81,
+      "battery": 77.7,
+      "location": {
+        "lat": 24.66700174500005,
+        "lon": 46.738727562000065
+      }
+    },
+    {
+      "sensor_id": 55,
+      "sensor_name": "Sensor 55",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 51.56,
+      "temperature": 34.31,
+      "humidity": 53.29,
+      "battery": 92.0,
+      "location": {
+        "lat": 24.666884493000055,
+        "lon": 46.73851984800007
+      }
+    },
+    {
+      "sensor_id": 56,
+      "sensor_name": "Sensor 56",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 54.75,
+      "temperature": 37.9,
+      "humidity": 52.96,
+      "battery": 79.2,
+      "location": {
+        "lat": 24.666858583000078,
+        "lon": 46.73869618100008
+      }
+    },
+    {
+      "sensor_id": 57,
+      "sensor_name": "Sensor 57",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 39.97,
+      "temperature": 37.16,
+      "humidity": 45.44,
+      "battery": 78.9,
+      "location": {
+        "lat": 24.666855593000037,
+        "lon": 46.73896116600008
+      }
+    },
+    {
+      "sensor_id": 58,
+      "sensor_name": "Sensor 58",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 64.68,
+      "temperature": 25.99,
+      "humidity": 40.98,
+      "battery": 79.6,
+      "location": {
+        "lat": 24.666752291000023,
+        "lon": 46.738841980000075
+      }
+    },
+    {
+      "sensor_id": 59,
+      "sensor_name": "Sensor 59",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 49.91,
+      "temperature": 36.33,
+      "humidity": 61.69,
+      "battery": 70.9,
+      "location": {
+        "lat": 24.66673114500003,
+        "lon": 46.73859630100003
+      }
+    },
+    {
+      "sensor_id": 60,
+      "sensor_name": "Sensor 60",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 34.47,
+      "temperature": 32.11,
+      "humidity": 65.26,
+      "battery": 76.9,
+      "location": {
+        "lat": 24.666537104000042,
+        "lon": 46.738728482000056
+      }
+    },
+    {
+      "sensor_id": 61,
+      "sensor_name": "Sensor 61",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 61.38,
+      "temperature": 29.5,
+      "humidity": 56.51,
+      "battery": 85.5,
+      "location": {
+        "lat": 24.666392340000073,
+        "lon": 46.738627060000056
+      }
+    },
+    {
+      "sensor_id": 62,
+      "sensor_name": "Sensor 62",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 41.15,
+      "temperature": 37.86,
+      "humidity": 49.68,
+      "battery": 90.6,
+      "location": {
+        "lat": 24.666281474000073,
+        "lon": 46.73848945000003
+      }
+    },
+    {
+      "sensor_id": 63,
+      "sensor_name": "Sensor 63",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 55.21,
+      "temperature": 29.45,
+      "humidity": 46.79,
+      "battery": 92.6,
+      "location": {
+        "lat": 24.66627911100005,
+        "lon": 46.738698819000035
+      }
+    },
+    {
+      "sensor_id": 64,
+      "sensor_name": "Sensor 64",
+      "timestamp": "2026-02-07T14:33:54.518175",
+      "moisture": 39.89,
+      "temperature": 22.51,
+      "humidity": 38.22,
+      "battery": 83.1,
+      "location": {
+        "lat": 24.66625764500003,
+        "lon": 46.73890531300003
+      }
+    },
+    {
+      "sensor_id": 65,
+      "sensor_name": "Sensor 65",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 51.54,
+      "temperature": 32.34,
+      "humidity": 40.75,
+      "battery": 90.6,
+      "location": {
+        "lat": 24.66607721500003,
+        "lon": 46.738997106000056
+      }
+    },
+    {
+      "sensor_id": 66,
+      "sensor_name": "Sensor 66",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 51.28,
+      "temperature": 37.44,
+      "humidity": 46.31,
+      "battery": 76.2,
+      "location": {
+        "lat": 24.665962627000056,
+        "lon": 46.73897723500005
+      }
+    },
+    {
+      "sensor_id": 67,
+      "sensor_name": "Sensor 67",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 36.53,
+      "temperature": 32.83,
+      "humidity": 47.93,
+      "battery": 91.4,
+      "location": {
+        "lat": 24.66591334900005,
+        "lon": 46.73889280800006
+      }
+    },
+    {
+      "sensor_id": 68,
+      "sensor_name": "Sensor 68",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 60.91,
+      "temperature": 22.99,
+      "humidity": 42.8,
+      "battery": 90.5,
+      "location": {
+        "lat": 24.66568789400003,
+        "lon": 46.73894734600003
+      }
+    },
+    {
+      "sensor_id": 69,
+      "sensor_name": "Sensor 69",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 58.61,
+      "temperature": 21.41,
+      "humidity": 58.65,
+      "battery": 91.9,
+      "location": {
+        "lat": 24.665525915000046,
+        "lon": 46.73909959000008
+      }
+    },
+    {
+      "sensor_id": 70,
+      "sensor_name": "Sensor 70",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 55.73,
+      "temperature": 29.18,
+      "humidity": 69.88,
+      "battery": 71.1,
+      "location": {
+        "lat": 24.665326737000044,
+        "lon": 46.73915709900007
+      }
+    },
+    {
+      "sensor_id": 71,
+      "sensor_name": "Sensor 71",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 63.77,
+      "temperature": 27.93,
+      "humidity": 69.98,
+      "battery": 71.2,
+      "location": {
+        "lat": 24.665068478000023,
+        "lon": 46.73915099100003
+      }
+    },
+    {
+      "sensor_id": 72,
+      "sensor_name": "Sensor 72",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 52.99,
+      "temperature": 22.94,
+      "humidity": 56.79,
+      "battery": 88.5,
+      "location": {
+        "lat": 24.664808537000056,
+        "lon": 46.73908204000003
+      }
+    },
+    {
+      "sensor_id": 73,
+      "sensor_name": "Sensor 73",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 46.32,
+      "temperature": 28.28,
+      "humidity": 49.63,
+      "battery": 81.7,
+      "location": {
+        "lat": 24.66446876400005,
+        "lon": 46.739007823000065
+      }
+    },
+    {
+      "sensor_id": 74,
+      "sensor_name": "Sensor 74",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 36.49,
+      "temperature": 28.33,
+      "humidity": 64.09,
+      "battery": 90.7,
+      "location": {
+        "lat": 24.664369537000027,
+        "lon": 46.73881383400004
+      }
+    },
+    {
+      "sensor_id": 75,
+      "sensor_name": "Sensor 75",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 69.55,
+      "temperature": 21.79,
+      "humidity": 54.37,
+      "battery": 76.4,
+      "location": {
+        "lat": 24.66426830100005,
+        "lon": 46.738628196000036
+      }
+    },
+    {
+      "sensor_id": 76,
+      "sensor_name": "Sensor 76",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 47.81,
+      "temperature": 31.68,
+      "humidity": 51.74,
+      "battery": 75.1,
+      "location": {
+        "lat": 24.664102700000058,
+        "lon": 46.738380963000054
+      }
+    },
+    {
+      "sensor_id": 77,
+      "sensor_name": "Sensor 77",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 68.04,
+      "temperature": 23.04,
+      "humidity": 58.35,
+      "battery": 84.7,
+      "location": {
+        "lat": 24.66447948900003,
+        "lon": 46.73873574900006
+      }
+    },
+    {
+      "sensor_id": 78,
+      "sensor_name": "Sensor 78",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 68.02,
+      "temperature": 28.6,
+      "humidity": 67.6,
+      "battery": 72.5,
+      "location": {
+        "lat": 24.664941549000048,
+        "lon": 46.73899536700003
+      }
+    },
+    {
+      "sensor_id": 79,
+      "sensor_name": "Sensor 79",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 45.44,
+      "temperature": 33.53,
+      "humidity": 65.95,
+      "battery": 84.5,
+      "location": {
+        "lat": 24.665132519000053,
+        "lon": 46.73902935800004
+      }
+    },
+    {
+      "sensor_id": 80,
+      "sensor_name": "Sensor 80",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 57.4,
+      "temperature": 36.81,
+      "humidity": 62.26,
+      "battery": 81.8,
+      "location": {
+        "lat": 24.665477519000035,
+        "lon": 46.738979578000055
+      }
+    },
+    {
+      "sensor_id": 81,
+      "sensor_name": "Sensor 81",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 31.42,
+      "temperature": 21.22,
+      "humidity": 64.61,
+      "battery": 94.3,
+      "location": {
+        "lat": 24.66576605800003,
+        "lon": 46.73880339300007
+      }
+    },
+    {
+      "sensor_id": 82,
+      "sensor_name": "Sensor 82",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 68.24,
+      "temperature": 31.71,
+      "humidity": 43.65,
+      "battery": 84.6,
+      "location": {
+        "lat": 24.665924493000034,
+        "lon": 46.738753184000075
+      }
+    },
+    {
+      "sensor_id": 83,
+      "sensor_name": "Sensor 83",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 40.08,
+      "temperature": 38.69,
+      "humidity": 62.92,
+      "battery": 94.8,
+      "location": {
+        "lat": 24.66596204900003,
+        "lon": 46.738604492000036
+      }
+    },
+    {
+      "sensor_id": 84,
+      "sensor_name": "Sensor 84",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 48.29,
+      "temperature": 32.48,
+      "humidity": 53.15,
+      "battery": 70.1,
+      "location": {
+        "lat": 24.666123878000064,
+        "lon": 46.73867735300007
+      }
+    },
+    {
+      "sensor_id": 85,
+      "sensor_name": "Sensor 85",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 34.18,
+      "temperature": 29.96,
+      "humidity": 50.58,
+      "battery": 76.6,
+      "location": {
+        "lat": 24.666124086000025,
+        "lon": 46.73844701400003
+      }
+    },
+    {
+      "sensor_id": 86,
+      "sensor_name": "Sensor 86",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 35.89,
+      "temperature": 23.09,
+      "humidity": 49.57,
+      "battery": 93.2,
+      "location": {
+        "lat": 24.666097217000072,
+        "lon": 46.73828436400004
+      }
+    },
+    {
+      "sensor_id": 87,
+      "sensor_name": "Sensor 87",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 55.5,
+      "temperature": 29.14,
+      "humidity": 30.03,
+      "battery": 93.6,
+      "location": {
+        "lat": 24.666116042000056,
+        "lon": 46.73801501500003
+      }
+    },
+    {
+      "sensor_id": 88,
+      "sensor_name": "Sensor 88",
+      "timestamp": "2026-02-07T14:33:54.519178",
+      "moisture": 57.82,
+      "temperature": 26.2,
+      "humidity": 51.44,
+      "battery": 74.0,
+      "location": {
+        "lat": 24.668041338000023,
+        "lon": 46.73439598700003
+      }
+    },
+    {
+      "sensor_id": 89,
+      "sensor_name": "Sensor 89",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 58.12,
+      "temperature": 30.46,
+      "humidity": 34.58,
+      "battery": 85.2,
+      "location": {
+        "lat": 24.667977698000072,
+        "lon": 46.73435481900003
+      }
+    },
+    {
+      "sensor_id": 90,
+      "sensor_name": "Sensor 90",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 37.69,
+      "temperature": 32.28,
+      "humidity": 40.31,
+      "battery": 72.9,
+      "location": {
+        "lat": 24.667816086000073,
+        "lon": 46.73426259800004
+      }
+    },
+    {
+      "sensor_id": 91,
+      "sensor_name": "Sensor 91",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 61.02,
+      "temperature": 31.74,
+      "humidity": 38.77,
+      "battery": 71.5,
+      "location": {
+        "lat": 24.667661254000052,
+        "lon": 46.73424794500005
+      }
+    },
+    {
+      "sensor_id": 92,
+      "sensor_name": "Sensor 92",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 39.09,
+      "temperature": 31.38,
+      "humidity": 40.72,
+      "battery": 74.9,
+      "location": {
+        "lat": 24.66768102800006,
+        "lon": 46.73436129100003
+      }
+    },
+    {
+      "sensor_id": 93,
+      "sensor_name": "Sensor 93",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 39.86,
+      "temperature": 24.86,
+      "humidity": 54.73,
+      "battery": 89.5,
+      "location": {
+        "lat": 24.667725508000046,
+        "lon": 46.73448962800006
+      }
+    },
+    {
+      "sensor_id": 94,
+      "sensor_name": "Sensor 94",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 44.42,
+      "temperature": 38.87,
+      "humidity": 69.86,
+      "battery": 70.5,
+      "location": {
+        "lat": 24.667556859000058,
+        "lon": 46.73451248200007
+      }
+    },
+    {
+      "sensor_id": 95,
+      "sensor_name": "Sensor 95",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 39.66,
+      "temperature": 24.27,
+      "humidity": 50.26,
+      "battery": 73.6,
+      "location": {
+        "lat": 24.667465970000023,
+        "lon": 46.73459711100003
+      }
+    },
+    {
+      "sensor_id": 96,
+      "sensor_name": "Sensor 96",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 50.66,
+      "temperature": 24.81,
+      "humidity": 56.74,
+      "battery": 88.5,
+      "location": {
+        "lat": 24.66754781900005,
+        "lon": 46.73480552600006
+      }
+    },
+    {
+      "sensor_id": 97,
+      "sensor_name": "Sensor 97",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 67.05,
+      "temperature": 24.97,
+      "humidity": 64.06,
+      "battery": 93.4,
+      "location": {
+        "lat": 24.667633817000024,
+        "lon": 46.73464544400008
+      }
+    },
+    {
+      "sensor_id": 98,
+      "sensor_name": "Sensor 98",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 62.56,
+      "temperature": 28.08,
+      "humidity": 62.23,
+      "battery": 86.5,
+      "location": {
+        "lat": 24.66781567000004,
+        "lon": 46.73463951900004
+      }
+    },
+    {
+      "sensor_id": 99,
+      "sensor_name": "Sensor 99",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 43.88,
+      "temperature": 30.82,
+      "humidity": 33.39,
+      "battery": 93.5,
+      "location": {
+        "lat": 24.66775997700006,
+        "lon": 46.73482723300003
+      }
+    },
+    {
+      "sensor_id": 100,
+      "sensor_name": "Sensor 100",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 68.58,
+      "temperature": 26.69,
+      "humidity": 42.81,
+      "battery": 74.7,
+      "location": {
+        "lat": 24.667917292000027,
+        "lon": 46.73496127800007
+      }
+    },
+    {
+      "sensor_id": 101,
+      "sensor_name": "Sensor 101",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 59.08,
+      "temperature": 23.41,
+      "humidity": 64.63,
+      "battery": 70.9,
+      "location": {
+        "lat": 24.66796639200004,
+        "lon": 46.73467924400006
+      }
+    },
+    {
+      "sensor_id": 102,
+      "sensor_name": "Sensor 102",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 56.08,
+      "temperature": 24.57,
+      "humidity": 30.13,
+      "battery": 91.4,
+      "location": {
+        "lat": 24.667974237000067,
+        "lon": 46.73483221500004
+      }
+    },
+    {
+      "sensor_id": 103,
+      "sensor_name": "Sensor 103",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 27.8,
+      "temperature": 30.12,
+      "humidity": 53.11,
+      "battery": 76.2,
+      "location": {
+        "lat": 24.66822421200004,
+        "lon": 46.73489421900007
+      }
+    },
+    {
+      "sensor_id": 104,
+      "sensor_name": "Sensor 104",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 29.49,
+      "temperature": 35.1,
+      "humidity": 35.99,
+      "battery": 91.0,
+      "location": {
+        "lat": 24.667417330000035,
+        "lon": 46.73437082400005
+      }
+    },
+    {
+      "sensor_id": 105,
+      "sensor_name": "Sensor 105",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 31.09,
+      "temperature": 38.96,
+      "humidity": 30.75,
+      "battery": 82.6,
+      "location": {
+        "lat": 24.667219008000075,
+        "lon": 46.73435244500007
+      }
+    },
+    {
+      "sensor_id": 106,
+      "sensor_name": "Sensor 106",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 61.05,
+      "temperature": 27.7,
+      "humidity": 64.17,
+      "battery": 70.2,
+      "location": {
+        "lat": 24.667185110000048,
+        "lon": 46.73426142100004
+      }
+    },
+    {
+      "sensor_id": 107,
+      "sensor_name": "Sensor 107",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 38.48,
+      "temperature": 26.01,
+      "humidity": 38.96,
+      "battery": 77.0,
+      "location": {
+        "lat": 24.66707549000006,
+        "lon": 46.73431020000004
+      }
+    },
+    {
+      "sensor_id": 108,
+      "sensor_name": "Sensor 108",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 62.65,
+      "temperature": 35.36,
+      "humidity": 43.54,
+      "battery": 92.9,
+      "location": {
+        "lat": 24.66690646400008,
+        "lon": 46.734366554000076
+      }
+    },
+    {
+      "sensor_id": 109,
+      "sensor_name": "Sensor 109",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 37.47,
+      "temperature": 28.95,
+      "humidity": 38.9,
+      "battery": 74.9,
+      "location": {
+        "lat": 24.666747076000036,
+        "lon": 46.734416758000066
+      }
+    },
+    {
+      "sensor_id": 110,
+      "sensor_name": "Sensor 110",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 53.45,
+      "temperature": 29.14,
+      "humidity": 56.05,
+      "battery": 72.0,
+      "location": {
+        "lat": 24.666610646000038,
+        "lon": 46.73446726800006
+      }
+    },
+    {
+      "sensor_id": 111,
+      "sensor_name": "Sensor 111",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 37.49,
+      "temperature": 22.14,
+      "humidity": 57.12,
+      "battery": 88.1,
+      "location": {
+        "lat": 24.666692468000065,
+        "lon": 46.73450815800004
+      }
+    },
+    {
+      "sensor_id": 112,
+      "sensor_name": "Sensor 112",
+      "timestamp": "2026-02-07T14:33:54.520185",
+      "moisture": 32.41,
+      "temperature": 23.53,
+      "humidity": 34.81,
+      "battery": 92.0,
+      "location": {
+        "lat": 24.66645619600007,
+        "lon": 46.734588734000056
+      }
+    },
+    {
+      "sensor_id": 113,
+      "sensor_name": "Sensor 113",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 34.13,
+      "temperature": 21.08,
+      "humidity": 32.89,
+      "battery": 78.4,
+      "location": {
+        "lat": 24.666201714000067,
+        "lon": 46.734757012000046
+      }
+    },
+    {
+      "sensor_id": 114,
+      "sensor_name": "Sensor 114",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 53.98,
+      "temperature": 37.5,
+      "humidity": 43.9,
+      "battery": 82.4,
+      "location": {
+        "lat": 24.666342473000043,
+        "lon": 46.73500181600008
+      }
+    },
+    {
+      "sensor_id": 115,
+      "sensor_name": "Sensor 115",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 38.02,
+      "temperature": 36.96,
+      "humidity": 38.67,
+      "battery": 93.4,
+      "location": {
+        "lat": 24.666411629000038,
+        "lon": 46.73480800400006
+      }
+    },
+    {
+      "sensor_id": 116,
+      "sensor_name": "Sensor 116",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 32.61,
+      "temperature": 35.49,
+      "humidity": 66.41,
+      "battery": 75.8,
+      "location": {
+        "lat": 24.666766947000042,
+        "lon": 46.734691342000076
+      }
+    },
+    {
+      "sensor_id": 117,
+      "sensor_name": "Sensor 117",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 57.34,
+      "temperature": 27.95,
+      "humidity": 59.3,
+      "battery": 79.3,
+      "location": {
+        "lat": 24.666612237000038,
+        "lon": 46.73483583600006
+      }
+    },
+    {
+      "sensor_id": 118,
+      "sensor_name": "Sensor 118",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 39.2,
+      "temperature": 26.44,
+      "humidity": 62.39,
+      "battery": 88.4,
+      "location": {
+        "lat": 24.66665468900004,
+        "lon": 46.73514423100005
+      }
+    },
+    {
+      "sensor_id": 119,
+      "sensor_name": "Sensor 119",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 61.33,
+      "temperature": 35.71,
+      "humidity": 33.25,
+      "battery": 71.3,
+      "location": {
+        "lat": 24.666777770000067,
+        "lon": 46.73491973700004
+      }
+    },
+    {
+      "sensor_id": 120,
+      "sensor_name": "Sensor 120",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 51.9,
+      "temperature": 36.78,
+      "humidity": 34.18,
+      "battery": 91.8,
+      "location": {
+        "lat": 24.66687249200004,
+        "lon": 46.735174391000044
+      }
+    },
+    {
+      "sensor_id": 121,
+      "sensor_name": "Sensor 121",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 37.2,
+      "temperature": 28.5,
+      "humidity": 56.94,
+      "battery": 75.1,
+      "location": {
+        "lat": 24.66697776600006,
+        "lon": 46.73500200700005
+      }
+    },
+    {
+      "sensor_id": 122,
+      "sensor_name": "Sensor 122",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 61.01,
+      "temperature": 29.62,
+      "humidity": 40.05,
+      "battery": 94.2,
+      "location": {
+        "lat": 24.667131202000064,
+        "lon": 46.73497057000003
+      }
+    },
+    {
+      "sensor_id": 123,
+      "sensor_name": "Sensor 123",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 32.01,
+      "temperature": 39.05,
+      "humidity": 68.75,
+      "battery": 84.8,
+      "location": {
+        "lat": 24.667083398000045,
+        "lon": 46.735137448000046
+      }
+    },
+    {
+      "sensor_id": 124,
+      "sensor_name": "Sensor 124",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 47.76,
+      "temperature": 36.77,
+      "humidity": 56.43,
+      "battery": 92.6,
+      "location": {
+        "lat": 24.667001957000025,
+        "lon": 46.73523267600007
+      }
+    },
+    {
+      "sensor_id": 125,
+      "sensor_name": "Sensor 125",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 56.04,
+      "temperature": 37.6,
+      "humidity": 43.27,
+      "battery": 71.6,
+      "location": {
+        "lat": 24.666415227000073,
+        "lon": 46.73516822400006
+      }
+    },
+    {
+      "sensor_id": 126,
+      "sensor_name": "Sensor 126",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 34.88,
+      "temperature": 21.21,
+      "humidity": 31.73,
+      "battery": 78.8,
+      "location": {
+        "lat": 24.66652603400007,
+        "lon": 46.73535399200006
+      }
+    },
+    {
+      "sensor_id": 127,
+      "sensor_name": "Sensor 127",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 54.84,
+      "temperature": 38.1,
+      "humidity": 60.69,
+      "battery": 78.8,
+      "location": {
+        "lat": 24.666715657000054,
+        "lon": 46.735337704000074
+      }
+    },
+    {
+      "sensor_id": 128,
+      "sensor_name": "Sensor 128",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 71.89,
+      "temperature": 28.88,
+      "humidity": 48.59,
+      "battery": 81.2,
+      "location": {
+        "lat": 24.666627439000024,
+        "lon": 46.73552497500003
+      }
+    },
+    {
+      "sensor_id": 129,
+      "sensor_name": "Sensor 129",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 39.14,
+      "temperature": 33.08,
+      "humidity": 56.55,
+      "battery": 83.5,
+      "location": {
+        "lat": 24.66684325500006,
+        "lon": 46.73539177500004
+      }
+    },
+    {
+      "sensor_id": 130,
+      "sensor_name": "Sensor 130",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 64.54,
+      "temperature": 31.65,
+      "humidity": 35.75,
+      "battery": 72.3,
+      "location": {
+        "lat": 24.666779791000067,
+        "lon": 46.73558985200003
+      }
+    },
+    {
+      "sensor_id": 131,
+      "sensor_name": "Sensor 131",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 68.68,
+      "temperature": 38.11,
+      "humidity": 61.39,
+      "battery": 76.4,
+      "location": {
+        "lat": 24.666777409000076,
+        "lon": 46.73580131600005
+      }
+    },
+    {
+      "sensor_id": 132,
+      "sensor_name": "Sensor 132",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 42.53,
+      "temperature": 39.5,
+      "humidity": 54.94,
+      "battery": 71.4,
+      "location": {
+        "lat": 24.666819031000045,
+        "lon": 46.73601337400004
+      }
+    },
+    {
+      "sensor_id": 133,
+      "sensor_name": "Sensor 133",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 32.37,
+      "temperature": 21.08,
+      "humidity": 46.32,
+      "battery": 76.1,
+      "location": {
+        "lat": 24.667178285000034,
+        "lon": 46.735377447000076
+      }
+    },
+    {
+      "sensor_id": 134,
+      "sensor_name": "Sensor 134",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 30.35,
+      "temperature": 21.18,
+      "humidity": 59.58,
+      "battery": 70.5,
+      "location": {
+        "lat": 24.66704776000006,
+        "lon": 46.73541338000007
+      }
+    },
+    {
+      "sensor_id": 135,
+      "sensor_name": "Sensor 135",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 53.51,
+      "temperature": 34.41,
+      "humidity": 36.51,
+      "battery": 71.6,
+      "location": {
+        "lat": 24.667217994000055,
+        "lon": 46.735589480000044
+      }
+    },
+    {
+      "sensor_id": 136,
+      "sensor_name": "Sensor 136",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 39.58,
+      "temperature": 27.42,
+      "humidity": 39.45,
+      "battery": 73.6,
+      "location": {
+        "lat": 24.666950470000074,
+        "lon": 46.73555655500007
+      }
+    },
+    {
+      "sensor_id": 137,
+      "sensor_name": "Sensor 137",
+      "timestamp": "2026-02-07T14:33:54.521188",
+      "moisture": 65.68,
+      "temperature": 31.87,
+      "humidity": 50.36,
+      "battery": 75.1,
+      "location": {
+        "lat": 24.667083973000047,
+        "lon": 46.73559604900004
+      }
+    },
+    {
+      "sensor_id": 138,
+      "sensor_name": "Sensor 138",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 56.09,
+      "temperature": 33.31,
+      "humidity": 65.86,
+      "battery": 75.3,
+      "location": {
+        "lat": 24.66728278900007,
+        "lon": 46.73578300600008
+      }
+    },
+    {
+      "sensor_id": 139,
+      "sensor_name": "Sensor 139",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 35.14,
+      "temperature": 33.3,
+      "humidity": 57.08,
+      "battery": 70.4,
+      "location": {
+        "lat": 24.66734335500007,
+        "lon": 46.73601207300004
+      }
+    },
+    {
+      "sensor_id": 140,
+      "sensor_name": "Sensor 140",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 38.83,
+      "temperature": 29.6,
+      "humidity": 61.74,
+      "battery": 88.4,
+      "location": {
+        "lat": 24.667129588000023,
+        "lon": 46.735793503000025
+      }
+    },
+    {
+      "sensor_id": 141,
+      "sensor_name": "Sensor 141",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 66.85,
+      "temperature": 24.6,
+      "humidity": 46.04,
+      "battery": 73.7,
+      "location": {
+        "lat": 24.667207396000038,
+        "lon": 46.73602070800007
+      }
+    },
+    {
+      "sensor_id": 142,
+      "sensor_name": "Sensor 142",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 54.5,
+      "temperature": 22.81,
+      "humidity": 45.38,
+      "battery": 75.9,
+      "location": {
+        "lat": 24.667143907000025,
+        "lon": 46.73622087900003
+      }
+    },
+    {
+      "sensor_id": 143,
+      "sensor_name": "Sensor 143",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 40.46,
+      "temperature": 37.85,
+      "humidity": 68.67,
+      "battery": 74.4,
+      "location": {
+        "lat": 24.666944030000025,
+        "lon": 46.736128138000026
+      }
+    },
+    {
+      "sensor_id": 144,
+      "sensor_name": "Sensor 144",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 66.8,
+      "temperature": 38.32,
+      "humidity": 44.06,
+      "battery": 78.5,
+      "location": {
+        "lat": 24.66707507600006,
+        "lon": 46.736046145000046
+      }
+    },
+    {
+      "sensor_id": 145,
+      "sensor_name": "Sensor 145",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 36.09,
+      "temperature": 38.28,
+      "humidity": 64.56,
+      "battery": 84.2,
+      "location": {
+        "lat": 24.667022115000066,
+        "lon": 46.735821369000064
+      }
+    },
+    {
+      "sensor_id": 146,
+      "sensor_name": "Sensor 146",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 48.57,
+      "temperature": 33.64,
+      "humidity": 63.9,
+      "battery": 86.1,
+      "location": {
+        "lat": 24.667314738000073,
+        "lon": 46.73532484400005
+      }
+    },
+    {
+      "sensor_id": 147,
+      "sensor_name": "Sensor 147",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 57.66,
+      "temperature": 28.76,
+      "humidity": 40.46,
+      "battery": 78.3,
+      "location": {
+        "lat": 24.667394297000044,
+        "lon": 46.73556673000007
+      }
+    },
+    {
+      "sensor_id": 148,
+      "sensor_name": "Sensor 148",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 32.21,
+      "temperature": 24.03,
+      "humidity": 32.45,
+      "battery": 91.4,
+      "location": {
+        "lat": 24.667474113000026,
+        "lon": 46.735785587000066
+      }
+    },
+    {
+      "sensor_id": 149,
+      "sensor_name": "Sensor 149",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 31.88,
+      "temperature": 26.77,
+      "humidity": 69.87,
+      "battery": 75.8,
+      "location": {
+        "lat": 24.667571762000023,
+        "lon": 46.73595023900003
+      }
+    },
+    {
+      "sensor_id": 150,
+      "sensor_name": "Sensor 150",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 69.09,
+      "temperature": 20.41,
+      "humidity": 60.63,
+      "battery": 89.0,
+      "location": {
+        "lat": 24.667812854000033,
+        "lon": 46.735951399000044
+      }
+    },
+    {
+      "sensor_id": 151,
+      "sensor_name": "Sensor 151",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 61.95,
+      "temperature": 23.78,
+      "humidity": 39.82,
+      "battery": 70.8,
+      "location": {
+        "lat": 24.667697420000025,
+        "lon": 46.735836762000076
+      }
+    },
+    {
+      "sensor_id": 152,
+      "sensor_name": "Sensor 152",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 39.14,
+      "temperature": 22.92,
+      "humidity": 32.33,
+      "battery": 88.2,
+      "location": {
+        "lat": 24.667880169000057,
+        "lon": 46.735751278000066
+      }
+    },
+    {
+      "sensor_id": 153,
+      "sensor_name": "Sensor 153",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 53.24,
+      "temperature": 29.6,
+      "humidity": 48.64,
+      "battery": 85.3,
+      "location": {
+        "lat": 24.667722643000047,
+        "lon": 46.73563607500006
+      }
+    },
+    {
+      "sensor_id": 154,
+      "sensor_name": "Sensor 154",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 51.16,
+      "temperature": 23.06,
+      "humidity": 65.55,
+      "battery": 85.4,
+      "location": {
+        "lat": 24.66756930100007,
+        "lon": 46.73565913500005
+      }
+    },
+    {
+      "sensor_id": 155,
+      "sensor_name": "Sensor 155",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 52.74,
+      "temperature": 27.54,
+      "humidity": 49.44,
+      "battery": 74.9,
+      "location": {
+        "lat": 24.667588714000033,
+        "lon": 46.735464652000076
+      }
+    },
+    {
+      "sensor_id": 156,
+      "sensor_name": "Sensor 156",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 65.4,
+      "temperature": 33.57,
+      "humidity": 58.01,
+      "battery": 86.2,
+      "location": {
+        "lat": 24.667474130000073,
+        "lon": 46.735444260000065
+      }
+    },
+    {
+      "sensor_id": 157,
+      "sensor_name": "Sensor 157",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 67.93,
+      "temperature": 36.23,
+      "humidity": 62.16,
+      "battery": 80.7,
+      "location": {
+        "lat": 24.66743316800006,
+        "lon": 46.73517357600008
+      }
+    },
+    {
+      "sensor_id": 158,
+      "sensor_name": "Sensor 158",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 51.58,
+      "temperature": 28.24,
+      "humidity": 31.03,
+      "battery": 70.3,
+      "location": {
+        "lat": 24.667530316000068,
+        "lon": 46.73504296300007
+      }
+    },
+    {
+      "sensor_id": 159,
+      "sensor_name": "Sensor 159",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 43.56,
+      "temperature": 27.3,
+      "humidity": 66.89,
+      "battery": 77.9,
+      "location": {
+        "lat": 24.66754517800007,
+        "lon": 46.73525256600004
+      }
+    },
+    {
+      "sensor_id": 160,
+      "sensor_name": "Sensor 160",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 41.96,
+      "temperature": 24.12,
+      "humidity": 43.57,
+      "battery": 72.4,
+      "location": {
+        "lat": 24.667637221000064,
+        "lon": 46.73506534400008
+      }
+    },
+    {
+      "sensor_id": 161,
+      "sensor_name": "Sensor 161",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 47.5,
+      "temperature": 33.45,
+      "humidity": 63.99,
+      "battery": 90.4,
+      "location": {
+        "lat": 24.667675796000026,
+        "lon": 46.735208259000046
+      }
+    },
+    {
+      "sensor_id": 162,
+      "sensor_name": "Sensor 162",
+      "timestamp": "2026-02-07T14:33:54.522191",
+      "moisture": 41.64,
+      "temperature": 27.71,
+      "humidity": 51.9,
+      "battery": 87.6,
+      "location": {
+        "lat": 24.667865774000063,
+        "lon": 46.73516056400007
+      }
+    },
+    {
+      "sensor_id": 163,
+      "sensor_name": "Sensor 163",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 33.26,
+      "temperature": 34.82,
+      "humidity": 67.88,
+      "battery": 79.6,
+      "location": {
+        "lat": 24.66778584800005,
+        "lon": 46.73546102800003
+      }
+    },
+    {
+      "sensor_id": 164,
+      "sensor_name": "Sensor 164",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 59.53,
+      "temperature": 33.54,
+      "humidity": 50.72,
+      "battery": 94.9,
+      "location": {
+        "lat": 24.667787759000078,
+        "lon": 46.73529143600007
+      }
+    },
+    {
+      "sensor_id": 165,
+      "sensor_name": "Sensor 165",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 50.78,
+      "temperature": 23.59,
+      "humidity": 61.78,
+      "battery": 79.8,
+      "location": {
+        "lat": 24.668053719000056,
+        "lon": 46.73512331200004
+      }
+    },
+    {
+      "sensor_id": 166,
+      "sensor_name": "Sensor 166",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 72.22,
+      "temperature": 22.8,
+      "humidity": 65.01,
+      "battery": 85.2,
+      "location": {
+        "lat": 24.66819010200004,
+        "lon": 46.73507698900005
+      }
+    },
+    {
+      "sensor_id": 167,
+      "sensor_name": "Sensor 167",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 65.22,
+      "temperature": 21.57,
+      "humidity": 66.72,
+      "battery": 80.8,
+      "location": {
+        "lat": 24.668095839000046,
+        "lon": 46.735291403000076
+      }
+    },
+    {
+      "sensor_id": 168,
+      "sensor_name": "Sensor 168",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 62.15,
+      "temperature": 26.84,
+      "humidity": 45.75,
+      "battery": 90.3,
+      "location": {
+        "lat": 24.667943630000025,
+        "lon": 46.735383582000054
+      }
+    },
+    {
+      "sensor_id": 169,
+      "sensor_name": "Sensor 169",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 55.42,
+      "temperature": 23.64,
+      "humidity": 65.38,
+      "battery": 77.7,
+      "location": {
+        "lat": 24.66797008900005,
+        "lon": 46.735582874000045
+      }
+    },
+    {
+      "sensor_id": 170,
+      "sensor_name": "Sensor 170",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 56.84,
+      "temperature": 21.89,
+      "humidity": 40.3,
+      "battery": 93.5,
+      "location": {
+        "lat": 24.668030862000023,
+        "lon": 46.73545386300003
+      }
+    },
+    {
+      "sensor_id": 171,
+      "sensor_name": "Sensor 171",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 44.77,
+      "temperature": 38.02,
+      "humidity": 44.75,
+      "battery": 94.5,
+      "location": {
+        "lat": 24.668250552000075,
+        "lon": 46.73531652500003
+      }
+    },
+    {
+      "sensor_id": 172,
+      "sensor_name": "Sensor 172",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 66.78,
+      "temperature": 38.62,
+      "humidity": 58.85,
+      "battery": 83.3,
+      "location": {
+        "lat": 24.668106734000048,
+        "lon": 46.73568313700008
+      }
+    },
+    {
+      "sensor_id": 173,
+      "sensor_name": "Sensor 173",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 63.75,
+      "temperature": 31.82,
+      "humidity": 39.21,
+      "battery": 77.7,
+      "location": {
+        "lat": 24.66826843700005,
+        "lon": 46.73559736900006
+      }
+    },
+    {
+      "sensor_id": 174,
+      "sensor_name": "Sensor 174",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 46.83,
+      "temperature": 35.3,
+      "humidity": 50.82,
+      "battery": 90.5,
+      "location": {
+        "lat": 24.668175561000055,
+        "lon": 46.73551863600005
+      }
+    },
+    {
+      "sensor_id": 175,
+      "sensor_name": "Sensor 175",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 27.2,
+      "temperature": 38.42,
+      "humidity": 66.11,
+      "battery": 71.1,
+      "location": {
+        "lat": 24.668319378000035,
+        "lon": 46.73515202300007
+      }
+    },
+    {
+      "sensor_id": 176,
+      "sensor_name": "Sensor 176",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 70.24,
+      "temperature": 29.73,
+      "humidity": 40.55,
+      "battery": 81.1,
+      "location": {
+        "lat": 24.668541884000035,
+        "lon": 46.735274385000025
+      }
+    },
+    {
+      "sensor_id": 177,
+      "sensor_name": "Sensor 177",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 61.14,
+      "temperature": 25.84,
+      "humidity": 42.98,
+      "battery": 76.4,
+      "location": {
+        "lat": 24.66840051500003,
+        "lon": 46.73525363300007
+      }
+    },
+    {
+      "sensor_id": 178,
+      "sensor_name": "Sensor 178",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 37.19,
+      "temperature": 23.69,
+      "humidity": 40.15,
+      "battery": 92.0,
+      "location": {
+        "lat": 24.66850628900005,
+        "lon": 46.73537651300006
+      }
+    },
+    {
+      "sensor_id": 179,
+      "sensor_name": "Sensor 179",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 37.75,
+      "temperature": 31.09,
+      "humidity": 32.65,
+      "battery": 80.6,
+      "location": {
+        "lat": 24.668426172000068,
+        "lon": 46.735524111000075
+      }
+    },
+    {
+      "sensor_id": 180,
+      "sensor_name": "Sensor 180",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 58.9,
+      "temperature": 20.26,
+      "humidity": 41.81,
+      "battery": 84.4,
+      "location": {
+        "lat": 24.668372816000044,
+        "lon": 46.735674162000066
+      }
+    },
+    {
+      "sensor_id": 181,
+      "sensor_name": "Sensor 181",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 37.49,
+      "temperature": 20.21,
+      "humidity": 47.18,
+      "battery": 81.6,
+      "location": {
+        "lat": 24.66833065700007,
+        "lon": 46.735849494000036
+      }
+    },
+    {
+      "sensor_id": 182,
+      "sensor_name": "Sensor 182",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 59.97,
+      "temperature": 28.61,
+      "humidity": 62.99,
+      "battery": 89.9,
+      "location": {
+        "lat": 24.668225947000053,
+        "lon": 46.73580201200008
+      }
+    },
+    {
+      "sensor_id": 183,
+      "sensor_name": "Sensor 183",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 35.91,
+      "temperature": 31.31,
+      "humidity": 48.12,
+      "battery": 74.6,
+      "location": {
+        "lat": 24.668138200000044,
+        "lon": 46.73594741200003
+      }
+    },
+    {
+      "sensor_id": 184,
+      "sensor_name": "Sensor 184",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 48.16,
+      "temperature": 20.58,
+      "humidity": 65.58,
+      "battery": 73.3,
+      "location": {
+        "lat": 24.668066984000063,
+        "lon": 46.73581452600007
+      }
+    },
+    {
+      "sensor_id": 185,
+      "sensor_name": "Sensor 185",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 56.54,
+      "temperature": 33.66,
+      "humidity": 37.79,
+      "battery": 85.7,
+      "location": {
+        "lat": 24.667982968000047,
+        "lon": 46.73596835200004
+      }
+    },
+    {
+      "sensor_id": 186,
+      "sensor_name": "Sensor 186",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 40.85,
+      "temperature": 29.19,
+      "humidity": 40.47,
+      "battery": 72.0,
+      "location": {
+        "lat": 24.66818166400003,
+        "lon": 46.73616578000008
+      }
+    },
+    {
+      "sensor_id": 187,
+      "sensor_name": "Sensor 187",
+      "timestamp": "2026-02-07T14:33:54.523193",
+      "moisture": 39.49,
+      "temperature": 35.93,
+      "humidity": 65.28,
+      "battery": 80.4,
+      "location": {
+        "lat": 24.668080735000046,
+        "lon": 46.73612253600004
+      }
+    },
+    {
+      "sensor_id": 188,
+      "sensor_name": "Sensor 188",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 43.82,
+      "temperature": 38.65,
+      "humidity": 41.32,
+      "battery": 77.4,
+      "location": {
+        "lat": 24.667917283000065,
+        "lon": 46.73619362200003
+      }
+    },
+    {
+      "sensor_id": 189,
+      "sensor_name": "Sensor 189",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 53.57,
+      "temperature": 35.0,
+      "humidity": 58.15,
+      "battery": 71.9,
+      "location": {
+        "lat": 24.668044786000053,
+        "lon": 46.73625607000008
+      }
+    },
+    {
+      "sensor_id": 190,
+      "sensor_name": "Sensor 190",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 67.72,
+      "temperature": 31.62,
+      "humidity": 40.79,
+      "battery": 89.1,
+      "location": {
+        "lat": 24.66810072100003,
+        "lon": 46.736386656000036
+      }
+    },
+    {
+      "sensor_id": 191,
+      "sensor_name": "Sensor 191",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 39.13,
+      "temperature": 39.07,
+      "humidity": 39.1,
+      "battery": 75.3,
+      "location": {
+        "lat": 24.66786239100003,
+        "lon": 46.73631014800003
+      }
+    },
+    {
+      "sensor_id": 192,
+      "sensor_name": "Sensor 192",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 35.15,
+      "temperature": 21.15,
+      "humidity": 64.89,
+      "battery": 90.6,
+      "location": {
+        "lat": 24.667945771000063,
+        "lon": 46.73638247100007
+      }
+    },
+    {
+      "sensor_id": 193,
+      "sensor_name": "Sensor 193",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 66.89,
+      "temperature": 30.4,
+      "humidity": 56.47,
+      "battery": 78.3,
+      "location": {
+        "lat": 24.66791549100003,
+        "lon": 46.73652236200007
+      }
+    },
+    {
+      "sensor_id": 194,
+      "sensor_name": "Sensor 194",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 57.94,
+      "temperature": 27.08,
+      "humidity": 37.97,
+      "battery": 82.2,
+      "location": {
+        "lat": 24.667805372000032,
+        "lon": 46.73644549100004
+      }
+    },
+    {
+      "sensor_id": 195,
+      "sensor_name": "Sensor 195",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 38.25,
+      "temperature": 37.18,
+      "humidity": 46.9,
+      "battery": 80.9,
+      "location": {
+        "lat": 24.667820634000066,
+        "lon": 46.73661950300004
+      }
+    },
+    {
+      "sensor_id": 196,
+      "sensor_name": "Sensor 196",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 44.01,
+      "temperature": 25.06,
+      "humidity": 38.08,
+      "battery": 80.8,
+      "location": {
+        "lat": 24.667776867000043,
+        "lon": 46.73676758900007
+      }
+    },
+    {
+      "sensor_id": 197,
+      "sensor_name": "Sensor 197",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 69.63,
+      "temperature": 32.1,
+      "humidity": 33.91,
+      "battery": 94.1,
+      "location": {
+        "lat": 24.667757207000022,
+        "lon": 46.736134923000066
+      }
+    },
+    {
+      "sensor_id": 198,
+      "sensor_name": "Sensor 198",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 46.35,
+      "temperature": 25.61,
+      "humidity": 46.68,
+      "battery": 90.9,
+      "location": {
+        "lat": 24.667658478000078,
+        "lon": 46.73640581600006
+      }
+    },
+    {
+      "sensor_id": 199,
+      "sensor_name": "Sensor 199",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 72.77,
+      "temperature": 25.16,
+      "humidity": 37.02,
+      "battery": 95.0,
+      "location": {
+        "lat": 24.667669743000033,
+        "lon": 46.73625519700005
+      }
+    },
+    {
+      "sensor_id": 200,
+      "sensor_name": "Sensor 200",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 59.24,
+      "temperature": 38.15,
+      "humidity": 61.02,
+      "battery": 84.5,
+      "location": {
+        "lat": 24.667567890000043,
+        "lon": 46.736123992000046
+      }
+    },
+    {
+      "sensor_id": 201,
+      "sensor_name": "Sensor 201",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 67.99,
+      "temperature": 22.3,
+      "humidity": 62.43,
+      "battery": 90.3,
+      "location": {
+        "lat": 24.667599261000078,
+        "lon": 46.736396640000066
+      }
+    },
+    {
+      "sensor_id": 202,
+      "sensor_name": "Sensor 202",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 42.25,
+      "temperature": 33.82,
+      "humidity": 41.16,
+      "battery": 81.8,
+      "location": {
+        "lat": 24.667595008000035,
+        "lon": 46.73626465900003
+      }
+    },
+    {
+      "sensor_id": 203,
+      "sensor_name": "Sensor 203",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 35.36,
+      "temperature": 38.5,
+      "humidity": 34.76,
+      "battery": 88.9,
+      "location": {
+        "lat": 24.667427846000066,
+        "lon": 46.73615560700006
+      }
+    },
+    {
+      "sensor_id": 204,
+      "sensor_name": "Sensor 204",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 51.71,
+      "temperature": 29.35,
+      "humidity": 69.83,
+      "battery": 88.4,
+      "location": {
+        "lat": 24.66747388500005,
+        "lon": 46.73631537500006
+      }
+    },
+    {
+      "sensor_id": 205,
+      "sensor_name": "Sensor 205",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 39.01,
+      "temperature": 20.71,
+      "humidity": 35.48,
+      "battery": 88.1,
+      "location": {
+        "lat": 24.667506977000073,
+        "lon": 46.73643518200004
+      }
+    },
+    {
+      "sensor_id": 206,
+      "sensor_name": "Sensor 206",
+      "timestamp": "2026-02-07T14:33:54.524595",
+      "moisture": 41.67,
+      "temperature": 37.91,
+      "humidity": 38.67,
+      "battery": 85.6,
+      "location": {
+        "lat": 24.667453288000047,
+        "lon": 46.736444927000036
+      }
+    },
+    {
+      "sensor_id": 207,
+      "sensor_name": "Sensor 207",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 35.67,
+      "temperature": 28.06,
+      "humidity": 68.27,
+      "battery": 78.7,
+      "location": {
+        "lat": 24.667360342000052,
+        "lon": 46.73637247500005
+      }
+    },
+    {
+      "sensor_id": 208,
+      "sensor_name": "Sensor 208",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 48.37,
+      "temperature": 25.09,
+      "humidity": 36.22,
+      "battery": 78.5,
+      "location": {
+        "lat": 24.667269309000062,
+        "lon": 46.73630005000007
+      }
+    },
+    {
+      "sensor_id": 209,
+      "sensor_name": "Sensor 209",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 68.0,
+      "temperature": 25.22,
+      "humidity": 40.67,
+      "battery": 70.6,
+      "location": {
+        "lat": 24.667342743000063,
+        "lon": 46.73623612600005
+      }
+    },
+    {
+      "sensor_id": 210,
+      "sensor_name": "Sensor 210",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 44.82,
+      "temperature": 24.23,
+      "humidity": 61.29,
+      "battery": 74.0,
+      "location": {
+        "lat": 24.667659702000037,
+        "lon": 46.73612732600003
+      }
+    },
+    {
+      "sensor_id": 211,
+      "sensor_name": "Sensor 211",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 37.71,
+      "temperature": 36.64,
+      "humidity": 57.32,
+      "battery": 70.7,
+      "location": {
+        "lat": 24.66676194200005,
+        "lon": 46.73615499600004
+      }
+    },
+    {
+      "sensor_id": 212,
+      "sensor_name": "Sensor 212",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 55.45,
+      "temperature": 34.16,
+      "humidity": 66.1,
+      "battery": 87.7,
+      "location": {
+        "lat": 24.666868093000062,
+        "lon": 46.73624438000007
+      }
+    },
+    {
+      "sensor_id": 213,
+      "sensor_name": "Sensor 213",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 45.71,
+      "temperature": 37.2,
+      "humidity": 33.11,
+      "battery": 85.8,
+      "location": {
+        "lat": 24.666964583000038,
+        "lon": 46.73634200600003
+      }
+    },
+    {
+      "sensor_id": 214,
+      "sensor_name": "Sensor 214",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 58.01,
+      "temperature": 35.6,
+      "humidity": 30.45,
+      "battery": 86.3,
+      "location": {
+        "lat": 24.667145633000075,
+        "lon": 46.736407271000076
+      }
+    },
+    {
+      "sensor_id": 215,
+      "sensor_name": "Sensor 215",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 44.95,
+      "temperature": 37.33,
+      "humidity": 56.71,
+      "battery": 78.4,
+      "location": {
+        "lat": 24.667352479000044,
+        "lon": 46.736560833000055
+      }
+    },
+    {
+      "sensor_id": 216,
+      "sensor_name": "Sensor 216",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 36.05,
+      "temperature": 24.71,
+      "humidity": 60.64,
+      "battery": 82.0,
+      "location": {
+        "lat": 24.66745317300007,
+        "lon": 46.73662501300004
+      }
+    },
+    {
+      "sensor_id": 217,
+      "sensor_name": "Sensor 217",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 28.19,
+      "temperature": 23.98,
+      "humidity": 54.49,
+      "battery": 83.8,
+      "location": {
+        "lat": 24.66741386900003,
+        "lon": 46.73671661900005
+      }
+    },
+    {
+      "sensor_id": 218,
+      "sensor_name": "Sensor 218",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 57.63,
+      "temperature": 25.14,
+      "humidity": 47.32,
+      "battery": 82.9,
+      "location": {
+        "lat": 24.66759225100003,
+        "lon": 46.73684885800003
+      }
+    },
+    {
+      "sensor_id": 219,
+      "sensor_name": "Sensor 219",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 37.08,
+      "temperature": 25.85,
+      "humidity": 50.39,
+      "battery": 79.2,
+      "location": {
+        "lat": 24.66884432300003,
+        "lon": 46.73603686200005
+      }
+    },
+    {
+      "sensor_id": 220,
+      "sensor_name": "Sensor 220",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 43.76,
+      "temperature": 30.92,
+      "humidity": 43.73,
+      "battery": 89.1,
+      "location": {
+        "lat": 24.668792535000023,
+        "lon": 46.73596287200007
+      }
+    },
+    {
+      "sensor_id": 221,
+      "sensor_name": "Sensor 221",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 56.05,
+      "temperature": 25.62,
+      "humidity": 35.63,
+      "battery": 81.3,
+      "location": {
+        "lat": 24.66876141800003,
+        "lon": 46.73617709200005
+      }
+    },
+    {
+      "sensor_id": 222,
+      "sensor_name": "Sensor 222",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 60.61,
+      "temperature": 26.22,
+      "humidity": 45.43,
+      "battery": 78.0,
+      "location": {
+        "lat": 24.668660380000063,
+        "lon": 46.73601605700003
+      }
+    },
+    {
+      "sensor_id": 223,
+      "sensor_name": "Sensor 223",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 39.33,
+      "temperature": 30.74,
+      "humidity": 59.27,
+      "battery": 93.7,
+      "location": {
+        "lat": 24.668647037000028,
+        "lon": 46.73613890400003
+      }
+    },
+    {
+      "sensor_id": 224,
+      "sensor_name": "Sensor 224",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 71.19,
+      "temperature": 32.57,
+      "humidity": 32.4,
+      "battery": 76.2,
+      "location": {
+        "lat": 24.66865920400005,
+        "lon": 46.73633276800007
+      }
+    },
+    {
+      "sensor_id": 225,
+      "sensor_name": "Sensor 225",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 42.54,
+      "temperature": 25.36,
+      "humidity": 33.28,
+      "battery": 88.2,
+      "location": {
+        "lat": 24.668544376000057,
+        "lon": 46.73612181200008
+      }
+    },
+    {
+      "sensor_id": 226,
+      "sensor_name": "Sensor 226",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 70.19,
+      "temperature": 34.21,
+      "humidity": 48.66,
+      "battery": 71.5,
+      "location": {
+        "lat": 24.66850676300004,
+        "lon": 46.73627574100004
+      }
+    },
+    {
+      "sensor_id": 227,
+      "sensor_name": "Sensor 227",
+      "timestamp": "2026-02-07T14:33:54.525599",
+      "moisture": 59.14,
+      "temperature": 20.89,
+      "humidity": 30.99,
+      "battery": 75.0,
+      "location": {
+        "lat": 24.668408975000034,
+        "lon": 46.736250864000056
+      }
+    },
+    {
+      "sensor_id": 228,
+      "sensor_name": "Sensor 228",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 46.85,
+      "temperature": 39.88,
+      "humidity": 67.51,
+      "battery": 86.7,
+      "location": {
+        "lat": 24.66834065100005,
+        "lon": 46.736158326000066
+      }
+    },
+    {
+      "sensor_id": 229,
+      "sensor_name": "Sensor 229",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 67.6,
+      "temperature": 25.83,
+      "humidity": 67.02,
+      "battery": 85.1,
+      "location": {
+        "lat": 24.668264950000037,
+        "lon": 46.736296037000045
+      }
+    },
+    {
+      "sensor_id": 230,
+      "sensor_name": "Sensor 230",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 46.63,
+      "temperature": 26.93,
+      "humidity": 32.23,
+      "battery": 78.2,
+      "location": {
+        "lat": 24.668440067000063,
+        "lon": 46.736463307000065
+      }
+    },
+    {
+      "sensor_id": 231,
+      "sensor_name": "Sensor 231",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 69.36,
+      "temperature": 24.36,
+      "humidity": 65.89,
+      "battery": 80.4,
+      "location": {
+        "lat": 24.668609278000076,
+        "lon": 46.736517940000056
+      }
+    },
+    {
+      "sensor_id": 232,
+      "sensor_name": "Sensor 232",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 34.49,
+      "temperature": 27.32,
+      "humidity": 64.67,
+      "battery": 70.6,
+      "location": {
+        "lat": 24.668768038000053,
+        "lon": 46.736650963000045
+      }
+    },
+    {
+      "sensor_id": 233,
+      "sensor_name": "Sensor 233",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 49.36,
+      "temperature": 25.57,
+      "humidity": 50.1,
+      "battery": 75.8,
+      "location": {
+        "lat": 24.668840789000058,
+        "lon": 46.736774970000056
+      }
+    },
+    {
+      "sensor_id": 234,
+      "sensor_name": "Sensor 234",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 49.41,
+      "temperature": 39.5,
+      "humidity": 36.51,
+      "battery": 94.8,
+      "location": {
+        "lat": 24.668716044000064,
+        "lon": 46.73680731600007
+      }
+    },
+    {
+      "sensor_id": 235,
+      "sensor_name": "Sensor 235",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 46.56,
+      "temperature": 20.37,
+      "humidity": 54.04,
+      "battery": 72.4,
+      "location": {
+        "lat": 24.66863399300007,
+        "lon": 46.736659624000026
+      }
+    },
+    {
+      "sensor_id": 236,
+      "sensor_name": "Sensor 236",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 49.93,
+      "temperature": 30.21,
+      "humidity": 32.5,
+      "battery": 84.9,
+      "location": {
+        "lat": 24.668619999000043,
+        "lon": 46.736840046000054
+      }
+    },
+    {
+      "sensor_id": 237,
+      "sensor_name": "Sensor 237",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 28.61,
+      "temperature": 23.28,
+      "humidity": 68.18,
+      "battery": 87.0,
+      "location": {
+        "lat": 24.66890565800003,
+        "lon": 46.73696169400006
+      }
+    },
+    {
+      "sensor_id": 238,
+      "sensor_name": "Sensor 238",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 46.46,
+      "temperature": 22.18,
+      "humidity": 51.06,
+      "battery": 85.6,
+      "location": {
+        "lat": 24.66885546700007,
+        "lon": 46.73717042200008
+      }
+    },
+    {
+      "sensor_id": 239,
+      "sensor_name": "Sensor 239",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 36.89,
+      "temperature": 25.86,
+      "humidity": 67.76,
+      "battery": 74.2,
+      "location": {
+        "lat": 24.668666122000047,
+        "lon": 46.73741653400003
+      }
+    },
+    {
+      "sensor_id": 240,
+      "sensor_name": "Sensor 240",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 31.4,
+      "temperature": 23.27,
+      "humidity": 69.78,
+      "battery": 89.1,
+      "location": {
+        "lat": 24.668777727000077,
+        "lon": 46.73727669300007
+      }
+    },
+    {
+      "sensor_id": 241,
+      "sensor_name": "Sensor 241",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 44.72,
+      "temperature": 36.54,
+      "humidity": 31.0,
+      "battery": 83.5,
+      "location": {
+        "lat": 24.66869980900003,
+        "lon": 46.73718664300003
+      }
+    },
+    {
+      "sensor_id": 242,
+      "sensor_name": "Sensor 242",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 61.21,
+      "temperature": 21.59,
+      "humidity": 42.03,
+      "battery": 82.7,
+      "location": {
+        "lat": 24.66878058900005,
+        "lon": 46.73702282600004
+      }
+    },
+    {
+      "sensor_id": 243,
+      "sensor_name": "Sensor 243",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 55.46,
+      "temperature": 27.27,
+      "humidity": 56.13,
+      "battery": 94.5,
+      "location": {
+        "lat": 24.668672998000034,
+        "lon": 46.73701875800003
+      }
+    },
+    {
+      "sensor_id": 244,
+      "sensor_name": "Sensor 244",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 34.34,
+      "temperature": 31.56,
+      "humidity": 62.03,
+      "battery": 82.0,
+      "location": {
+        "lat": 24.66850990000006,
+        "lon": 46.73705843600004
+      }
+    },
+    {
+      "sensor_id": 245,
+      "sensor_name": "Sensor 245",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 40.63,
+      "temperature": 37.95,
+      "humidity": 42.9,
+      "battery": 92.5,
+      "location": {
+        "lat": 24.668380226000068,
+        "lon": 46.737103801000046
+      }
+    },
+    {
+      "sensor_id": 246,
+      "sensor_name": "Sensor 246",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 61.28,
+      "temperature": 23.68,
+      "humidity": 36.9,
+      "battery": 94.6,
+      "location": {
+        "lat": 24.668265048000023,
+        "lon": 46.73713627500007
+      }
+    },
+    {
+      "sensor_id": 247,
+      "sensor_name": "Sensor 247",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 60.14,
+      "temperature": 32.55,
+      "humidity": 44.82,
+      "battery": 91.1,
+      "location": {
+        "lat": 24.66826708600007,
+        "lon": 46.73737973600004
+      }
+    },
+    {
+      "sensor_id": 248,
+      "sensor_name": "Sensor 248",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 45.1,
+      "temperature": 23.31,
+      "humidity": 62.36,
+      "battery": 79.4,
+      "location": {
+        "lat": 24.66839475300003,
+        "lon": 46.73730031500003
+      }
+    },
+    {
+      "sensor_id": 249,
+      "sensor_name": "Sensor 249",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 55.72,
+      "temperature": 35.58,
+      "humidity": 59.69,
+      "battery": 74.5,
+      "location": {
+        "lat": 24.66852203600007,
+        "lon": 46.73725491700003
+      }
+    },
+    {
+      "sensor_id": 250,
+      "sensor_name": "Sensor 250",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 31.11,
+      "temperature": 25.96,
+      "humidity": 68.53,
+      "battery": 87.7,
+      "location": {
+        "lat": 24.668481117000056,
+        "lon": 46.73748994500005
+      }
+    },
+    {
+      "sensor_id": 251,
+      "sensor_name": "Sensor 251",
+      "timestamp": "2026-02-07T14:33:54.526599",
+      "moisture": 61.56,
+      "temperature": 31.42,
+      "humidity": 61.76,
+      "battery": 83.0,
+      "location": {
+        "lat": 24.66837588800007,
+        "lon": 46.73748852400007
+      }
+    },
+    {
+      "sensor_id": 252,
+      "sensor_name": "Sensor 252",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 35.89,
+      "temperature": 23.59,
+      "humidity": 39.72,
+      "battery": 84.1,
+      "location": {
+        "lat": 24.66824609400004,
+        "lon": 46.73754435800004
+      }
+    },
+    {
+      "sensor_id": 253,
+      "sensor_name": "Sensor 253",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 67.49,
+      "temperature": 38.52,
+      "humidity": 44.27,
+      "battery": 73.8,
+      "location": {
+        "lat": 24.66835468900007,
+        "lon": 46.73767146800003
+      }
+    },
+    {
+      "sensor_id": 254,
+      "sensor_name": "Sensor 254",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 43.85,
+      "temperature": 27.48,
+      "humidity": 38.59,
+      "battery": 82.0,
+      "location": {
+        "lat": 24.668156544000055,
+        "lon": 46.73784940400003
+      }
+    },
+    {
+      "sensor_id": 255,
+      "sensor_name": "Sensor 255",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 48.06,
+      "temperature": 36.94,
+      "humidity": 58.44,
+      "battery": 87.5,
+      "location": {
+        "lat": 24.668232070000045,
+        "lon": 46.73772739700007
+      }
+    },
+    {
+      "sensor_id": 256,
+      "sensor_name": "Sensor 256",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 46.77,
+      "temperature": 20.92,
+      "humidity": 46.79,
+      "battery": 89.5,
+      "location": {
+        "lat": 24.66844024900007,
+        "lon": 46.73687164800003
+      }
+    },
+    {
+      "sensor_id": 257,
+      "sensor_name": "Sensor 257",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 68.21,
+      "temperature": 28.2,
+      "humidity": 45.69,
+      "battery": 76.4,
+      "location": {
+        "lat": 24.66843992300005,
+        "lon": 46.73668841500006
+      }
+    },
+    {
+      "sensor_id": 258,
+      "sensor_name": "Sensor 258",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 55.65,
+      "temperature": 28.88,
+      "humidity": 32.55,
+      "battery": 71.4,
+      "location": {
+        "lat": 24.668302539000024,
+        "lon": 46.736568770000076
+      }
+    },
+    {
+      "sensor_id": 259,
+      "sensor_name": "Sensor 259",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 43.77,
+      "temperature": 24.83,
+      "humidity": 41.97,
+      "battery": 88.9,
+      "location": {
+        "lat": 24.668135396000025,
+        "lon": 46.73654295500006
+      }
+    },
+    {
+      "sensor_id": 260,
+      "sensor_name": "Sensor 260",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 64.55,
+      "temperature": 35.83,
+      "humidity": 50.07,
+      "battery": 83.7,
+      "location": {
+        "lat": 24.66803152700004,
+        "lon": 46.736633168000026
+      }
+    },
+    {
+      "sensor_id": 261,
+      "sensor_name": "Sensor 261",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 56.31,
+      "temperature": 39.43,
+      "humidity": 38.61,
+      "battery": 81.0,
+      "location": {
+        "lat": 24.668224860000066,
+        "lon": 46.736669806000066
+      }
+    },
+    {
+      "sensor_id": 262,
+      "sensor_name": "Sensor 262",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 38.59,
+      "temperature": 38.87,
+      "humidity": 49.1,
+      "battery": 88.6,
+      "location": {
+        "lat": 24.668333012000062,
+        "lon": 46.73683617200004
+      }
+    },
+    {
+      "sensor_id": 263,
+      "sensor_name": "Sensor 263",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 56.78,
+      "temperature": 29.51,
+      "humidity": 53.18,
+      "battery": 92.9,
+      "location": {
+        "lat": 24.668210630000033,
+        "lon": 46.73687116600007
+      }
+    },
+    {
+      "sensor_id": 264,
+      "sensor_name": "Sensor 264",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 41.86,
+      "temperature": 39.02,
+      "humidity": 68.41,
+      "battery": 72.1,
+      "location": {
+        "lat": 24.668149748000076,
+        "lon": 46.73675517100003
+      }
+    },
+    {
+      "sensor_id": 265,
+      "sensor_name": "Sensor 265",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 43.76,
+      "temperature": 28.8,
+      "humidity": 67.25,
+      "battery": 91.1,
+      "location": {
+        "lat": 24.665944012000068,
+        "lon": 46.73540944200005
+      }
+    },
+    {
+      "sensor_id": 266,
+      "sensor_name": "Sensor 266",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 60.55,
+      "temperature": 22.77,
+      "humidity": 31.84,
+      "battery": 85.0,
+      "location": {
+        "lat": 24.66583860800006,
+        "lon": 46.73552973500006
+      }
+    },
+    {
+      "sensor_id": 267,
+      "sensor_name": "Sensor 267",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 44.1,
+      "temperature": 31.93,
+      "humidity": 55.47,
+      "battery": 88.6,
+      "location": {
+        "lat": 24.66596700100007,
+        "lon": 46.73559821300006
+      }
+    },
+    {
+      "sensor_id": 268,
+      "sensor_name": "Sensor 268",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 37.96,
+      "temperature": 35.62,
+      "humidity": 31.09,
+      "battery": 93.5,
+      "location": {
+        "lat": 24.666109257000073,
+        "lon": 46.73571006800006
+      }
+    },
+    {
+      "sensor_id": 269,
+      "sensor_name": "Sensor 269",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 45.33,
+      "temperature": 25.68,
+      "humidity": 50.19,
+      "battery": 87.4,
+      "location": {
+        "lat": 24.665993400000048,
+        "lon": 46.73580273500005
+      }
+    },
+    {
+      "sensor_id": 270,
+      "sensor_name": "Sensor 270",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 36.94,
+      "temperature": 38.13,
+      "humidity": 52.1,
+      "battery": 94.4,
+      "location": {
+        "lat": 24.666157533000046,
+        "lon": 46.735883476000026
+      }
+    },
+    {
+      "sensor_id": 271,
+      "sensor_name": "Sensor 271",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 31.19,
+      "temperature": 31.53,
+      "humidity": 45.88,
+      "battery": 84.2,
+      "location": {
+        "lat": 24.666278485000078,
+        "lon": 46.73597541100003
+      }
+    },
+    {
+      "sensor_id": 272,
+      "sensor_name": "Sensor 272",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 57.23,
+      "temperature": 35.77,
+      "humidity": 60.68,
+      "battery": 74.6,
+      "location": {
+        "lat": 24.666176845000052,
+        "lon": 46.736080050000055
+      }
+    },
+    {
+      "sensor_id": 273,
+      "sensor_name": "Sensor 273",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 56.6,
+      "temperature": 27.34,
+      "humidity": 32.02,
+      "battery": 80.2,
+      "location": {
+        "lat": 24.666315956000062,
+        "lon": 46.736152600000025
+      }
+    },
+    {
+      "sensor_id": 274,
+      "sensor_name": "Sensor 274",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 65.13,
+      "temperature": 35.78,
+      "humidity": 41.55,
+      "battery": 76.0,
+      "location": {
+        "lat": 24.666477076000035,
+        "lon": 46.73618225800004
+      }
+    },
+    {
+      "sensor_id": 275,
+      "sensor_name": "Sensor 275",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 70.91,
+      "temperature": 32.71,
+      "humidity": 47.16,
+      "battery": 91.5,
+      "location": {
+        "lat": 24.66631086500007,
+        "lon": 46.73628602500003
+      }
+    },
+    {
+      "sensor_id": 276,
+      "sensor_name": "Sensor 276",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 44.06,
+      "temperature": 38.43,
+      "humidity": 39.42,
+      "battery": 79.6,
+      "location": {
+        "lat": 24.66664140100005,
+        "lon": 46.736245988000064
+      }
+    },
+    {
+      "sensor_id": 277,
+      "sensor_name": "Sensor 277",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 63.98,
+      "temperature": 39.16,
+      "humidity": 64.49,
+      "battery": 73.8,
+      "location": {
+        "lat": 24.666706918000045,
+        "lon": 46.736375130000056
+      }
+    },
+    {
+      "sensor_id": 278,
+      "sensor_name": "Sensor 278",
+      "timestamp": "2026-02-07T14:33:54.527599",
+      "moisture": 61.06,
+      "temperature": 38.38,
+      "humidity": 55.21,
+      "battery": 75.6,
+      "location": {
+        "lat": 24.66666995500003,
+        "lon": 46.736471480000034
+      }
+    },
+    {
+      "sensor_id": 279,
+      "sensor_name": "Sensor 279",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 63.61,
+      "temperature": 27.25,
+      "humidity": 45.83,
+      "battery": 94.4,
+      "location": {
+        "lat": 24.66676287100006,
+        "lon": 46.73650414400004
+      }
+    },
+    {
+      "sensor_id": 280,
+      "sensor_name": "Sensor 280",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 57.5,
+      "temperature": 25.05,
+      "humidity": 63.22,
+      "battery": 77.3,
+      "location": {
+        "lat": 24.666694432000043,
+        "lon": 46.736634097000035
+      }
+    },
+    {
+      "sensor_id": 281,
+      "sensor_name": "Sensor 281",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 37.81,
+      "temperature": 29.69,
+      "humidity": 61.08,
+      "battery": 79.9,
+      "location": {
+        "lat": 24.66670344100004,
+        "lon": 46.73689597200007
+      }
+    },
+    {
+      "sensor_id": 282,
+      "sensor_name": "Sensor 282",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 34.16,
+      "temperature": 35.82,
+      "humidity": 45.89,
+      "battery": 73.8,
+      "location": {
+        "lat": 24.66654866300007,
+        "lon": 46.73640964100008
+      }
+    },
+    {
+      "sensor_id": 283,
+      "sensor_name": "Sensor 283",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 48.48,
+      "temperature": 29.02,
+      "humidity": 54.51,
+      "battery": 94.7,
+      "location": {
+        "lat": 24.666452588000027,
+        "lon": 46.73644498900006
+      }
+    },
+    {
+      "sensor_id": 284,
+      "sensor_name": "Sensor 284",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 50.25,
+      "temperature": 21.06,
+      "humidity": 56.61,
+      "battery": 92.6,
+      "location": {
+        "lat": 24.666327726000077,
+        "lon": 46.73648780100007
+      }
+    },
+    {
+      "sensor_id": 285,
+      "sensor_name": "Sensor 285",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 50.91,
+      "temperature": 23.89,
+      "humidity": 66.41,
+      "battery": 73.9,
+      "location": {
+        "lat": 24.666311518000043,
+        "lon": 46.73665248700007
+      }
+    },
+    {
+      "sensor_id": 286,
+      "sensor_name": "Sensor 286",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 68.55,
+      "temperature": 37.85,
+      "humidity": 33.94,
+      "battery": 78.6,
+      "location": {
+        "lat": 24.666447778000077,
+        "lon": 46.73665956000008
+      }
+    },
+    {
+      "sensor_id": 287,
+      "sensor_name": "Sensor 287",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 34.73,
+      "temperature": 20.21,
+      "humidity": 50.26,
+      "battery": 72.4,
+      "location": {
+        "lat": 24.666545772000063,
+        "lon": 46.73666611900006
+      }
+    },
+    {
+      "sensor_id": 288,
+      "sensor_name": "Sensor 288",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 60.86,
+      "temperature": 32.52,
+      "humidity": 67.55,
+      "battery": 80.1,
+      "location": {
+        "lat": 24.666566325000076,
+        "lon": 46.73696479500006
+      }
+    },
+    {
+      "sensor_id": 289,
+      "sensor_name": "Sensor 289",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 59.86,
+      "temperature": 34.15,
+      "humidity": 61.03,
+      "battery": 84.3,
+      "location": {
+        "lat": 24.666486488000032,
+        "lon": 46.73683284100008
+      }
+    },
+    {
+      "sensor_id": 290,
+      "sensor_name": "Sensor 290",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 35.66,
+      "temperature": 33.39,
+      "humidity": 42.17,
+      "battery": 85.7,
+      "location": {
+        "lat": 24.666361093000035,
+        "lon": 46.73692276100007
+      }
+    },
+    {
+      "sensor_id": 291,
+      "sensor_name": "Sensor 291",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 55.95,
+      "temperature": 27.05,
+      "humidity": 46.54,
+      "battery": 87.9,
+      "location": {
+        "lat": 24.66633629100005,
+        "lon": 46.73678893200008
+      }
+    },
+    {
+      "sensor_id": 292,
+      "sensor_name": "Sensor 292",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 60.16,
+      "temperature": 35.72,
+      "humidity": 43.44,
+      "battery": 80.6,
+      "location": {
+        "lat": 24.666275174000077,
+        "lon": 46.73690589600005
+      }
+    },
+    {
+      "sensor_id": 293,
+      "sensor_name": "Sensor 293",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 54.38,
+      "temperature": 31.74,
+      "humidity": 33.19,
+      "battery": 86.0,
+      "location": {
+        "lat": 24.666601138000033,
+        "lon": 46.73727151500003
+      }
+    },
+    {
+      "sensor_id": 294,
+      "sensor_name": "Sensor 294",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 61.9,
+      "temperature": 27.04,
+      "humidity": 30.41,
+      "battery": 82.9,
+      "location": {
+        "lat": 24.666484720000028,
+        "lon": 46.737413907000075
+      }
+    },
+    {
+      "sensor_id": 295,
+      "sensor_name": "Sensor 295",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 70.15,
+      "temperature": 36.23,
+      "humidity": 68.6,
+      "battery": 76.2,
+      "location": {
+        "lat": 24.66636121600004,
+        "lon": 46.737548350000054
+      }
+    },
+    {
+      "sensor_id": 296,
+      "sensor_name": "Sensor 296",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 61.07,
+      "temperature": 31.15,
+      "humidity": 55.6,
+      "battery": 71.5,
+      "location": {
+        "lat": 24.666261272000042,
+        "lon": 46.73771452200003
+      }
+    },
+    {
+      "sensor_id": 297,
+      "sensor_name": "Sensor 297",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 41.73,
+      "temperature": 34.67,
+      "humidity": 57.75,
+      "battery": 79.0,
+      "location": {
+        "lat": 24.66624007400003,
+        "lon": 46.73810948100004
+      }
+    },
+    {
+      "sensor_id": 298,
+      "sensor_name": "Sensor 298",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 47.89,
+      "temperature": 26.64,
+      "humidity": 53.16,
+      "battery": 80.4,
+      "location": {
+        "lat": 24.666288466000026,
+        "lon": 46.73827242100003
+      }
+    },
+    {
+      "sensor_id": 299,
+      "sensor_name": "Sensor 299",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 35.0,
+      "temperature": 26.76,
+      "humidity": 37.99,
+      "battery": 80.3,
+      "location": {
+        "lat": 24.666527297000073,
+        "lon": 46.73851646000003
+      }
+    },
+    {
+      "sensor_id": 300,
+      "sensor_name": "Sensor 300",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 44.06,
+      "temperature": 33.54,
+      "humidity": 34.01,
+      "battery": 84.4,
+      "location": {
+        "lat": 24.665530070000045,
+        "lon": 46.738127373000054
+      }
+    },
+    {
+      "sensor_id": 301,
+      "sensor_name": "Sensor 301",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 58.06,
+      "temperature": 28.36,
+      "humidity": 52.34,
+      "battery": 78.7,
+      "location": {
+        "lat": 24.665568009000026,
+        "lon": 46.73794466000004
+      }
+    },
+    {
+      "sensor_id": 302,
+      "sensor_name": "Sensor 302",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 29.79,
+      "temperature": 34.78,
+      "humidity": 35.0,
+      "battery": 85.9,
+      "location": {
+        "lat": 24.66535342000003,
+        "lon": 46.738096194000036
+      }
+    },
+    {
+      "sensor_id": 303,
+      "sensor_name": "Sensor 303",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 69.44,
+      "temperature": 35.32,
+      "humidity": 44.19,
+      "battery": 91.2,
+      "location": {
+        "lat": 24.665384333000077,
+        "lon": 46.737900299000046
+      }
+    },
+    {
+      "sensor_id": 304,
+      "sensor_name": "Sensor 304",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 57.57,
+      "temperature": 39.49,
+      "humidity": 37.18,
+      "battery": 78.3,
+      "location": {
+        "lat": 24.66517443600003,
+        "lon": 46.73805974900006
+      }
+    },
+    {
+      "sensor_id": 305,
+      "sensor_name": "Sensor 305",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 45.5,
+      "temperature": 27.09,
+      "humidity": 30.73,
+      "battery": 89.1,
+      "location": {
+        "lat": 24.665210133000073,
+        "lon": 46.73786391900006
+      }
+    },
+    {
+      "sensor_id": 306,
+      "sensor_name": "Sensor 306",
+      "timestamp": "2026-02-07T14:33:54.528600",
+      "moisture": 56.01,
+      "temperature": 25.45,
+      "humidity": 45.74,
+      "battery": 86.1,
+      "location": {
+        "lat": 24.665033305000065,
+        "lon": 46.737848443000075
+      }
+    },
+    {
+      "sensor_id": 307,
+      "sensor_name": "Sensor 307",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 45.9,
+      "temperature": 39.63,
+      "humidity": 47.75,
+      "battery": 94.2,
+      "location": {
+        "lat": 24.665002539000056,
+        "lon": 46.73803125200004
+      }
+    },
+    {
+      "sensor_id": 308,
+      "sensor_name": "Sensor 308",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 37.53,
+      "temperature": 22.39,
+      "humidity": 31.91,
+      "battery": 90.0,
+      "location": {
+        "lat": 24.664809236000053,
+        "lon": 46.73799199600006
+      }
+    },
+    {
+      "sensor_id": 309,
+      "sensor_name": "Sensor 309",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 38.35,
+      "temperature": 22.22,
+      "humidity": 62.69,
+      "battery": 90.7,
+      "location": {
+        "lat": 24.664854263000052,
+        "lon": 46.737817232000054
+      }
+    },
+    {
+      "sensor_id": 310,
+      "sensor_name": "Sensor 310",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 49.24,
+      "temperature": 29.29,
+      "humidity": 38.84,
+      "battery": 82.8,
+      "location": {
+        "lat": 24.664613365000037,
+        "lon": 46.737968410000065
+      }
+    },
+    {
+      "sensor_id": 311,
+      "sensor_name": "Sensor 311",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 64.61,
+      "temperature": 20.52,
+      "humidity": 38.16,
+      "battery": 71.1,
+      "location": {
+        "lat": 24.664458267000043,
+        "lon": 46.73793490500003
+      }
+    },
+    {
+      "sensor_id": 312,
+      "sensor_name": "Sensor 312",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 33.93,
+      "temperature": 38.7,
+      "humidity": 55.2,
+      "battery": 74.2,
+      "location": {
+        "lat": 24.66454253300003,
+        "lon": 46.738098328000035
+      }
+    },
+    {
+      "sensor_id": 313,
+      "sensor_name": "Sensor 313",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 64.03,
+      "temperature": 20.67,
+      "humidity": 58.99,
+      "battery": 90.9,
+      "location": {
+        "lat": 24.66447122900007,
+        "lon": 46.73827011800006
+      }
+    },
+    {
+      "sensor_id": 314,
+      "sensor_name": "Sensor 314",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 60.87,
+      "temperature": 38.75,
+      "humidity": 66.4,
+      "battery": 73.1,
+      "location": {
+        "lat": 24.664730492000047,
+        "lon": 46.73818724400007
+      }
+    },
+    {
+      "sensor_id": 315,
+      "sensor_name": "Sensor 315",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 29.88,
+      "temperature": 28.07,
+      "humidity": 32.26,
+      "battery": 74.7,
+      "location": {
+        "lat": 24.66468059400006,
+        "lon": 46.73836979300006
+      }
+    },
+    {
+      "sensor_id": 316,
+      "sensor_name": "Sensor 316",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 63.33,
+      "temperature": 24.73,
+      "humidity": 45.54,
+      "battery": 81.1,
+      "location": {
+        "lat": 24.664673507000032,
+        "lon": 46.738573863000056
+      }
+    },
+    {
+      "sensor_id": 317,
+      "sensor_name": "Sensor 317",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 52.08,
+      "temperature": 28.04,
+      "humidity": 66.18,
+      "battery": 91.2,
+      "location": {
+        "lat": 24.664890254000056,
+        "lon": 46.73865531600006
+      }
+    },
+    {
+      "sensor_id": 318,
+      "sensor_name": "Sensor 318",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 57.81,
+      "temperature": 23.07,
+      "humidity": 34.61,
+      "battery": 92.9,
+      "location": {
+        "lat": 24.66494050600005,
+        "lon": 46.73844136000008
+      }
+    },
+    {
+      "sensor_id": 319,
+      "sensor_name": "Sensor 319",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 55.09,
+      "temperature": 38.43,
+      "humidity": 37.37,
+      "battery": 94.7,
+      "location": {
+        "lat": 24.665104815000063,
+        "lon": 46.73829438300004
+      }
+    },
+    {
+      "sensor_id": 320,
+      "sensor_name": "Sensor 320",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 30.92,
+      "temperature": 28.8,
+      "humidity": 51.47,
+      "battery": 89.8,
+      "location": {
+        "lat": 24.665075407000074,
+        "lon": 46.73878084000006
+      }
+    },
+    {
+      "sensor_id": 321,
+      "sensor_name": "Sensor 321",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 54.16,
+      "temperature": 27.45,
+      "humidity": 50.27,
+      "battery": 82.7,
+      "location": {
+        "lat": 24.665166464000038,
+        "lon": 46.73855434800004
+      }
+    },
+    {
+      "sensor_id": 322,
+      "sensor_name": "Sensor 322",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 73.47,
+      "temperature": 31.9,
+      "humidity": 57.5,
+      "battery": 79.7,
+      "location": {
+        "lat": 24.66536461000004,
+        "lon": 46.73837641800003
+      }
+    },
+    {
+      "sensor_id": 323,
+      "sensor_name": "Sensor 323",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 51.06,
+      "temperature": 26.07,
+      "humidity": 54.13,
+      "battery": 76.9,
+      "location": {
+        "lat": 24.66546762300004,
+        "lon": 46.738574122000045
+      }
+    },
+    {
+      "sensor_id": 324,
+      "sensor_name": "Sensor 324",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 37.66,
+      "temperature": 25.71,
+      "humidity": 58.24,
+      "battery": 77.6,
+      "location": {
+        "lat": 24.665307771000073,
+        "lon": 46.73874995300008
+      }
+    },
+    {
+      "sensor_id": 325,
+      "sensor_name": "Sensor 325",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 57.89,
+      "temperature": 20.21,
+      "humidity": 32.21,
+      "battery": 94.9,
+      "location": {
+        "lat": 24.665627090000044,
+        "lon": 46.73864433300008
+      }
+    },
+    {
+      "sensor_id": 326,
+      "sensor_name": "Sensor 326",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 65.78,
+      "temperature": 22.78,
+      "humidity": 51.15,
+      "battery": 70.1,
+      "location": {
+        "lat": 24.665560954000057,
+        "lon": 46.73835813100004
+      }
+    },
+    {
+      "sensor_id": 327,
+      "sensor_name": "Sensor 327",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 64.59,
+      "temperature": 35.97,
+      "humidity": 31.13,
+      "battery": 83.1,
+      "location": {
+        "lat": 24.66576311400007,
+        "lon": 46.73846032800003
+      }
+    },
+    {
+      "sensor_id": 328,
+      "sensor_name": "Sensor 328",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 45.91,
+      "temperature": 32.16,
+      "humidity": 57.43,
+      "battery": 75.8,
+      "location": {
+        "lat": 24.665846788000067,
+        "lon": 46.73825205800006
+      }
+    },
+    {
+      "sensor_id": 329,
+      "sensor_name": "Sensor 329",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 44.82,
+      "temperature": 36.82,
+      "humidity": 69.18,
+      "battery": 89.2,
+      "location": {
+        "lat": 24.665914195000028,
+        "lon": 46.738001687000065
+      }
+    },
+    {
+      "sensor_id": 330,
+      "sensor_name": "Sensor 330",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 42.67,
+      "temperature": 35.93,
+      "humidity": 53.32,
+      "battery": 75.1,
+      "location": {
+        "lat": 24.665928455000028,
+        "lon": 46.73779771400007
+      }
+    },
+    {
+      "sensor_id": 331,
+      "sensor_name": "Sensor 331",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 39.82,
+      "temperature": 30.74,
+      "humidity": 40.61,
+      "battery": 92.6,
+      "location": {
+        "lat": 24.665776400000027,
+        "lon": 46.73791868300003
+      }
+    },
+    {
+      "sensor_id": 332,
+      "sensor_name": "Sensor 332",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 38.08,
+      "temperature": 30.58,
+      "humidity": 43.37,
+      "battery": 90.1,
+      "location": {
+        "lat": 24.665817262000076,
+        "lon": 46.73768889300004
+      }
+    },
+    {
+      "sensor_id": 333,
+      "sensor_name": "Sensor 333",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 69.8,
+      "temperature": 35.84,
+      "humidity": 67.61,
+      "battery": 79.7,
+      "location": {
+        "lat": 24.665821573000073,
+        "lon": 46.737518813000065
+      }
+    },
+    {
+      "sensor_id": 334,
+      "sensor_name": "Sensor 334",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 61.68,
+      "temperature": 38.86,
+      "humidity": 68.0,
+      "battery": 70.2,
+      "location": {
+        "lat": 24.665649617000042,
+        "lon": 46.737707569000065
+      }
+    },
+    {
+      "sensor_id": 335,
+      "sensor_name": "Sensor 335",
+      "timestamp": "2026-02-07T14:33:54.529600",
+      "moisture": 26.97,
+      "temperature": 33.16,
+      "humidity": 37.07,
+      "battery": 87.0,
+      "location": {
+        "lat": 24.665452092000066,
+        "lon": 46.73761852300004
+      }
+    },
+    {
+      "sensor_id": 336,
+      "sensor_name": "Sensor 336",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 60.8,
+      "temperature": 28.57,
+      "humidity": 41.96,
+      "battery": 85.0,
+      "location": {
+        "lat": 24.66519105800006,
+        "lon": 46.737646408000046
+      }
+    },
+    {
+      "sensor_id": 337,
+      "sensor_name": "Sensor 337",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 70.79,
+      "temperature": 21.47,
+      "humidity": 42.48,
+      "battery": 91.8,
+      "location": {
+        "lat": 24.66504402100003,
+        "lon": 46.73753448800005
+      }
+    },
+    {
+      "sensor_id": 338,
+      "sensor_name": "Sensor 338",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 36.17,
+      "temperature": 21.74,
+      "humidity": 54.72,
+      "battery": 73.8,
+      "location": {
+        "lat": 24.664882754000075,
+        "lon": 46.73762392300006
+      }
+    },
+    {
+      "sensor_id": 339,
+      "sensor_name": "Sensor 339",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 49.9,
+      "temperature": 31.75,
+      "humidity": 47.96,
+      "battery": 93.3,
+      "location": {
+        "lat": 24.66483232300004,
+        "lon": 46.737429546000044
+      }
+    },
+    {
+      "sensor_id": 340,
+      "sensor_name": "Sensor 340",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 70.19,
+      "temperature": 28.41,
+      "humidity": 59.4,
+      "battery": 91.1,
+      "location": {
+        "lat": 24.664667896000026,
+        "lon": 46.73737497700006
+      }
+    },
+    {
+      "sensor_id": 341,
+      "sensor_name": "Sensor 341",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 32.84,
+      "temperature": 34.37,
+      "humidity": 32.92,
+      "battery": 85.9,
+      "location": {
+        "lat": 24.664683929000034,
+        "lon": 46.737650030000054
+      }
+    },
+    {
+      "sensor_id": 342,
+      "sensor_name": "Sensor 342",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 60.66,
+      "temperature": 26.62,
+      "humidity": 43.82,
+      "battery": 94.5,
+      "location": {
+        "lat": 24.664572560000067,
+        "lon": 46.73755691300005
+      }
+    },
+    {
+      "sensor_id": 343,
+      "sensor_name": "Sensor 343",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 67.68,
+      "temperature": 31.11,
+      "humidity": 32.68,
+      "battery": 74.8,
+      "location": {
+        "lat": 24.664505921000057,
+        "lon": 46.73773923700003
+      }
+    },
+    {
+      "sensor_id": 344,
+      "sensor_name": "Sensor 344",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 40.6,
+      "temperature": 38.78,
+      "humidity": 66.6,
+      "battery": 72.1,
+      "location": {
+        "lat": 24.66571560600005,
+        "lon": 46.73737080300003
+      }
+    },
+    {
+      "sensor_id": 345,
+      "sensor_name": "Sensor 345",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 55.42,
+      "temperature": 26.36,
+      "humidity": 54.3,
+      "battery": 77.1,
+      "location": {
+        "lat": 24.665578163000077,
+        "lon": 46.73725639300005
+      }
+    },
+    {
+      "sensor_id": 346,
+      "sensor_name": "Sensor 346",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 50.77,
+      "temperature": 36.37,
+      "humidity": 43.5,
+      "battery": 89.0,
+      "location": {
+        "lat": 24.665518700000064,
+        "lon": 46.737438815000075
+      }
+    },
+    {
+      "sensor_id": 347,
+      "sensor_name": "Sensor 347",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 49.25,
+      "temperature": 39.74,
+      "humidity": 49.19,
+      "battery": 70.0,
+      "location": {
+        "lat": 24.665416926000034,
+        "lon": 46.73734321100005
+      }
+    },
+    {
+      "sensor_id": 348,
+      "sensor_name": "Sensor 348",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 48.5,
+      "temperature": 32.22,
+      "humidity": 61.08,
+      "battery": 91.8,
+      "location": {
+        "lat": 24.66542835100006,
+        "lon": 46.73717846200003
+      }
+    },
+    {
+      "sensor_id": 349,
+      "sensor_name": "Sensor 349",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 60.29,
+      "temperature": 37.24,
+      "humidity": 40.38,
+      "battery": 74.9,
+      "location": {
+        "lat": 24.665303460000075,
+        "lon": 46.737435908000066
+      }
+    },
+    {
+      "sensor_id": 350,
+      "sensor_name": "Sensor 350",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 49.15,
+      "temperature": 24.75,
+      "humidity": 51.47,
+      "battery": 93.5,
+      "location": {
+        "lat": 24.665193832000057,
+        "lon": 46.73740040100006
+      }
+    },
+    {
+      "sensor_id": 351,
+      "sensor_name": "Sensor 351",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 27.74,
+      "temperature": 32.47,
+      "humidity": 32.47,
+      "battery": 71.2,
+      "location": {
+        "lat": 24.66526469200005,
+        "lon": 46.73726786600008
+      }
+    },
+    {
+      "sensor_id": 352,
+      "sensor_name": "Sensor 352",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 52.14,
+      "temperature": 22.12,
+      "humidity": 41.53,
+      "battery": 84.7,
+      "location": {
+        "lat": 24.665306972000053,
+        "lon": 46.73712447500003
+      }
+    },
+    {
+      "sensor_id": 353,
+      "sensor_name": "Sensor 353",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 30.97,
+      "temperature": 21.37,
+      "humidity": 45.45,
+      "battery": 78.5,
+      "location": {
+        "lat": 24.665182404000063,
+        "lon": 46.73714111500004
+      }
+    },
+    {
+      "sensor_id": 354,
+      "sensor_name": "Sensor 354",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 43.7,
+      "temperature": 26.29,
+      "humidity": 35.88,
+      "battery": 73.6,
+      "location": {
+        "lat": 24.66512595300003,
+        "lon": 46.73726861000006
+      }
+    },
+    {
+      "sensor_id": 355,
+      "sensor_name": "Sensor 355",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 45.12,
+      "temperature": 25.48,
+      "humidity": 42.26,
+      "battery": 85.1,
+      "location": {
+        "lat": 24.66509149700005,
+        "lon": 46.73735452200003
+      }
+    },
+    {
+      "sensor_id": 356,
+      "sensor_name": "Sensor 356",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 67.54,
+      "temperature": 31.95,
+      "humidity": 32.88,
+      "battery": 80.4,
+      "location": {
+        "lat": 24.664977145000023,
+        "lon": 46.73731371500003
+      }
+    },
+    {
+      "sensor_id": 357,
+      "sensor_name": "Sensor 357",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 56.61,
+      "temperature": 36.22,
+      "humidity": 57.61,
+      "battery": 81.8,
+      "location": {
+        "lat": 24.665038911000067,
+        "lon": 46.737139177000074
+      }
+    },
+    {
+      "sensor_id": 358,
+      "sensor_name": "Sensor 358",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 63.47,
+      "temperature": 29.02,
+      "humidity": 33.76,
+      "battery": 94.0,
+      "location": {
+        "lat": 24.664949656000033,
+        "lon": 46.73720602700007
+      }
+    },
+    {
+      "sensor_id": 359,
+      "sensor_name": "Sensor 359",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 42.54,
+      "temperature": 38.81,
+      "humidity": 55.99,
+      "battery": 73.6,
+      "location": {
+        "lat": 24.666516673000046,
+        "lon": 46.73712575600007
+      }
+    },
+    {
+      "sensor_id": 360,
+      "sensor_name": "Sensor 360",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 65.79,
+      "temperature": 25.9,
+      "humidity": 50.95,
+      "battery": 72.6,
+      "location": {
+        "lat": 24.666398334000064,
+        "lon": 46.73712023100006
+      }
+    },
+    {
+      "sensor_id": 361,
+      "sensor_name": "Sensor 361",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 57.38,
+      "temperature": 22.51,
+      "humidity": 52.56,
+      "battery": 73.5,
+      "location": {
+        "lat": 24.666233627000054,
+        "lon": 46.73709052400005
+      }
+    },
+    {
+      "sensor_id": 362,
+      "sensor_name": "Sensor 362",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 61.93,
+      "temperature": 37.79,
+      "humidity": 31.84,
+      "battery": 79.8,
+      "location": {
+        "lat": 24.666285754000057,
+        "lon": 46.737240427000074
+      }
+    },
+    {
+      "sensor_id": 363,
+      "sensor_name": "Sensor 363",
+      "timestamp": "2026-02-07T14:33:54.530600",
+      "moisture": 26.73,
+      "temperature": 39.06,
+      "humidity": 38.95,
+      "battery": 82.4,
+      "location": {
+        "lat": 24.66634527900004,
+        "lon": 46.73737079800003
+      }
+    },
+    {
+      "sensor_id": 364,
+      "sensor_name": "Sensor 364",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 43.46,
+      "temperature": 24.21,
+      "humidity": 59.09,
+      "battery": 81.3,
+      "location": {
+        "lat": 24.66619270500007,
+        "lon": 46.73721953900008
+      }
+    },
+    {
+      "sensor_id": 365,
+      "sensor_name": "Sensor 365",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 47.89,
+      "temperature": 38.55,
+      "humidity": 51.59,
+      "battery": 80.2,
+      "location": {
+        "lat": 24.666161615000078,
+        "lon": 46.737431138000034
+      }
+    },
+    {
+      "sensor_id": 366,
+      "sensor_name": "Sensor 366",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 42.31,
+      "temperature": 24.64,
+      "humidity": 44.77,
+      "battery": 72.3,
+      "location": {
+        "lat": 24.666098241000043,
+        "lon": 46.73764230100005
+      }
+    },
+    {
+      "sensor_id": 367,
+      "sensor_name": "Sensor 367",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 57.38,
+      "temperature": 20.73,
+      "humidity": 50.92,
+      "battery": 88.0,
+      "location": {
+        "lat": 24.66606041800003,
+        "lon": 46.73749651900005
+      }
+    },
+    {
+      "sensor_id": 368,
+      "sensor_name": "Sensor 368",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 61.36,
+      "temperature": 25.31,
+      "humidity": 35.75,
+      "battery": 73.2,
+      "location": {
+        "lat": 24.666025338000054,
+        "lon": 46.73736933400005
+      }
+    },
+    {
+      "sensor_id": 369,
+      "sensor_name": "Sensor 369",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 52.36,
+      "temperature": 20.32,
+      "humidity": 42.7,
+      "battery": 80.0,
+      "location": {
+        "lat": 24.666137612000057,
+        "lon": 46.73733265700008
+      }
+    },
+    {
+      "sensor_id": 370,
+      "sensor_name": "Sensor 370",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 38.93,
+      "temperature": 25.5,
+      "humidity": 66.68,
+      "battery": 93.7,
+      "location": {
+        "lat": 24.666079921000062,
+        "lon": 46.737031125000044
+      }
+    },
+    {
+      "sensor_id": 371,
+      "sensor_name": "Sensor 371",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 64.63,
+      "temperature": 25.85,
+      "humidity": 30.41,
+      "battery": 94.0,
+      "location": {
+        "lat": 24.66594949100005,
+        "lon": 46.73722829600007
+      }
+    },
+    {
+      "sensor_id": 372,
+      "sensor_name": "Sensor 372",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 61.71,
+      "temperature": 26.14,
+      "humidity": 31.72,
+      "battery": 80.6,
+      "location": {
+        "lat": 24.66599836200004,
+        "lon": 46.73713681900006
+      }
+    },
+    {
+      "sensor_id": 373,
+      "sensor_name": "Sensor 373",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 42.92,
+      "temperature": 34.11,
+      "humidity": 56.87,
+      "battery": 71.1,
+      "location": {
+        "lat": 24.665913045000025,
+        "lon": 46.73706656400003
+      }
+    },
+    {
+      "sensor_id": 374,
+      "sensor_name": "Sensor 374",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 37.22,
+      "temperature": 37.14,
+      "humidity": 35.28,
+      "battery": 94.4,
+      "location": {
+        "lat": 24.665845088000026,
+        "lon": 46.73698398000005
+      }
+    },
+    {
+      "sensor_id": 375,
+      "sensor_name": "Sensor 375",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 65.95,
+      "temperature": 28.04,
+      "humidity": 38.78,
+      "battery": 71.8,
+      "location": {
+        "lat": 24.66578398300004,
+        "lon": 46.73714230100006
+      }
+    },
+    {
+      "sensor_id": 376,
+      "sensor_name": "Sensor 376",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 54.04,
+      "temperature": 39.98,
+      "humidity": 57.44,
+      "battery": 92.5,
+      "location": {
+        "lat": 24.665722216000063,
+        "lon": 46.73702001400005
+      }
+    },
+    {
+      "sensor_id": 377,
+      "sensor_name": "Sensor 377",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 49.49,
+      "temperature": 27.42,
+      "humidity": 66.39,
+      "battery": 92.7,
+      "location": {
+        "lat": 24.665588855000067,
+        "lon": 46.73696795700005
+      }
+    },
+    {
+      "sensor_id": 378,
+      "sensor_name": "Sensor 378",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 42.94,
+      "temperature": 21.44,
+      "humidity": 41.56,
+      "battery": 87.7,
+      "location": {
+        "lat": 24.665451549000068,
+        "lon": 46.73692631700004
+      }
+    },
+    {
+      "sensor_id": 379,
+      "sensor_name": "Sensor 379",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 42.23,
+      "temperature": 36.23,
+      "humidity": 41.67,
+      "battery": 88.9,
+      "location": {
+        "lat": 24.665293104000057,
+        "lon": 46.736892768000075
+      }
+    },
+    {
+      "sensor_id": 380,
+      "sensor_name": "Sensor 380",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 47.62,
+      "temperature": 23.41,
+      "humidity": 32.5,
+      "battery": 80.0,
+      "location": {
+        "lat": 24.665132485000072,
+        "lon": 46.736882225000045
+      }
+    },
+    {
+      "sensor_id": 381,
+      "sensor_name": "Sensor 381",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 48.95,
+      "temperature": 25.51,
+      "humidity": 46.91,
+      "battery": 73.7,
+      "location": {
+        "lat": 24.66497430000004,
+        "lon": 46.73682564500007
+      }
+    },
+    {
+      "sensor_id": 382,
+      "sensor_name": "Sensor 382",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 58.04,
+      "temperature": 28.01,
+      "humidity": 48.97,
+      "battery": 70.9,
+      "location": {
+        "lat": 24.66493261100004,
+        "lon": 46.73695909800006
+      }
+    },
+    {
+      "sensor_id": 383,
+      "sensor_name": "Sensor 383",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 53.13,
+      "temperature": 27.89,
+      "humidity": 51.48,
+      "battery": 90.0,
+      "location": {
+        "lat": 24.66481748500007,
+        "lon": 46.73681724700003
+      }
+    },
+    {
+      "sensor_id": 384,
+      "sensor_name": "Sensor 384",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 68.65,
+      "temperature": 25.91,
+      "humidity": 38.87,
+      "battery": 93.2,
+      "location": {
+        "lat": 24.664752105000048,
+        "lon": 46.73701529300007
+      }
+    },
+    {
+      "sensor_id": 385,
+      "sensor_name": "Sensor 385",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 45.43,
+      "temperature": 20.65,
+      "humidity": 56.54,
+      "battery": 70.1,
+      "location": {
+        "lat": 24.66465903900007,
+        "lon": 46.73678369700008
+      }
+    },
+    {
+      "sensor_id": 386,
+      "sensor_name": "Sensor 386",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 67.43,
+      "temperature": 20.18,
+      "humidity": 38.79,
+      "battery": 86.3,
+      "location": {
+        "lat": 24.664753309000048,
+        "lon": 46.73690851600003
+      }
+    },
+    {
+      "sensor_id": 387,
+      "sensor_name": "Sensor 387",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 57.88,
+      "temperature": 37.02,
+      "humidity": 49.46,
+      "battery": 94.8,
+      "location": {
+        "lat": 24.66509055800003,
+        "lon": 46.73669738700005
+      }
+    },
+    {
+      "sensor_id": 388,
+      "sensor_name": "Sensor 388",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 40.3,
+      "temperature": 34.53,
+      "humidity": 56.5,
+      "battery": 70.2,
+      "location": {
+        "lat": 24.664970991000075,
+        "lon": 46.736609919000045
+      }
+    },
+    {
+      "sensor_id": 389,
+      "sensor_name": "Sensor 389",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 51.83,
+      "temperature": 21.82,
+      "humidity": 32.78,
+      "battery": 78.1,
+      "location": {
+        "lat": 24.664917135000053,
+        "lon": 46.73646470600005
+      }
+    },
+    {
+      "sensor_id": 390,
+      "sensor_name": "Sensor 390",
+      "timestamp": "2026-02-07T14:33:54.531600",
+      "moisture": 38.33,
+      "temperature": 34.39,
+      "humidity": 32.05,
+      "battery": 71.5,
+      "location": {
+        "lat": 24.664809993000063,
+        "lon": 46.73646326100004
+      }
+    },
+    {
+      "sensor_id": 391,
+      "sensor_name": "Sensor 391",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 43.68,
+      "temperature": 36.12,
+      "humidity": 59.44,
+      "battery": 92.9,
+      "location": {
+        "lat": 24.664867911000044,
+        "lon": 46.73658758800008
+      }
+    },
+    {
+      "sensor_id": 392,
+      "sensor_name": "Sensor 392",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 68.54,
+      "temperature": 39.09,
+      "humidity": 37.17,
+      "battery": 70.4,
+      "location": {
+        "lat": 24.66472574100004,
+        "lon": 46.736638019000054
+      }
+    },
+    {
+      "sensor_id": 393,
+      "sensor_name": "Sensor 393",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 59.65,
+      "temperature": 28.99,
+      "humidity": 35.14,
+      "battery": 80.8,
+      "location": {
+        "lat": 24.664702096000042,
+        "lon": 46.736528812000074
+      }
+    },
+    {
+      "sensor_id": 394,
+      "sensor_name": "Sensor 394",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 36.12,
+      "temperature": 32.75,
+      "humidity": 41.93,
+      "battery": 78.9,
+      "location": {
+        "lat": 24.66467646700005,
+        "lon": 46.736425860000054
+      }
+    },
+    {
+      "sensor_id": 395,
+      "sensor_name": "Sensor 395",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 56.65,
+      "temperature": 38.08,
+      "humidity": 39.17,
+      "battery": 77.4,
+      "location": {
+        "lat": 24.664901001000032,
+        "lon": 46.736368164000055
+      }
+    },
+    {
+      "sensor_id": 396,
+      "sensor_name": "Sensor 396",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 64.84,
+      "temperature": 30.22,
+      "humidity": 42.07,
+      "battery": 88.8,
+      "location": {
+        "lat": 24.664719691000073,
+        "lon": 46.73632593200006
+      }
+    },
+    {
+      "sensor_id": 397,
+      "sensor_name": "Sensor 397",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 51.72,
+      "temperature": 23.54,
+      "humidity": 62.32,
+      "battery": 77.7,
+      "location": {
+        "lat": 24.66487733300005,
+        "lon": 46.73626105200003
+      }
+    },
+    {
+      "sensor_id": 398,
+      "sensor_name": "Sensor 398",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 54.55,
+      "temperature": 20.7,
+      "humidity": 63.97,
+      "battery": 89.6,
+      "location": {
+        "lat": 24.664762773000064,
+        "lon": 46.736238566000054
+      }
+    },
+    {
+      "sensor_id": 399,
+      "sensor_name": "Sensor 399",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 59.73,
+      "temperature": 34.15,
+      "humidity": 64.44,
+      "battery": 76.7,
+      "location": {
+        "lat": 24.664889944000038,
+        "lon": 46.736160710000036
+      }
+    },
+    {
+      "sensor_id": 400,
+      "sensor_name": "Sensor 400",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 53.38,
+      "temperature": 28.96,
+      "humidity": 64.02,
+      "battery": 70.9,
+      "location": {
+        "lat": 24.664807887000052,
+        "lon": 46.736140757000044
+      }
+    },
+    {
+      "sensor_id": 401,
+      "sensor_name": "Sensor 401",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 65.78,
+      "temperature": 25.95,
+      "humidity": 51.46,
+      "battery": 75.1,
+      "location": {
+        "lat": 24.664881510000043,
+        "lon": 46.73606008400003
+      }
+    },
+    {
+      "sensor_id": 402,
+      "sensor_name": "Sensor 402",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 56.02,
+      "temperature": 38.44,
+      "humidity": 66.87,
+      "battery": 88.7,
+      "location": {
+        "lat": 24.664941812000052,
+        "lon": 46.735972950000075
+      }
+    },
+    {
+      "sensor_id": 403,
+      "sensor_name": "Sensor 403",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 44.47,
+      "temperature": 35.66,
+      "humidity": 61.75,
+      "battery": 80.5,
+      "location": {
+        "lat": 24.665015435000043,
+        "lon": 46.73589227900004
+      }
+    },
+    {
+      "sensor_id": 404,
+      "sensor_name": "Sensor 404",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 47.63,
+      "temperature": 24.54,
+      "humidity": 32.64,
+      "battery": 73.1,
+      "location": {
+        "lat": 24.66509856500005,
+        "lon": 46.73581696800005
+      }
+    },
+    {
+      "sensor_id": 406,
+      "sensor_name": "Sensor 406",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 44.41,
+      "temperature": 27.46,
+      "humidity": 62.28,
+      "battery": 93.3,
+      "location": {
+        "lat": 24.66594930900004,
+        "lon": 46.735980022000035
+      }
+    },
+    {
+      "sensor_id": 407,
+      "sensor_name": "Sensor 407",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 41.56,
+      "temperature": 37.93,
+      "humidity": 31.1,
+      "battery": 76.1,
+      "location": {
+        "lat": 24.666008532000035,
+        "lon": 46.73607348100006
+      }
+    },
+    {
+      "sensor_id": 408,
+      "sensor_name": "Sensor 408",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 32.72,
+      "temperature": 32.06,
+      "humidity": 55.33,
+      "battery": 85.9,
+      "location": {
+        "lat": 24.666047525000067,
+        "lon": 46.73617923200004
+      }
+    },
+    {
+      "sensor_id": 409,
+      "sensor_name": "Sensor 409",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 51.8,
+      "temperature": 28.05,
+      "humidity": 66.46,
+      "battery": 90.1,
+      "location": {
+        "lat": 24.666077785000027,
+        "lon": 46.73629585800006
+      }
+    },
+    {
+      "sensor_id": 410,
+      "sensor_name": "Sensor 410",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 62.55,
+      "temperature": 31.6,
+      "humidity": 59.78,
+      "battery": 88.6,
+      "location": {
+        "lat": 24.666145564000033,
+        "lon": 46.73639414400003
+      }
+    },
+    {
+      "sensor_id": 411,
+      "sensor_name": "Sensor 411",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 29.99,
+      "temperature": 33.58,
+      "humidity": 54.44,
+      "battery": 94.9,
+      "location": {
+        "lat": 24.66603675700003,
+        "lon": 46.73637068800008
+      }
+    },
+    {
+      "sensor_id": 412,
+      "sensor_name": "Sensor 412",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 49.38,
+      "temperature": 27.16,
+      "humidity": 44.8,
+      "battery": 78.9,
+      "location": {
+        "lat": 24.66615445800005,
+        "lon": 46.73649634800006
+      }
+    },
+    {
+      "sensor_id": 413,
+      "sensor_name": "Sensor 413",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 35.94,
+      "temperature": 29.54,
+      "humidity": 40.06,
+      "battery": 70.4,
+      "location": {
+        "lat": 24.66604852100005,
+        "lon": 46.73647293000005
+      }
+    },
+    {
+      "sensor_id": 414,
+      "sensor_name": "Sensor 414",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 41.5,
+      "temperature": 31.44,
+      "humidity": 49.22,
+      "battery": 87.3,
+      "location": {
+        "lat": 24.666126487000042,
+        "lon": 46.73660119400006
+      }
+    },
+    {
+      "sensor_id": 415,
+      "sensor_name": "Sensor 415",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 43.1,
+      "temperature": 20.96,
+      "humidity": 43.93,
+      "battery": 80.3,
+      "location": {
+        "lat": 24.666000449000023,
+        "lon": 46.73657855300007
+      }
+    },
+    {
+      "sensor_id": 416,
+      "sensor_name": "Sensor 416",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 51.94,
+      "temperature": 30.36,
+      "humidity": 49.18,
+      "battery": 90.2,
+      "location": {
+        "lat": 24.666169382000078,
+        "lon": 46.73670019200006
+      }
+    },
+    {
+      "sensor_id": 417,
+      "sensor_name": "Sensor 417",
+      "timestamp": "2026-02-07T14:33:54.532601",
+      "moisture": 36.3,
+      "temperature": 33.42,
+      "humidity": 53.71,
+      "battery": 86.1,
+      "location": {
+        "lat": 24.666035691000047,
+        "lon": 46.736677447000034
+      }
+    },
+    {
+      "sensor_id": 418,
+      "sensor_name": "Sensor 418",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 57.07,
+      "temperature": 32.4,
+      "humidity": 60.89,
+      "battery": 80.7,
+      "location": {
+        "lat": 24.66590594400003,
+        "lon": 46.73664428600006
+      }
+    },
+    {
+      "sensor_id": 419,
+      "sensor_name": "Sensor 419",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 67.14,
+      "temperature": 26.62,
+      "humidity": 56.15,
+      "battery": 74.8,
+      "location": {
+        "lat": 24.666131946000064,
+        "lon": 46.73679601100008
+      }
+    },
+    {
+      "sensor_id": 420,
+      "sensor_name": "Sensor 420",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 56.6,
+      "temperature": 28.22,
+      "humidity": 59.97,
+      "battery": 71.4,
+      "location": {
+        "lat": 24.66600595400007,
+        "lon": 46.736769182000046
+      }
+    },
+    {
+      "sensor_id": 421,
+      "sensor_name": "Sensor 421",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 37.88,
+      "temperature": 22.2,
+      "humidity": 60.52,
+      "battery": 86.2,
+      "location": {
+        "lat": 24.665847533000033,
+        "lon": 46.736733539000056
+      }
+    },
+    {
+      "sensor_id": 422,
+      "sensor_name": "Sensor 422",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 61.19,
+      "temperature": 30.13,
+      "humidity": 54.95,
+      "battery": 90.5,
+      "location": {
+        "lat": 24.666113546000076,
+        "lon": 46.73690046400003
+      }
+    },
+    {
+      "sensor_id": 423,
+      "sensor_name": "Sensor 423",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 33.71,
+      "temperature": 22.85,
+      "humidity": 32.62,
+      "battery": 91.7,
+      "location": {
+        "lat": 24.665955148000023,
+        "lon": 46.73686272600003
+      }
+    },
+    {
+      "sensor_id": 424,
+      "sensor_name": "Sensor 424",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 39.82,
+      "temperature": 28.68,
+      "humidity": 57.46,
+      "battery": 71.3,
+      "location": {
+        "lat": 24.665739447000078,
+        "lon": 46.736815841000066
+      }
+    },
+    {
+      "sensor_id": 425,
+      "sensor_name": "Sensor 425",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 49.97,
+      "temperature": 35.3,
+      "humidity": 49.93,
+      "battery": 77.3,
+      "location": {
+        "lat": 24.664369386000033,
+        "lon": 46.73590033500005
+      }
+    },
+    {
+      "sensor_id": 426,
+      "sensor_name": "Sensor 426",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 32.06,
+      "temperature": 36.02,
+      "humidity": 44.06,
+      "battery": 83.0,
+      "location": {
+        "lat": 24.664199276000033,
+        "lon": 46.73603153200003
+      }
+    },
+    {
+      "sensor_id": 427,
+      "sensor_name": "Sensor 427",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 59.99,
+      "temperature": 31.35,
+      "humidity": 48.37,
+      "battery": 90.2,
+      "location": {
+        "lat": 24.66405985700004,
+        "lon": 46.73598646200003
+      }
+    },
+    {
+      "sensor_id": 428,
+      "sensor_name": "Sensor 428",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 50.06,
+      "temperature": 23.51,
+      "humidity": 68.54,
+      "battery": 85.5,
+      "location": {
+        "lat": 24.663985854000032,
+        "lon": 46.73618570000008
+      }
+    },
+    {
+      "sensor_id": 429,
+      "sensor_name": "Sensor 429",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 43.69,
+      "temperature": 27.29,
+      "humidity": 67.89,
+      "battery": 92.9,
+      "location": {
+        "lat": 24.664222756000072,
+        "lon": 46.73649514300007
+      }
+    },
+    {
+      "sensor_id": 430,
+      "sensor_name": "Sensor 430",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 43.68,
+      "temperature": 20.14,
+      "humidity": 31.32,
+      "battery": 92.8,
+      "location": {
+        "lat": 24.664080855000066,
+        "lon": 46.736351883000054
+      }
+    },
+    {
+      "sensor_id": 431,
+      "sensor_name": "Sensor 431",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 61.63,
+      "temperature": 32.58,
+      "humidity": 48.58,
+      "battery": 79.3,
+      "location": {
+        "lat": 24.66391220500003,
+        "lon": 46.736353533000056
+      }
+    },
+    {
+      "sensor_id": 432,
+      "sensor_name": "Sensor 432",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 34.91,
+      "temperature": 39.94,
+      "humidity": 68.99,
+      "battery": 78.9,
+      "location": {
+        "lat": 24.66377393700003,
+        "lon": 46.736206398000036
+      }
+    },
+    {
+      "sensor_id": 433,
+      "sensor_name": "Sensor 433",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 29.82,
+      "temperature": 31.61,
+      "humidity": 58.39,
+      "battery": 79.9,
+      "location": {
+        "lat": 24.66447923100003,
+        "lon": 46.736765587000036
+      }
+    },
+    {
+      "sensor_id": 434,
+      "sensor_name": "Sensor 434",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 54.3,
+      "temperature": 25.87,
+      "humidity": 37.51,
+      "battery": 81.5,
+      "location": {
+        "lat": 24.664510086000064,
+        "lon": 46.736945956000056
+      }
+    },
+    {
+      "sensor_id": 435,
+      "sensor_name": "Sensor 435",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 58.3,
+      "temperature": 38.75,
+      "humidity": 32.56,
+      "battery": 79.7,
+      "location": {
+        "lat": 24.66455884100003,
+        "lon": 46.737129838000044
+      }
+    },
+    {
+      "sensor_id": 436,
+      "sensor_name": "Sensor 436",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 39.7,
+      "temperature": 34.39,
+      "humidity": 48.68,
+      "battery": 76.9,
+      "location": {
+        "lat": 24.664366593000068,
+        "lon": 46.73694401800003
+      }
+    },
+    {
+      "sensor_id": 437,
+      "sensor_name": "Sensor 437",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 61.6,
+      "temperature": 31.56,
+      "humidity": 67.36,
+      "battery": 83.3,
+      "location": {
+        "lat": 24.66442439000008,
+        "lon": 46.73712148000004
+      }
+    },
+    {
+      "sensor_id": 438,
+      "sensor_name": "Sensor 438",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 41.26,
+      "temperature": 26.25,
+      "humidity": 51.2,
+      "battery": 82.1,
+      "location": {
+        "lat": 24.664394792000053,
+        "lon": 46.73735992500008
+      }
+    },
+    {
+      "sensor_id": 439,
+      "sensor_name": "Sensor 439",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 41.87,
+      "temperature": 39.7,
+      "humidity": 56.08,
+      "battery": 70.3,
+      "location": {
+        "lat": 24.66429846400007,
+        "lon": 46.73715249800006
+      }
+    },
+    {
+      "sensor_id": 440,
+      "sensor_name": "Sensor 440",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 43.81,
+      "temperature": 32.14,
+      "humidity": 34.43,
+      "battery": 84.7,
+      "location": {
+        "lat": 24.66426118800007,
+        "lon": 46.73701130400008
+      }
+    },
+    {
+      "sensor_id": 441,
+      "sensor_name": "Sensor 441",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 53.18,
+      "temperature": 21.23,
+      "humidity": 41.36,
+      "battery": 90.8,
+      "location": {
+        "lat": 24.664300755000056,
+        "lon": 46.73747971300003
+      }
+    },
+    {
+      "sensor_id": 442,
+      "sensor_name": "Sensor 442",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 57.52,
+      "temperature": 32.9,
+      "humidity": 46.48,
+      "battery": 72.5,
+      "location": {
+        "lat": 24.664238973000067,
+        "lon": 46.737655559000075
+      }
+    },
+    {
+      "sensor_id": 443,
+      "sensor_name": "Sensor 443",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 37.67,
+      "temperature": 29.49,
+      "humidity": 46.87,
+      "battery": 85.2,
+      "location": {
+        "lat": 24.66412961900005,
+        "lon": 46.73780785900004
+      }
+    },
+    {
+      "sensor_id": 444,
+      "sensor_name": "Sensor 444",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 34.16,
+      "temperature": 36.36,
+      "humidity": 49.14,
+      "battery": 79.4,
+      "location": {
+        "lat": 24.664279196000052,
+        "lon": 46.73673998400005
+      }
+    },
+    {
+      "sensor_id": 445,
+      "sensor_name": "Sensor 445",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 65.18,
+      "temperature": 27.49,
+      "humidity": 55.16,
+      "battery": 89.5,
+      "location": {
+        "lat": 24.664103003000037,
+        "lon": 46.73672124700005
+      }
+    },
+    {
+      "sensor_id": 446,
+      "sensor_name": "Sensor 446",
+      "timestamp": "2026-02-07T14:33:54.533601",
+      "moisture": 37.0,
+      "temperature": 36.11,
+      "humidity": 63.76,
+      "battery": 73.8,
+      "location": {
+        "lat": 24.664062406000028,
+        "lon": 46.736874476000025
+      }
+    },
+    {
+      "sensor_id": 447,
+      "sensor_name": "Sensor 447",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 58.17,
+      "temperature": 21.91,
+      "humidity": 33.19,
+      "battery": 70.7,
+      "location": {
+        "lat": 24.66389119400003,
+        "lon": 46.73667912600007
+      }
+    },
+    {
+      "sensor_id": 448,
+      "sensor_name": "Sensor 448",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 58.88,
+      "temperature": 23.13,
+      "humidity": 53.31,
+      "battery": 89.1,
+      "location": {
+        "lat": 24.66396803600003,
+        "lon": 46.736758687000076
+      }
+    },
+    {
+      "sensor_id": 449,
+      "sensor_name": "Sensor 449",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 46.99,
+      "temperature": 35.68,
+      "humidity": 64.41,
+      "battery": 83.3,
+      "location": {
+        "lat": 24.663921386000027,
+        "lon": 46.73691837700005
+      }
+    },
+    {
+      "sensor_id": 450,
+      "sensor_name": "Sensor 450",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 45.78,
+      "temperature": 24.02,
+      "humidity": 35.56,
+      "battery": 86.3,
+      "location": {
+        "lat": 24.66366875800003,
+        "lon": 46.73678409400003
+      }
+    },
+    {
+      "sensor_id": 451,
+      "sensor_name": "Sensor 451",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 69.91,
+      "temperature": 22.41,
+      "humidity": 56.39,
+      "battery": 77.6,
+      "location": {
+        "lat": 24.663793466000072,
+        "lon": 46.73686103000006
+      }
+    },
+    {
+      "sensor_id": 452,
+      "sensor_name": "Sensor 452",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 45.28,
+      "temperature": 36.6,
+      "humidity": 34.9,
+      "battery": 78.8,
+      "location": {
+        "lat": 24.66381797400004,
+        "lon": 46.73707402900004
+      }
+    },
+    {
+      "sensor_id": 453,
+      "sensor_name": "Sensor 453",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 36.19,
+      "temperature": 20.95,
+      "humidity": 39.29,
+      "battery": 72.3,
+      "location": {
+        "lat": 24.663800520000052,
+        "lon": 46.73729627800003
+      }
+    },
+    {
+      "sensor_id": 454,
+      "sensor_name": "Sensor 454",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 60.72,
+      "temperature": 34.53,
+      "humidity": 50.16,
+      "battery": 72.7,
+      "location": {
+        "lat": 24.66362225900008,
+        "lon": 46.73719571700008
+      }
+    },
+    {
+      "sensor_id": 455,
+      "sensor_name": "Sensor 455",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 60.88,
+      "temperature": 22.78,
+      "humidity": 40.58,
+      "battery": 74.0,
+      "location": {
+        "lat": 24.663695852000046,
+        "lon": 46.73729813800003
+      }
+    },
+    {
+      "sensor_id": 457,
+      "sensor_name": "Sensor 457",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 32.38,
+      "temperature": 27.23,
+      "humidity": 34.17,
+      "battery": 85.7,
+      "location": {
+        "lat": 24.663586977000023,
+        "lon": 46.73740791000006
+      }
+    },
+    {
+      "sensor_id": 458,
+      "sensor_name": "Sensor 458",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 63.24,
+      "temperature": 30.75,
+      "humidity": 41.57,
+      "battery": 72.5,
+      "location": {
+        "lat": 24.66372988100005,
+        "lon": 46.73746218900004
+      }
+    },
+    {
+      "sensor_id": 459,
+      "sensor_name": "Sensor 459",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 45.0,
+      "temperature": 24.95,
+      "humidity": 35.52,
+      "battery": 85.0,
+      "location": {
+        "lat": 24.66389297300003,
+        "lon": 46.737582177000036
+      }
+    },
+    {
+      "sensor_id": 460,
+      "sensor_name": "Sensor 460",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 42.39,
+      "temperature": 34.79,
+      "humidity": 43.48,
+      "battery": 93.9,
+      "location": {
+        "lat": 24.663721430000066,
+        "lon": 46.73768128800003
+      }
+    },
+    {
+      "sensor_id": 461,
+      "sensor_name": "Sensor 461",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 48.13,
+      "temperature": 38.05,
+      "humidity": 44.59,
+      "battery": 74.0,
+      "location": {
+        "lat": 24.663835176000077,
+        "lon": 46.73766973600004
+      }
+    },
+    {
+      "sensor_id": 462,
+      "sensor_name": "Sensor 462",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 49.79,
+      "temperature": 25.19,
+      "humidity": 34.32,
+      "battery": 90.7,
+      "location": {
+        "lat": 24.663922868000043,
+        "lon": 46.737847600000066
+      }
+    },
+    {
+      "sensor_id": 463,
+      "sensor_name": "Sensor 463",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 42.85,
+      "temperature": 36.07,
+      "humidity": 48.75,
+      "battery": 81.2,
+      "location": {
+        "lat": 24.663936265000075,
+        "lon": 46.737720179000064
+      }
+    },
+    {
+      "sensor_id": 464,
+      "sensor_name": "Sensor 464",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 69.39,
+      "temperature": 37.54,
+      "humidity": 56.92,
+      "battery": 92.1,
+      "location": {
+        "lat": 24.66384861100005,
+        "lon": 46.737804064000045
+      }
+    },
+    {
+      "sensor_id": 465,
+      "sensor_name": "Sensor 465",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 65.07,
+      "temperature": 20.1,
+      "humidity": 50.12,
+      "battery": 75.9,
+      "location": {
+        "lat": 24.66423067000005,
+        "lon": 46.73812659200007
+      }
+    },
+    {
+      "sensor_id": 466,
+      "sensor_name": "Sensor 466",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 34.11,
+      "temperature": 22.62,
+      "humidity": 46.77,
+      "battery": 85.7,
+      "location": {
+        "lat": 24.66426163600005,
+        "lon": 46.73829714800007
+      }
+    },
+    {
+      "sensor_id": 467,
+      "sensor_name": "Sensor 467",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 44.51,
+      "temperature": 38.34,
+      "humidity": 49.72,
+      "battery": 85.7,
+      "location": {
+        "lat": 24.664319874000057,
+        "lon": 46.73843535300006
+      }
+    },
+    {
+      "sensor_id": 468,
+      "sensor_name": "Sensor 468",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 61.79,
+      "temperature": 31.59,
+      "humidity": 67.2,
+      "battery": 81.8,
+      "location": {
+        "lat": 24.66370792300006,
+        "lon": 46.73808354100004
+      }
+    },
+    {
+      "sensor_id": 469,
+      "sensor_name": "Sensor 469",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 41.04,
+      "temperature": 37.84,
+      "humidity": 39.59,
+      "battery": 73.1,
+      "location": {
+        "lat": 24.663581110000052,
+        "lon": 46.73792805200003
+      }
+    },
+    {
+      "sensor_id": 470,
+      "sensor_name": "Sensor 470",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 50.27,
+      "temperature": 36.42,
+      "humidity": 65.42,
+      "battery": 75.8,
+      "location": {
+        "lat": 24.663433594000026,
+        "lon": 46.73775265200004
+      }
+    },
+    {
+      "sensor_id": 471,
+      "sensor_name": "Sensor 471",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 36.88,
+      "temperature": 26.73,
+      "humidity": 53.67,
+      "battery": 70.5,
+      "location": {
+        "lat": 24.663301209000053,
+        "lon": 46.73756109800007
+      }
+    },
+    {
+      "sensor_id": 472,
+      "sensor_name": "Sensor 472",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 68.8,
+      "temperature": 33.48,
+      "humidity": 64.27,
+      "battery": 74.4,
+      "location": {
+        "lat": 24.66320096900006,
+        "lon": 46.73743541500005
+      }
+    },
+    {
+      "sensor_id": 473,
+      "sensor_name": "Sensor 473",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 66.87,
+      "temperature": 27.42,
+      "humidity": 61.34,
+      "battery": 89.2,
+      "location": {
+        "lat": 24.663297885000077,
+        "lon": 46.737325482000074
+      }
+    },
+    {
+      "sensor_id": 474,
+      "sensor_name": "Sensor 474",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 70.18,
+      "temperature": 23.16,
+      "humidity": 59.52,
+      "battery": 85.3,
+      "location": {
+        "lat": 24.663350626000067,
+        "lon": 46.73742107700008
+      }
+    },
+    {
+      "sensor_id": 475,
+      "sensor_name": "Sensor 475",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 36.05,
+      "temperature": 36.68,
+      "humidity": 58.48,
+      "battery": 71.4,
+      "location": {
+        "lat": 24.66343052900004,
+        "lon": 46.73722911900006
+      }
+    },
+    {
+      "sensor_id": 476,
+      "sensor_name": "Sensor 476",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 53.28,
+      "temperature": 31.46,
+      "humidity": 64.27,
+      "battery": 89.7,
+      "location": {
+        "lat": 24.66346588400006,
+        "lon": 46.73701038400003
+      }
+    },
+    {
+      "sensor_id": 477,
+      "sensor_name": "Sensor 477",
+      "timestamp": "2026-02-07T14:33:54.534601",
+      "moisture": 34.59,
+      "temperature": 34.6,
+      "humidity": 38.47,
+      "battery": 89.6,
+      "location": {
+        "lat": 24.663412884000024,
+        "lon": 46.73693768700008
+      }
+    },
+    {
+      "sensor_id": 478,
+      "sensor_name": "Sensor 478",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 44.94,
+      "temperature": 37.83,
+      "humidity": 57.07,
+      "battery": 86.8,
+      "location": {
+        "lat": 24.66328087000005,
+        "lon": 46.73697843900004
+      }
+    },
+    {
+      "sensor_id": 479,
+      "sensor_name": "Sensor 479",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 56.92,
+      "temperature": 37.32,
+      "humidity": 49.96,
+      "battery": 76.7,
+      "location": {
+        "lat": 24.663532718000056,
+        "lon": 46.73665138400003
+      }
+    },
+    {
+      "sensor_id": 480,
+      "sensor_name": "Sensor 480",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 65.88,
+      "temperature": 33.73,
+      "humidity": 37.79,
+      "battery": 79.9,
+      "location": {
+        "lat": 24.66344971500007,
+        "lon": 46.73658809800003
+      }
+    },
+    {
+      "sensor_id": 481,
+      "sensor_name": "Sensor 481",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 56.02,
+      "temperature": 37.24,
+      "humidity": 58.62,
+      "battery": 87.4,
+      "location": {
+        "lat": 24.663306847000058,
+        "lon": 46.736530550000055
+      }
+    },
+    {
+      "sensor_id": 482,
+      "sensor_name": "Sensor 482",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 61.97,
+      "temperature": 34.45,
+      "humidity": 62.59,
+      "battery": 83.8,
+      "location": {
+        "lat": 24.663245510000024,
+        "lon": 46.73666713800003
+      }
+    },
+    {
+      "sensor_id": 483,
+      "sensor_name": "Sensor 483",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 34.01,
+      "temperature": 38.22,
+      "humidity": 30.91,
+      "battery": 91.9,
+      "location": {
+        "lat": 24.66312862700005,
+        "lon": 46.73669173500008
+      }
+    },
+    {
+      "sensor_id": 484,
+      "sensor_name": "Sensor 484",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 42.0,
+      "temperature": 39.19,
+      "humidity": 43.17,
+      "battery": 94.1,
+      "location": {
+        "lat": 24.663094528000045,
+        "lon": 46.73706426200005
+      }
+    },
+    {
+      "sensor_id": 485,
+      "sensor_name": "Sensor 485",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 41.57,
+      "temperature": 26.2,
+      "humidity": 40.35,
+      "battery": 83.1,
+      "location": {
+        "lat": 24.663089326000033,
+        "lon": 46.73726050100004
+      }
+    },
+    {
+      "sensor_id": 486,
+      "sensor_name": "Sensor 486",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 67.31,
+      "temperature": 28.62,
+      "humidity": 47.75,
+      "battery": 72.8,
+      "location": {
+        "lat": 24.66299166700003,
+        "lon": 46.736905827000044
+      }
+    },
+    {
+      "sensor_id": 487,
+      "sensor_name": "Sensor 487",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 74.32,
+      "temperature": 34.99,
+      "humidity": 38.28,
+      "battery": 75.7,
+      "location": {
+        "lat": 24.662869284000067,
+        "lon": 46.736887815000046
+      }
+    },
+    {
+      "sensor_id": 488,
+      "sensor_name": "Sensor 488",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 51.68,
+      "temperature": 31.27,
+      "humidity": 69.59,
+      "battery": 86.0,
+      "location": {
+        "lat": 24.662679473000026,
+        "lon": 46.737016125000025
+      }
+    },
+    {
+      "sensor_id": 489,
+      "sensor_name": "Sensor 489",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 55.49,
+      "temperature": 35.35,
+      "humidity": 41.46,
+      "battery": 94.8,
+      "location": {
+        "lat": 24.662638767000033,
+        "lon": 46.73717916700008
+      }
+    },
+    {
+      "sensor_id": 490,
+      "sensor_name": "Sensor 490",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 70.02,
+      "temperature": 39.37,
+      "humidity": 31.77,
+      "battery": 85.0,
+      "location": {
+        "lat": 24.662842272000034,
+        "lon": 46.737427300000036
+      }
+    },
+    {
+      "sensor_id": 491,
+      "sensor_name": "Sensor 491",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 34.87,
+      "temperature": 37.17,
+      "humidity": 43.15,
+      "battery": 77.4,
+      "location": {
+        "lat": 24.66731131000006,
+        "lon": 46.73447911400007
+      }
+    },
+    {
+      "sensor_id": 492,
+      "sensor_name": "Sensor 492",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 49.06,
+      "temperature": 23.59,
+      "humidity": 45.32,
+      "battery": 72.2,
+      "location": {
+        "lat": 24.66732070100005,
+        "lon": 46.734600955000076
+      }
+    },
+    {
+      "sensor_id": 493,
+      "sensor_name": "Sensor 493",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 39.0,
+      "temperature": 37.93,
+      "humidity": 61.49,
+      "battery": 76.9,
+      "location": {
+        "lat": 24.667421287000025,
+        "lon": 46.73490856400008
+      }
+    },
+    {
+      "sensor_id": 494,
+      "sensor_name": "Sensor 494",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 51.02,
+      "temperature": 31.23,
+      "humidity": 51.03,
+      "battery": 84.1,
+      "location": {
+        "lat": 24.667329341000027,
+        "lon": 46.73478953600005
+      }
+    },
+    {
+      "sensor_id": 495,
+      "sensor_name": "Sensor 495",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 55.33,
+      "temperature": 22.73,
+      "humidity": 62.37,
+      "battery": 92.3,
+      "location": {
+        "lat": 24.667250559000024,
+        "lon": 46.73509472500007
+      }
+    },
+    {
+      "sensor_id": 496,
+      "sensor_name": "Sensor 496",
+      "timestamp": "2026-02-07T14:33:54.535601",
+      "moisture": 34.12,
+      "temperature": 36.08,
+      "humidity": 64.56,
+      "battery": 89.6,
+      "location": {
+        "lat": 24.66730941700007,
+        "lon": 46.73496595100005
+      }
+    }
+  ]
+}

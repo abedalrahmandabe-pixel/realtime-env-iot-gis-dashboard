@@ -1,0 +1,9386 @@
+{
+  "type" : "FeatureCollection",
+  "crs" : {
+    "type" : "name",
+    "properties" : {
+      "name" : "EPSG:4326"
+    }
+  },
+  "features" : [
+    {
+      "type" : "Feature",
+      "id" : 0,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73715531976611,
+          24.669290073576786
+        ]
+      },
+      "properties" : {
+        "FID" : 0,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 1,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736931486000479,
+          24.669236462602722
+        ]
+      },
+      "properties" : {
+        "FID" : 1,
+        "FID_1" : 1
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 2,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737033859583214,
+          24.669092975640226
+        ]
+      },
+      "properties" : {
+        "FID" : 2,
+        "FID_1" : 2
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 3,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737202168693798,
+          24.669145009525746
+        ]
+      },
+      "properties" : {
+        "FID" : 3,
+        "FID_1" : 3
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 4,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737313218003877,
+          24.669034634591281
+        ]
+      },
+      "properties" : {
+        "FID" : 4,
+        "FID_1" : 4
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 5,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73749066394511,
+          24.668912431485413
+        ]
+      },
+      "properties" : {
+        "FID" : 5,
+        "FID_1" : 5
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 6,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737673656844827,
+          24.669010622919735
+        ]
+      },
+      "properties" : {
+        "FID" : 6,
+        "FID_1" : 6
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 7,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737849678586464,
+          24.668872838143241
+        ]
+      },
+      "properties" : {
+        "FID" : 7,
+        "FID_1" : 7
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 8,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738012752775077,
+          24.668558442886415
+        ]
+      },
+      "properties" : {
+        "FID" : 8,
+        "FID_1" : 8
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 9,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738107388262684,
+          24.668388492756929
+        ]
+      },
+      "properties" : {
+        "FID" : 9,
+        "FID_1" : 9
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 10,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738075843100141,
+          24.668216494799807
+        ]
+      },
+      "properties" : {
+        "FID" : 10,
+        "FID_1" : 10
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 11,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73827187375305,
+          24.66825539912039
+        ]
+      },
+      "properties" : {
+        "FID" : 11,
+        "FID_1" : 11
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 12,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738267953675177,
+          24.668016455032173
+        ]
+      },
+      "properties" : {
+        "FID" : 12,
+        "FID_1" : 12
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 13,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738208296858012,
+          24.667732362725907
+        ]
+      },
+      "properties" : {
+        "FID" : 13,
+        "FID_1" : 13
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 14,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738573008996092,
+          24.667729732331146
+        ]
+      },
+      "properties" : {
+        "FID" : 14,
+        "FID_1" : 14
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 15,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73837976010757,
+          24.667333552287626
+        ]
+      },
+      "properties" : {
+        "FID" : 15,
+        "FID_1" : 15
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 16,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738154239615994,
+          24.667419843165508
+        ]
+      },
+      "properties" : {
+        "FID" : 16,
+        "FID_1" : 16
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 17,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736188724098064,
+          24.669121508047152
+        ]
+      },
+      "properties" : {
+        "FID" : 17,
+        "FID_1" : 17
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 18,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736041252811745,
+          24.669058638175571
+        ]
+      },
+      "properties" : {
+        "FID" : 18,
+        "FID_1" : 18
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 19,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736580160228428,
+          24.669136398275253
+        ]
+      },
+      "properties" : {
+        "FID" : 19,
+        "FID_1" : 19
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 20,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736538285665638,
+          24.669004040629829
+        ]
+      },
+      "properties" : {
+        "FID" : 20,
+        "FID_1" : 20
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 21,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736409020710973,
+          24.668886573101886
+        ]
+      },
+      "properties" : {
+        "FID" : 21,
+        "FID_1" : 21
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 22,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737044140559618,
+          24.668801533083965
+        ]
+      },
+      "properties" : {
+        "FID" : 22,
+        "FID_1" : 22
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 23,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737260140112745,
+          24.668740352867783
+        ]
+      },
+      "properties" : {
+        "FID" : 23,
+        "FID_1" : 23
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 24,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736763621659449,
+          24.668735254515074
+        ]
+      },
+      "properties" : {
+        "FID" : 24,
+        "FID_1" : 24
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 25,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736589699941348,
+          24.668671525088719
+        ]
+      },
+      "properties" : {
+        "FID" : 25,
+        "FID_1" : 25
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 26,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736836556573493,
+          24.668327385623751
+        ]
+      },
+      "properties" : {
+        "FID" : 26,
+        "FID_1" : 26
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 27,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736620557020366,
+          24.668238164126006
+        ]
+      },
+      "properties" : {
+        "FID" : 27,
+        "FID_1" : 27
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 28,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737187205198701,
+          24.66841150869174
+        ]
+      },
+      "properties" : {
+        "FID" : 28,
+        "FID_1" : 28
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 29,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737408815129839,
+          24.668378369308087
+        ]
+      },
+      "properties" : {
+        "FID" : 29,
+        "FID_1" : 29
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 30,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737694944408005,
+          24.668268754360994
+        ]
+      },
+      "properties" : {
+        "FID" : 30,
+        "FID_1" : 30
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 31,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735481953235499,
+          24.668880703005144
+        ]
+      },
+      "properties" : {
+        "FID" : 31,
+        "FID_1" : 31
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 32,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735662342069212,
+          24.668917103481533
+        ]
+      },
+      "properties" : {
+        "FID" : 32,
+        "FID_1" : 32
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 33,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735936536034522,
+          24.669437004311831
+        ]
+      },
+      "properties" : {
+        "FID" : 33,
+        "FID_1" : 33
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 34,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735517335645248,
+          24.669341170220292
+        ]
+      },
+      "properties" : {
+        "FID" : 34,
+        "FID_1" : 34
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 35,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735093694047166,
+          24.668703410813514
+        ]
+      },
+      "properties" : {
+        "FID" : 35,
+        "FID_1" : 35
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 36,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734856151474197,
+          24.668542712284118
+        ]
+      },
+      "properties" : {
+        "FID" : 36,
+        "FID_1" : 36
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 37,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734766413168856,
+          24.668427584852207
+        ]
+      },
+      "properties" : {
+        "FID" : 37,
+        "FID_1" : 37
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 38,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735048824894484,
+          24.66846116369749
+        ]
+      },
+      "properties" : {
+        "FID" : 38,
+        "FID_1" : 38
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 39,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735389302582391,
+          24.66845876520884
+        ]
+      },
+      "properties" : {
+        "FID" : 39,
+        "FID_1" : 39
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 40,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735225662143243,
+          24.668410795426183
+        ]
+      },
+      "properties" : {
+        "FID" : 40,
+        "FID_1" : 40
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 41,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736056121678146,
+          24.668762894734542
+        ]
+      },
+      "properties" : {
+        "FID" : 41,
+        "FID_1" : 41
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 42,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736213804437121,
+          24.668647857460112
+        ]
+      },
+      "properties" : {
+        "FID" : 42,
+        "FID_1" : 42
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 43,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736236013276404,
+          24.66843191000936
+        ]
+      },
+      "properties" : {
+        "FID" : 43,
+        "FID_1" : 43
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 44,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734684338032572,
+          24.668796581701343
+        ]
+      },
+      "properties" : {
+        "FID" : 44,
+        "FID_1" : 44
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 45,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734553491925979,
+          24.668664465501354
+        ]
+      },
+      "properties" : {
+        "FID" : 45,
+        "FID_1" : 45
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 46,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734393568906825,
+          24.668413444335883
+        ]
+      },
+      "properties" : {
+        "FID" : 46,
+        "FID_1" : 46
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 47,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734824038313334,
+          24.668074800994948
+        ]
+      },
+      "properties" : {
+        "FID" : 47,
+        "FID_1" : 47
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 48,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734693334427163,
+          24.667959736727237
+        ]
+      },
+      "properties" : {
+        "FID" : 48,
+        "FID_1" : 48
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 49,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734583053023208,
+          24.667699913796913
+        ]
+      },
+      "properties" : {
+        "FID" : 49,
+        "FID_1" : 49
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 50,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734828122809787,
+          24.667785284247991
+        ]
+      },
+      "properties" : {
+        "FID" : 50,
+        "FID_1" : 50
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 51,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734746432880932,
+          24.667629390336735
+        ]
+      },
+      "properties" : {
+        "FID" : 51,
+        "FID_1" : 51
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 52,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735509659529733,
+          24.668231866785444
+        ]
+      },
+      "properties" : {
+        "FID" : 52,
+        "FID_1" : 52
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 53,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735406787192254,
+          24.668034511138309
+        ]
+      },
+      "properties" : {
+        "FID" : 53,
+        "FID_1" : 53
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 54,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735158179043353,
+          24.667608637362306
+        ]
+      },
+      "properties" : {
+        "FID" : 54,
+        "FID_1" : 54
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 55,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735238190861395,
+          24.66775665463221
+        ]
+      },
+      "properties" : {
+        "FID" : 55,
+        "FID_1" : 55
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 56,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735106742874613,
+          24.668068269363236
+        ]
+      },
+      "properties" : {
+        "FID" : 56,
+        "FID_1" : 56
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 57,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735823991672028,
+          24.6678475423425
+        ]
+      },
+      "properties" : {
+        "FID" : 57,
+        "FID_1" : 57
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 58,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735618246997085,
+          24.667676154033526
+        ]
+      },
+      "properties" : {
+        "FID" : 58,
+        "FID_1" : 58
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 59,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735803988717528,
+          24.66758526619838
+        ]
+      },
+      "properties" : {
+        "FID" : 59,
+        "FID_1" : 59
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 60,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735603959172423,
+          24.667452829520052
+        ]
+      },
+      "properties" : {
+        "FID" : 60,
+        "FID_1" : 60
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 61,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735455365796064,
+          24.667561895030076
+        ]
+      },
+      "properties" : {
+        "FID" : 61,
+        "FID_1" : 61
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 62,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735403929627324,
+          24.667406087129429
+        ]
+      },
+      "properties" : {
+        "FID" : 62,
+        "FID_1" : 62
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 63,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736103086299281,
+          24.667057035155239
+        ]
+      },
+      "properties" : {
+        "FID" : 63,
+        "FID_1" : 63
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 64,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736080531047456,
+          24.667203930568178
+        ]
+      },
+      "properties" : {
+        "FID" : 64,
+        "FID_1" : 64
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 65,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735866256155077,
+          24.667125358624638
+        ]
+      },
+      "properties" : {
+        "FID" : 65,
+        "FID_1" : 65
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 66,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735591833924488,
+          24.667036538107119
+        ]
+      },
+      "properties" : {
+        "FID" : 66,
+        "FID_1" : 66
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 67,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735659499679969,
+          24.667203930568178
+        ]
+      },
+      "properties" : {
+        "FID" : 67,
+        "FID_1" : 67
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 68,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735900089032818,
+          24.667265421619906
+        ]
+      },
+      "properties" : {
+        "FID" : 68,
+        "FID_1" : 68
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 69,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735016300685352,
+          24.667324240691194
+        ]
+      },
+      "properties" : {
+        "FID" : 69,
+        "FID_1" : 69
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 70,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734848264709754,
+          24.667374215906616
+        ]
+      },
+      "properties" : {
+        "FID" : 70,
+        "FID_1" : 70
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 71,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735113677537178,
+          24.667014109768594
+        ]
+      },
+      "properties" : {
+        "FID" : 71,
+        "FID_1" : 71
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 72,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734989048357463,
+          24.666875370365812
+        ]
+      },
+      "properties" : {
+        "FID" : 72,
+        "FID_1" : 72
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 73,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735157297750078,
+          24.66675928217553
+        ]
+      },
+      "properties" : {
+        "FID" : 73,
+        "FID_1" : 73
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 74,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734945428144556,
+          24.666467645513652
+        ]
+      },
+      "properties" : {
+        "FID" : 74,
+        "FID_1" : 74
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 75,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734780294481425,
+          24.666674339528839
+        ]
+      },
+      "properties" : {
+        "FID" : 75,
+        "FID_1" : 75
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 76,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734733558539034,
+          24.666416679813445
+        ]
+      },
+      "properties" : {
+        "FID" : 76,
+        "FID_1" : 76
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 77,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735471290795211,
+          24.666738924779754
+        ]
+      },
+      "properties" : {
+        "FID" : 77,
+        "FID_1" : 77
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 78,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73559574928057,
+          24.665986070655027
+        ]
+      },
+      "properties" : {
+        "FID" : 78,
+        "FID_1" : 78
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 79,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736048876770525,
+          24.666257671493362
+        ]
+      },
+      "properties" : {
+        "FID" : 79,
+        "FID_1" : 79
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 80,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736687614365472,
+          24.666443131551034
+        ]
+      },
+      "properties" : {
+        "FID" : 80,
+        "FID_1" : 80
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 81,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737274402850659,
+          24.666243606434133
+        ]
+      },
+      "properties" : {
+        "FID" : 81,
+        "FID_1" : 81
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 82,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736896849980674,
+          24.665441933789193
+        ]
+      },
+      "properties" : {
+        "FID" : 82,
+        "FID_1" : 82
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 83,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737283650789742,
+          24.665342339498089
+        ]
+      },
+      "properties" : {
+        "FID" : 83,
+        "FID_1" : 83
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 84,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737787396762961,
+          24.665820062572823
+        ]
+      },
+      "properties" : {
+        "FID" : 84,
+        "FID_1" : 84
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 85,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737555664745379,
+          24.664696920655992
+        ]
+      },
+      "properties" : {
+        "FID" : 85,
+        "FID_1" : 85
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 86,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738655255887586,
+          24.66509745404354
+        ]
+      },
+      "properties" : {
+        "FID" : 86,
+        "FID_1" : 86
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 87,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738382629984571,
+          24.665799416672925
+        ]
+      },
+      "properties" : {
+        "FID" : 87,
+        "FID_1" : 87
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 88,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73816452926215,
+          24.664519364206882
+        ]
+      },
+      "properties" : {
+        "FID" : 88,
+        "FID_1" : 88
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 89,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736763839039391,
+          24.663937084937338
+        ]
+      },
+      "properties" : {
+        "FID" : 89,
+        "FID_1" : 89
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 90,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736874179085802,
+          24.664755985239449
+        ]
+      },
+      "properties" : {
+        "FID" : 90,
+        "FID_1" : 90
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 91,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737064209165759,
+          24.66595925756523
+        ]
+      },
+      "properties" : {
+        "FID" : 91,
+        "FID_1" : 91
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 92,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736935479111594,
+          24.664471877580226
+        ]
+      },
+      "properties" : {
+        "FID" : 92,
+        "FID_1" : 92
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 93,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737315539271478,
+          24.664343750384987
+        ]
+      },
+      "properties" : {
+        "FID" : 93,
+        "FID_1" : 93
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 94,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737707859436519,
+          24.664210052301868
+        ]
+      },
+      "properties" : {
+        "FID" : 94,
+        "FID_1" : 94
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 95,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737601346490074,
+          24.663835009894111
+        ]
+      },
+      "properties" : {
+        "FID" : 95,
+        "FID_1" : 95
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 96,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737374207752346,
+          24.663740584937489
+        ]
+      },
+      "properties" : {
+        "FID" : 96,
+        "FID_1" : 96
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 97,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737110823471376,
+          24.663782307601554
+        ]
+      },
+      "properties" : {
+        "FID" : 97,
+        "FID_1" : 97
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 98,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735925483840028,
+          24.664300595970033
+        ]
+      },
+      "properties" : {
+        "FID" : 98,
+        "FID_1" : 98
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 99,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736139361216821,
+          24.66403107622132
+        ]
+      },
+      "properties" : {
+        "FID" : 99,
+        "FID_1" : 99
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 100,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736433086147628,
+          24.664160653096246
+        ]
+      },
+      "properties" : {
+        "FID" : 100,
+        "FID_1" : 100
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 101,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737299314001511,
+          24.663304352724992
+        ]
+      },
+      "properties" : {
+        "FID" : 101,
+        "FID_1" : 101
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 102,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736966627756708,
+          24.663455521207347
+        ]
+      },
+      "properties" : {
+        "FID" : 102,
+        "FID_1" : 102
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 103,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736592355731297,
+          24.66347819646391
+        ]
+      },
+      "properties" : {
+        "FID" : 103,
+        "FID_1" : 103
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 104,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736650575824136,
+          24.663247664496911
+        ]
+      },
+      "properties" : {
+        "FID" : 104,
+        "FID_1" : 104
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 105,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738609193822249,
+          24.666852039635053
+        ]
+      },
+      "properties" : {
+        "FID" : 105,
+        "FID_1" : 105
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 106,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738835610670769,
+          24.666881433383171
+        ]
+      },
+      "properties" : {
+        "FID" : 106,
+        "FID_1" : 106
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 107,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738587420509788,
+          24.666024729960665
+        ]
+      },
+      "properties" : {
+        "FID" : 107,
+        "FID_1" : 107
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 108,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738606427487973,
+          24.666331320039983
+        ]
+      },
+      "properties" : {
+        "FID" : 108,
+        "FID_1" : 108
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 109,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738178770479024,
+          24.66626654755078
+        ]
+      },
+      "properties" : {
+        "FID" : 109,
+        "FID_1" : 109
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 110,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737708347769185,
+          24.666262229383648
+        ]
+      },
+      "properties" : {
+        "FID" : 110,
+        "FID_1" : 110
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 111,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736332042887675,
+          24.667976746685621
+        ]
+      },
+      "properties" : {
+        "FID" : 111,
+        "FID_1" : 111
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 112,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736271659864322,
+          24.667670374491397
+        ]
+      },
+      "properties" : {
+        "FID" : 112,
+        "FID_1" : 112
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 113,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736337074806293,
+          24.667391437958749
+        ]
+      },
+      "properties" : {
+        "FID" : 113,
+        "FID_1" : 113
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 114,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736674213353339,
+          24.667409728898036
+        ]
+      },
+      "properties" : {
+        "FID" : 114,
+        "FID_1" : 114
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 115,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735849640436555,
+          24.668034663667804
+        ]
+      },
+      "properties" : {
+        "FID" : 115,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 116,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735952888242416,
+          24.668004797913582
+        ]
+      },
+      "properties" : {
+        "FID" : 116,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 117,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73594621809157,
+          24.668092415627548
+        ]
+      },
+      "properties" : {
+        "FID" : 117,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 118,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735855357807878,
+          24.66810922569675
+        ]
+      },
+      "properties" : {
+        "FID" : 118,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 119,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735920840701262,
+          24.668190289980156
+        ]
+      },
+      "properties" : {
+        "FID" : 119,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 120,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735834594238057,
+          24.668199872432773
+        ]
+      },
+      "properties" : {
+        "FID" : 120,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 121,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73587198725162,
+          24.668294169317697
+        ]
+      },
+      "properties" : {
+        "FID" : 121,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 122,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735805805255758,
+          24.668277693464631
+        ]
+      },
+      "properties" : {
+        "FID" : 122,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 123,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735777393197615,
+          24.668368904730777
+        ]
+      },
+      "properties" : {
+        "FID" : 123,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 124,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735736377191301,
+          24.668335880589975
+        ]
+      },
+      "properties" : {
+        "FID" : 124,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 125,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735650724236457,
+          24.66838946671341
+        ]
+      },
+      "properties" : {
+        "FID" : 125,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 126,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735545120703399,
+          24.668419358793116
+        ]
+      },
+      "properties" : {
+        "FID" : 126,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 127,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735947356167145,
+          24.667816261030964
+        ]
+      },
+      "properties" : {
+        "FID" : 127,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 128,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735747244953487,
+          24.667883574538244
+        ]
+      },
+      "properties" : {
+        "FID" : 128,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 129,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735691287668843,
+          24.667771308511391
+        ]
+      },
+      "properties" : {
+        "FID" : 129,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 130,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735806024464026,
+          24.667739399922727
+        ]
+      },
+      "properties" : {
+        "FID" : 130,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 131,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.7359289034057,
+          24.667690178020752
+        ]
+      },
+      "properties" : {
+        "FID" : 131,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 132,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735929009392784,
+          24.667542837414295
+        ]
+      },
+      "properties" : {
+        "FID" : 132,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 133,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735798507500249,
+          24.667492643260182
+        ]
+      },
+      "properties" : {
+        "FID" : 133,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 134,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735164736816351,
+          24.667942039528246
+        ]
+      },
+      "properties" : {
+        "FID" : 134,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 135,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73540336299186,
+          24.667780531537367
+        ]
+      },
+      "properties" : {
+        "FID" : 135,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 136,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735234405162288,
+          24.667518371697287
+        ]
+      },
+      "properties" : {
+        "FID" : 136,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 137,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735063346845791,
+          24.667566222124513
+        ]
+      },
+      "properties" : {
+        "FID" : 137,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 138,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735115890275239,
+          24.667735931785938
+        ]
+      },
+      "properties" : {
+        "FID" : 138,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 139,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734920787625228,
+          24.668019413143842
+        ]
+      },
+      "properties" : {
+        "FID" : 139,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 140,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734833710250953,
+          24.66792854572525
+        ]
+      },
+      "properties" : {
+        "FID" : 140,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 141,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734943640955031,
+          24.6678507679357
+        ]
+      },
+      "properties" : {
+        "FID" : 141,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 142,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734886858847524,
+          24.667677278955502
+        ]
+      },
+      "properties" : {
+        "FID" : 142,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 143,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734710293158223,
+          24.667782595955856
+        ]
+      },
+      "properties" : {
+        "FID" : 143,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 144,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734488630466146,
+          24.667649233125363
+        ]
+      },
+      "properties" : {
+        "FID" : 144,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 145,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734520709963334,
+          24.66754362955589
+        ]
+      },
+      "properties" : {
+        "FID" : 145,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 146,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734618805365166,
+          24.667464071728237
+        ]
+      },
+      "properties" : {
+        "FID" : 146,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 147,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734636016538218,
+          24.667575817628652
+        ]
+      },
+      "properties" : {
+        "FID" : 147,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 148,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734734321430558,
+          24.667528786847587
+        ]
+      },
+      "properties" : {
+        "FID" : 148,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 149,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735446089425658,
+          24.668296946021933
+        ]
+      },
+      "properties" : {
+        "FID" : 149,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 150,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735380386581873,
+          24.668238367625772
+        ]
+      },
+      "properties" : {
+        "FID" : 150,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 151,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735633433126139,
+          24.66821446876413
+        ]
+      },
+      "properties" : {
+        "FID" : 151,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 152,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735597015372491,
+          24.668153647058226
+        ]
+      },
+      "properties" : {
+        "FID" : 152,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 153,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735532580323074,
+          24.668033822490379
+        ]
+      },
+      "properties" : {
+        "FID" : 153,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 154,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735472797186034,
+          24.66794838846738
+        ]
+      },
+      "properties" : {
+        "FID" : 154,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 155,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735302151255276,
+          24.668026850478359
+        ]
+      },
+      "properties" : {
+        "FID" : 155,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 156,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735319958335971,
+          24.668105103354666
+        ]
+      },
+      "properties" : {
+        "FID" : 156,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 157,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736174148729219,
+          24.668152645970292
+        ]
+      },
+      "properties" : {
+        "FID" : 157,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 158,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736103391616545,
+          24.668146267667133
+        ]
+      },
+      "properties" : {
+        "FID" : 158,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 159,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736149394808237,
+          24.668063947225825
+        ]
+      },
+      "properties" : {
+        "FID" : 159,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 160,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736195107493373,
+          24.667960103181347
+        ]
+      },
+      "properties" : {
+        "FID" : 160,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 161,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73620524709456,
+          24.667896843463108
+        ]
+      },
+      "properties" : {
+        "FID" : 161,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 162,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736326872661039,
+          24.667832327380069
+        ]
+      },
+      "properties" : {
+        "FID" : 162,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 163,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736462707587719,
+          24.667773391548945
+        ]
+      },
+      "properties" : {
+        "FID" : 163,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 164,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736538388222868,
+          24.667795500558466
+        ]
+      },
+      "properties" : {
+        "FID" : 164,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 165,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736625002353556,
+          24.667813180921552
+        ]
+      },
+      "properties" : {
+        "FID" : 165,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 166,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736558489785253,
+          24.667888557060362
+        ]
+      },
+      "properties" : {
+        "FID" : 166,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 167,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736483080221149,
+          24.667886536742898
+        ]
+      },
+      "properties" : {
+        "FID" : 167,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 168,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736399761434996,
+          24.667880300154028
+        ]
+      },
+      "properties" : {
+        "FID" : 168,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 169,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736433917487254,
+          24.667967457776744
+        ]
+      },
+      "properties" : {
+        "FID" : 169,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 170,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736372347791907,
+          24.668059999609472
+        ]
+      },
+      "properties" : {
+        "FID" : 170,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 171,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736290521669467,
+          24.668048005642646
+        ]
+      },
+      "properties" : {
+        "FID" : 171,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 172,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736275748869481,
+          24.668117058072212
+        ]
+      },
+      "properties" : {
+        "FID" : 172,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 173,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736124465305387,
+          24.667770685480033
+        ]
+      },
+      "properties" : {
+        "FID" : 173,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 174,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736132608729179,
+          24.66767587552534
+        ]
+      },
+      "properties" : {
+        "FID" : 174,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 175,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736131137185197,
+          24.667566822670405
+        ]
+      },
+      "properties" : {
+        "FID" : 175,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 176,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736208813855932,
+          24.667620482081343
+        ]
+      },
+      "properties" : {
+        "FID" : 176,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 177,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736200631765406,
+          24.667712422229933
+        ]
+      },
+      "properties" : {
+        "FID" : 177,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 178,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73636201621796,
+          24.667684771301602
+        ]
+      },
+      "properties" : {
+        "FID" : 178,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 179,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736356434126357,
+          24.667620253622623
+        ]
+      },
+      "properties" : {
+        "FID" : 179,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 180,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736279299587778,
+          24.667606771653649
+        ]
+      },
+      "properties" : {
+        "FID" : 180,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 181,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736443806025157,
+          24.667500153620693
+        ]
+      },
+      "properties" : {
+        "FID" : 181,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 182,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73636041003131,
+          24.667488177385717
+        ]
+      },
+      "properties" : {
+        "FID" : 182,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 183,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736420777188535,
+          24.66742291645188
+        ]
+      },
+      "properties" : {
+        "FID" : 183,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 184,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736224538414632,
+          24.66742799823632
+        ]
+      },
+      "properties" : {
+        "FID" : 184,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 185,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736296828347328,
+          24.667315243889448
+        ]
+      },
+      "properties" : {
+        "FID" : 185,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 186,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736851965381391,
+          24.667604622408398
+        ]
+      },
+      "properties" : {
+        "FID" : 186,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 187,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736788252574442,
+          24.667538368165829
+        ]
+      },
+      "properties" : {
+        "FID" : 187,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 188,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736709703665539,
+          24.667458886637732
+        ]
+      },
+      "properties" : {
+        "FID" : 188,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 189,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736594425052935,
+          24.667450618534275
+        ]
+      },
+      "properties" : {
+        "FID" : 189,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 190,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736551261373485,
+          24.667355430087408
+        ]
+      },
+      "properties" : {
+        "FID" : 190,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 191,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736432081770474,
+          24.667213260890655
+        ]
+      },
+      "properties" : {
+        "FID" : 191,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 192,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736367362394788,
+          24.667072391343407
+        ]
+      },
+      "properties" : {
+        "FID" : 192,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 193,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736311301645465,
+          24.666952472677981
+        ]
+      },
+      "properties" : {
+        "FID" : 193,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 194,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73547574261044,
+          24.667152375655991
+        ]
+      },
+      "properties" : {
+        "FID" : 194,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 195,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735834827500781,
+          24.666995250517989
+        ]
+      },
+      "properties" : {
+        "FID" : 195,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 196,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735395268318811,
+          24.666813636005571
+        ]
+      },
+      "properties" : {
+        "FID" : 196,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 197,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735335532721685,
+          24.666654053266711
+        ]
+      },
+      "properties" : {
+        "FID" : 197,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 198,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735260804777674,
+          24.666547260589343
+        ]
+      },
+      "properties" : {
+        "FID" : 198,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 199,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735199387797209,
+          24.666457061080763
+        ]
+      },
+      "properties" : {
+        "FID" : 199,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 200,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735428777643918,
+          24.666581246766807
+        ]
+      },
+      "properties" : {
+        "FID" : 200,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 201,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735629735598202,
+          24.666732063020888
+        ]
+      },
+      "properties" : {
+        "FID" : 201,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 202,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735813862627673,
+          24.666799353038922
+        ]
+      },
+      "properties" : {
+        "FID" : 202,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 203,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736018280658328,
+          24.666818576721919
+        ]
+      },
+      "properties" : {
+        "FID" : 203,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 204,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735894377214954,
+          24.666753000300108
+        ]
+      },
+      "properties" : {
+        "FID" : 204,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 205,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736245201619845,
+          24.66664332635029
+        ]
+      },
+      "properties" : {
+        "FID" : 205,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 206,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736143349067561,
+          24.666776505575594
+        ]
+      },
+      "properties" : {
+        "FID" : 206,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 207,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736499140455123,
+          24.666767233801448
+        ]
+      },
+      "properties" : {
+        "FID" : 207,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 208,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736406350020097,
+          24.666718528611117
+        ]
+      },
+      "properties" : {
+        "FID" : 208,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 209,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736458173974725,
+          24.66667967454411
+        ]
+      },
+      "properties" : {
+        "FID" : 209,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 210,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736585987752619,
+          24.666685887955904
+        ]
+      },
+      "properties" : {
+        "FID" : 210,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 211,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736736908780557,
+          24.666697581288705
+        ]
+      },
+      "properties" : {
+        "FID" : 211,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 212,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736902433484822,
+          24.666705282841662
+        ]
+      },
+      "properties" : {
+        "FID" : 212,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 213,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736697183556686,
+          24.666546862610929
+        ]
+      },
+      "properties" : {
+        "FID" : 213,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 214,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736512842380336,
+          24.666541286419449
+        ]
+      },
+      "properties" : {
+        "FID" : 214,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 215,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736428219983132,
+          24.66647718118146
+        ]
+      },
+      "properties" : {
+        "FID" : 215,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 216,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736514834731601,
+          24.666378616489702
+        ]
+      },
+      "properties" : {
+        "FID" : 216,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 217,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736640012302232,
+          24.66634467607118
+        ]
+      },
+      "properties" : {
+        "FID" : 217,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 218,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736851105234777,
+          24.666315507536662
+        ]
+      },
+      "properties" : {
+        "FID" : 218,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 219,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736880026755685,
+          24.666441472484692
+        ]
+      },
+      "properties" : {
+        "FID" : 219,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 220,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736856298091794,
+          24.666545068969256
+        ]
+      },
+      "properties" : {
+        "FID" : 220,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 221,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73622010251961,
+          24.666494117040283
+        ]
+      },
+      "properties" : {
+        "FID" : 221,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 222,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736096037937145,
+          24.666416583219
+        ]
+      },
+      "properties" : {
+        "FID" : 222,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 223,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736226017232866,
+          24.666350537911729
+        ]
+      },
+      "properties" : {
+        "FID" : 223,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 224,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736159397921114,
+          24.666262789273574
+        ]
+      },
+      "properties" : {
+        "FID" : 224,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 225,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735907035662045,
+          24.666181917238394
+        ]
+      },
+      "properties" : {
+        "FID" : 225,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 226,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735753797336763,
+          24.666076009340927
+        ]
+      },
+      "properties" : {
+        "FID" : 226,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 227,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735975440930432,
+          24.665955871755632
+        ]
+      },
+      "properties" : {
+        "FID" : 227,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 228,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736072026762344,
+          24.666014341129856
+        ]
+      },
+      "properties" : {
+        "FID" : 228,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 229,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736179094776887,
+          24.666066461488029
+        ]
+      },
+      "properties" : {
+        "FID" : 229,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 230,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736289815849098,
+          24.666125010625169
+        ]
+      },
+      "properties" : {
+        "FID" : 230,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 231,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736283678187114,
+          24.666058107297399
+        ]
+      },
+      "properties" : {
+        "FID" : 231,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 232,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736397564985914,
+          24.666157282554003
+        ]
+      },
+      "properties" : {
+        "FID" : 232,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 233,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736375337931015,
+          24.666061858061443
+        ]
+      },
+      "properties" : {
+        "FID" : 233,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 234,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736499821942942,
+          24.666170481310861
+        ]
+      },
+      "properties" : {
+        "FID" : 234,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 235,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736471715265587,
+          24.666027285601515
+        ]
+      },
+      "properties" : {
+        "FID" : 235,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 236,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736602078920953,
+          24.666183679999801
+        ]
+      },
+      "properties" : {
+        "FID" : 236,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 237,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736584988885831,
+          24.666081022009518
+        ]
+      },
+      "properties" : {
+        "FID" : 237,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 238,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736557721366275,
+          24.66600000560268
+        ]
+      },
+      "properties" : {
+        "FID" : 238,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 239,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736696452614211,
+          24.666194575608017
+        ]
+      },
+      "properties" : {
+        "FID" : 239,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 240,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736676358130921,
+          24.666063248994472
+        ]
+      },
+      "properties" : {
+        "FID" : 240,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 241,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736643243233615,
+          24.665936852887647
+        ]
+      },
+      "properties" : {
+        "FID" : 241,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 242,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736795350121433,
+          24.666152798914709
+        ]
+      },
+      "properties" : {
+        "FID" : 242,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 243,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736759521233466,
+          24.666019257804358
+        ]
+      },
+      "properties" : {
+        "FID" : 243,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 244,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736733934457526,
+          24.665868858101511
+        ]
+      },
+      "properties" : {
+        "FID" : 244,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 245,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736889207257811,
+          24.666125430228771
+        ]
+      },
+      "properties" : {
+        "FID" : 245,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 246,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736864330555015,
+          24.666027643797236
+        ]
+      },
+      "properties" : {
+        "FID" : 246,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 247,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736838646804692,
+          24.665870069578588
+        ]
+      },
+      "properties" : {
+        "FID" : 247,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 248,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736818649075936,
+          24.665745917503401
+        ]
+      },
+      "properties" : {
+        "FID" : 248,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 249,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736658303393185,
+          24.665035902847052
+        ]
+      },
+      "properties" : {
+        "FID" : 249,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 250,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736648612498641,
+          24.66489967516015
+        ]
+      },
+      "properties" : {
+        "FID" : 250,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 251,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736623316587007,
+          24.664770798992322
+        ]
+      },
+      "properties" : {
+        "FID" : 251,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 252,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73660243037159,
+          24.664677751251745
+        ]
+      },
+      "properties" : {
+        "FID" : 252,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 253,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736520673403156,
+          24.664728902165109
+        ]
+      },
+      "properties" : {
+        "FID" : 253,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 254,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736537827762469,
+          24.66483634323286
+        ]
+      },
+      "properties" : {
+        "FID" : 254,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 255,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736551250343105,
+          24.664958177612306
+        ]
+      },
+      "properties" : {
+        "FID" : 255,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 256,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736475296765747,
+          24.66493511493298
+        ]
+      },
+      "properties" : {
+        "FID" : 256,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 257,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736458077893353,
+          24.664822890837527
+        ]
+      },
+      "properties" : {
+        "FID" : 257,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 258,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73644625438633,
+          24.664722565306981
+        ]
+      },
+      "properties" : {
+        "FID" : 258,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 259,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736348907017941,
+          24.664879134379529
+        ]
+      },
+      "properties" : {
+        "FID" : 259,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 260,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736330913694843,
+          24.66470951397444
+        ]
+      },
+      "properties" : {
+        "FID" : 260,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 261,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736252143243284,
+          24.664885008630442
+        ]
+      },
+      "properties" : {
+        "FID" : 261,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 262,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736237541551667,
+          24.664772755016646
+        ]
+      },
+      "properties" : {
+        "FID" : 262,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 263,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736158093253152,
+          24.664898027866833
+        ]
+      },
+      "properties" : {
+        "FID" : 263,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 264,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736143620722942,
+          24.664795340293526
+        ]
+      },
+      "properties" : {
+        "FID" : 264,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 265,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736065986265793,
+          24.66492443560146
+        ]
+      },
+      "properties" : {
+        "FID" : 265,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 266,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736048179171569,
+          24.664846182728656
+        ]
+      },
+      "properties" : {
+        "FID" : 266,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 267,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735963632870067,
+          24.66494281040903
+        ]
+      },
+      "properties" : {
+        "FID" : 267,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 268,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735883067118749,
+          24.665024085185799
+        ]
+      },
+      "properties" : {
+        "FID" : 268,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 269,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735811185716607,
+          24.665108849888341
+        ]
+      },
+      "properties" : {
+        "FID" : 269,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 270,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735979968480663,
+          24.664181312143235
+        ]
+      },
+      "properties" : {
+        "FID" : 270,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 271,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736020638805044,
+          24.66404332098546
+        ]
+      },
+      "properties" : {
+        "FID" : 271,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 272,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736292632973175,
+          24.664076134071632
+        ]
+      },
+      "properties" : {
+        "FID" : 272,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 273,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736215458939562,
+          24.663933491192289
+        ]
+      },
+      "properties" : {
+        "FID" : 273,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 274,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736375223425384,
+          24.663892822690148
+        ]
+      },
+      "properties" : {
+        "FID" : 274,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 275,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736379906631228,
+          24.663997414509751
+        ]
+      },
+      "properties" : {
+        "FID" : 275,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 276,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736213320966598,
+          24.66377505345919
+        ]
+      },
+      "properties" : {
+        "FID" : 276,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 277,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73654386721158,
+          24.664267642486248
+        ]
+      },
+      "properties" : {
+        "FID" : 277,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 278,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736743653210823,
+          24.66428332957349
+        ]
+      },
+      "properties" : {
+        "FID" : 278,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 279,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736745431413894,
+          24.664172685243088
+        ]
+      },
+      "properties" : {
+        "FID" : 279,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 280,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736674879930732,
+          24.664035947629653
+        ]
+      },
+      "properties" : {
+        "FID" : 280,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 281,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736887750409309,
+          24.664051487035788
+        ]
+      },
+      "properties" : {
+        "FID" : 281,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 282,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736685705145788,
+          24.663868394239834
+        ]
+      },
+      "properties" : {
+        "FID" : 282,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 283,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736895546276642,
+          24.663901906856218
+        ]
+      },
+      "properties" : {
+        "FID" : 283,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 284,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736802838883492,
+          24.663820432232097
+        ]
+      },
+      "properties" : {
+        "FID" : 284,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 285,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736778164987157,
+          24.663689157155282
+        ]
+      },
+      "properties" : {
+        "FID" : 285,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 286,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736870202388353,
+          24.663721007905092
+        ]
+      },
+      "properties" : {
+        "FID" : 286,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 287,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736966600660303,
+          24.663833535278172
+        ]
+      },
+      "properties" : {
+        "FID" : 287,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 288,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737206822828618,
+          24.663790962181601
+        ]
+      },
+      "properties" : {
+        "FID" : 288,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 289,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737293150191832,
+          24.663787596880077
+        ]
+      },
+      "properties" : {
+        "FID" : 289,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 290,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73724491476181,
+          24.663704425094796
+        ]
+      },
+      "properties" : {
+        "FID" : 290,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 291,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737217485880997,
+          24.663611451176209
+        ]
+      },
+      "properties" : {
+        "FID" : 291,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 292,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737337607500244,
+          24.663590961648669
+        ]
+      },
+      "properties" : {
+        "FID" : 292,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 293,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737354310295864,
+          24.663664921486085
+        ]
+      },
+      "properties" : {
+        "FID" : 293,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 294,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737462801518539,
+          24.663558455438029
+        ]
+      },
+      "properties" : {
+        "FID" : 294,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 295,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737456888313709,
+          24.663702034747143
+        ]
+      },
+      "properties" : {
+        "FID" : 295,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 296,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737512974757031,
+          24.663785117926658
+        ]
+      },
+      "properties" : {
+        "FID" : 296,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 297,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737596006913378,
+          24.663731560200706
+        ]
+      },
+      "properties" : {
+        "FID" : 297,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 298,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737708083917852,
+          24.663696809852095
+        ]
+      },
+      "properties" : {
+        "FID" : 298,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 299,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737554037728394,
+          24.663918599933137
+        ]
+      },
+      "properties" : {
+        "FID" : 299,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 300,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737658522409134,
+          24.66390307026543
+        ]
+      },
+      "properties" : {
+        "FID" : 300,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 301,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73770734030257,
+          24.663835547105748
+        ]
+      },
+      "properties" : {
+        "FID" : 301,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 302,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737788175358418,
+          24.663813108458509
+        ]
+      },
+      "properties" : {
+        "FID" : 302,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 303,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737737548045125,
+          24.663940448976089
+        ]
+      },
+      "properties" : {
+        "FID" : 303,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 304,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737799838324314,
+          24.663901476353455
+        ]
+      },
+      "properties" : {
+        "FID" : 304,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 305,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737871206926698,
+          24.663953292624917
+        ]
+      },
+      "properties" : {
+        "FID" : 305,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 306,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737906196959429,
+          24.663830912209402
+        ]
+      },
+      "properties" : {
+        "FID" : 306,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 307,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737440113176156,
+          24.662871644521204
+        ]
+      },
+      "properties" : {
+        "FID" : 307,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 308,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737307031588223,
+          24.66270762732627
+        ]
+      },
+      "properties" : {
+        "FID" : 308,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 309,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737215206596474,
+          24.662652692817979
+        ]
+      },
+      "properties" : {
+        "FID" : 309,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 310,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737134407168931,
+          24.662662214638729
+        ]
+      },
+      "properties" : {
+        "FID" : 310,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 311,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73707322931412,
+          24.662628461386763
+        ]
+      },
+      "properties" : {
+        "FID" : 311,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 312,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736972040151073,
+          24.662732931371242
+        ]
+      },
+      "properties" : {
+        "FID" : 312,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 313,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736904244346398,
+          24.662829370808716
+        ]
+      },
+      "properties" : {
+        "FID" : 313,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 314,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736847148643328,
+          24.662942911103553
+        ]
+      },
+      "properties" : {
+        "FID" : 314,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 315,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736898039606444,
+          24.662990174928847
+        ]
+      },
+      "properties" : {
+        "FID" : 315,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 316,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736821202988082,
+          24.663166604945836
+        ]
+      },
+      "properties" : {
+        "FID" : 316,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 317,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736775051324805,
+          24.663140814567516
+        ]
+      },
+      "properties" : {
+        "FID" : 317,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 318,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736707786573596,
+          24.66310210684906
+        ]
+      },
+      "properties" : {
+        "FID" : 318,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 319,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736670583296203,
+          24.663157539396753
+        ]
+      },
+      "properties" : {
+        "FID" : 319,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 320,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736720724926109,
+          24.663188068583377
+        ]
+      },
+      "properties" : {
+        "FID" : 320,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 321,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736680936961008,
+          24.663245922145041
+        ]
+      },
+      "properties" : {
+        "FID" : 321,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 322,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736608712655027,
+          24.663227601246369
+        ]
+      },
+      "properties" : {
+        "FID" : 322,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 323,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736552075845204,
+          24.663297604075762
+        ]
+      },
+      "properties" : {
+        "FID" : 323,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 324,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736624590691427,
+          24.663337448620162
+        ]
+      },
+      "properties" : {
+        "FID" : 324,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 325,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73652050451058,
+          24.663376014850982
+        ]
+      },
+      "properties" : {
+        "FID" : 325,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 326,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736642027403008,
+          24.663420569125442
+        ]
+      },
+      "properties" : {
+        "FID" : 326,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 327,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73656055132497,
+          24.663550648864284
+        ]
+      },
+      "properties" : {
+        "FID" : 327,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 328,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736689150541174,
+          24.663537718293114
+        ]
+      },
+      "properties" : {
+        "FID" : 328,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 329,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736834866670257,
+          24.66351311364145
+        ]
+      },
+      "properties" : {
+        "FID" : 329,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 330,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736901318703794,
+          24.663433432550093
+        ]
+      },
+      "properties" : {
+        "FID" : 330,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 331,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736944392438851,
+          24.663366931133034
+        ]
+      },
+      "properties" : {
+        "FID" : 331,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 332,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736962052850402,
+          24.663279189322477
+        ]
+      },
+      "properties" : {
+        "FID" : 332,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 333,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737039377538729,
+          24.663423265291403
+        ]
+      },
+      "properties" : {
+        "FID" : 333,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 334,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737100982290038,
+          24.663449838107422
+        ]
+      },
+      "properties" : {
+        "FID" : 334,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 335,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.7372091110038,
+          24.663432832525434
+        ]
+      },
+      "properties" : {
+        "FID" : 335,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 336,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737323423497422,
+          24.66340858150437
+        ]
+      },
+      "properties" : {
+        "FID" : 336,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 337,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737147370626523,
+          24.663396215397427
+        ]
+      },
+      "properties" : {
+        "FID" : 337,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 338,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737229872836046,
+          24.663342185460614
+        ]
+      },
+      "properties" : {
+        "FID" : 338,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 339,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737275718593324,
+          24.663248385288227
+        ]
+      },
+      "properties" : {
+        "FID" : 339,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 340,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737281088663813,
+          24.663180873792772
+        ]
+      },
+      "properties" : {
+        "FID" : 340,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 341,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737066557818068,
+          24.663110101294329
+        ]
+      },
+      "properties" : {
+        "FID" : 341,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 342,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737202716773311,
+          24.663075558155089
+        ]
+      },
+      "properties" : {
+        "FID" : 342,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 343,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737267481100552,
+          24.663103530406005
+        ]
+      },
+      "properties" : {
+        "FID" : 343,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 344,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737403652613928,
+          24.663380050599311
+        ]
+      },
+      "properties" : {
+        "FID" : 344,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 345,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737385508829,
+          24.663315674519438
+        ]
+      },
+      "properties" : {
+        "FID" : 345,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 346,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737378046234248,
+          24.663228215963787
+        ]
+      },
+      "properties" : {
+        "FID" : 346,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 347,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737374072745602,
+          24.663166550335529
+        ]
+      },
+      "properties" : {
+        "FID" : 347,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 348,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73745120473712,
+          24.663180031776321
+        ]
+      },
+      "properties" : {
+        "FID" : 348,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 349,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737458492989774,
+          24.663254576158742
+        ]
+      },
+      "properties" : {
+        "FID" : 349,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 350,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737465955640729,
+          24.663342034709714
+        ]
+      },
+      "properties" : {
+        "FID" : 350,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 351,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737555649108572,
+          24.663355374437305
+        ]
+      },
+      "properties" : {
+        "FID" : 351,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 352,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737545201077843,
+          24.663279430570689
+        ]
+      },
+      "properties" : {
+        "FID" : 352,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 353,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737630939762994,
+          24.663348784785864
+        ]
+      },
+      "properties" : {
+        "FID" : 353,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 354,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73810534406239,
+          24.66373701689988
+        ]
+      },
+      "properties" : {
+        "FID" : 354,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 355,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738052326489409,
+          24.66368738559029
+        ]
+      },
+      "properties" : {
+        "FID" : 355,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 356,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737978373309687,
+          24.663637990432083
+        ]
+      },
+      "properties" : {
+        "FID" : 356,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 357,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73790148020597,
+          24.663564709629174
+        ]
+      },
+      "properties" : {
+        "FID" : 357,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 358,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737845748924549,
+          24.663507933226878
+        ]
+      },
+      "properties" : {
+        "FID" : 358,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 359,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737758581965899,
+          24.663449119502303
+        ]
+      },
+      "properties" : {
+        "FID" : 359,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 360,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737702915395282,
+          24.663397126072105
+        ]
+      },
+      "properties" : {
+        "FID" : 360,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 361,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737862970347152,
+          24.66407242127088
+        ]
+      },
+      "properties" : {
+        "FID" : 361,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 362,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737788079685224,
+          24.664147414192815
+        ]
+      },
+      "properties" : {
+        "FID" : 362,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 363,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737670219302331,
+          24.664141567915461
+        ]
+      },
+      "properties" : {
+        "FID" : 363,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 364,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737547770920656,
+          24.664183610824193
+        ]
+      },
+      "properties" : {
+        "FID" : 364,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 365,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737614260913077,
+          24.664261792873305
+        ]
+      },
+      "properties" : {
+        "FID" : 365,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 366,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737497207814158,
+          24.664315734271732
+        ]
+      },
+      "properties" : {
+        "FID" : 366,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 367,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737116516966154,
+          24.664616619716575
+        ]
+      },
+      "properties" : {
+        "FID" : 367,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 368,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737186012895933,
+          24.664529728587087
+        ]
+      },
+      "properties" : {
+        "FID" : 368,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 369,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737305231209049,
+          24.664442276747849
+        ]
+      },
+      "properties" : {
+        "FID" : 369,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 370,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737181393976833,
+          24.664381484333845
+        ]
+      },
+      "properties" : {
+        "FID" : 370,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 371,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737088635955764,
+          24.664490164631729
+        ]
+      },
+      "properties" : {
+        "FID" : 371,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 372,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737055521058316,
+          24.664363768547535
+        ]
+      },
+      "properties" : {
+        "FID" : 372,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 373,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736965155774904,
+          24.664261936672336
+        ]
+      },
+      "properties" : {
+        "FID" : 373,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 374,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73692980959801,
+          24.664358010220308
+        ]
+      },
+      "properties" : {
+        "FID" : 374,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 375,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736766296262758,
+          24.664460312361065
+        ]
+      },
+      "properties" : {
+        "FID" : 375,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 376,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73691132744333,
+          24.664540001182793
+        ]
+      },
+      "properties" : {
+        "FID" : 376,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 377,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738121629755845,
+          24.664232151017455
+        ]
+      },
+      "properties" : {
+        "FID" : 377,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 378,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738247599619932,
+          24.66425704047024
+        ]
+      },
+      "properties" : {
+        "FID" : 378,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 379,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738360613933054,
+          24.664291643506999
+        ]
+      },
+      "properties" : {
+        "FID" : 379,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 380,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73846868518703,
+          24.664347829128356
+        ]
+      },
+      "properties" : {
+        "FID" : 380,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 381,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73841611926585,
+          24.664137937107732
+        ]
+      },
+      "properties" : {
+        "FID" : 381,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 382,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738540150734636,
+          24.664213077607339
+        ]
+      },
+      "properties" : {
+        "FID" : 382,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 383,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738669448603375,
+          24.664290550451764
+        ]
+      },
+      "properties" : {
+        "FID" : 383,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 384,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738798423433344,
+          24.664344108065517
+        ]
+      },
+      "properties" : {
+        "FID" : 384,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 385,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738898902579393,
+          24.664419514084823
+        ]
+      },
+      "properties" : {
+        "FID" : 385,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 386,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73897563514813,
+          24.664480836809766
+        ]
+      },
+      "properties" : {
+        "FID" : 386,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 387,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738131835261868,
+          24.665539794199848
+        ]
+      },
+      "properties" : {
+        "FID" : 387,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 388,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737933395919718,
+          24.665575519030892
+        ]
+      },
+      "properties" : {
+        "FID" : 388,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 389,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737904706321061,
+          24.665389276350226
+        ]
+      },
+      "properties" : {
+        "FID" : 389,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 390,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738108411672457,
+          24.665355884018751
+        ]
+      },
+      "properties" : {
+        "FID" : 390,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 391,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737873464422563,
+          24.665207846195123
+        ]
+      },
+      "properties" : {
+        "FID" : 391,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 392,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738069415451562,
+          24.665181717005659
+        ]
+      },
+      "properties" : {
+        "FID" : 392,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 393,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73803571791472,
+          24.665012273951813
+        ]
+      },
+      "properties" : {
+        "FID" : 393,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 394,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737842481026931,
+          24.665045548116154
+        ]
+      },
+      "properties" : {
+        "FID" : 394,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 395,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737803356055743,
+          24.664861814970514
+        ]
+      },
+      "properties" : {
+        "FID" : 395,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 396,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738001762028546,
+          24.664823698786712
+        ]
+      },
+      "properties" : {
+        "FID" : 396,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 397,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737754353098573,
+          24.664624973972696
+        ]
+      },
+      "properties" : {
+        "FID" : 397,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 398,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737705277278025,
+          24.664479623039796
+        ]
+      },
+      "properties" : {
+        "FID" : 398,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 399,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737625604505546,
+          24.664588156074526
+        ]
+      },
+      "properties" : {
+        "FID" : 399,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 400,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737494432783087,
+          24.664565716653929
+        ]
+      },
+      "properties" : {
+        "FID" : 400,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 401,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737367751069087,
+          24.66468195531322
+        ]
+      },
+      "properties" : {
+        "FID" : 401,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 402,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737395729275789,
+          24.664815584875356
+        ]
+      },
+      "properties" : {
+        "FID" : 402,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 403,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737573813103211,
+          24.664823144057522
+        ]
+      },
+      "properties" : {
+        "FID" : 403,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 404,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737534008368392,
+          24.664976673037845
+        ]
+      },
+      "properties" : {
+        "FID" : 404,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 405,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737650964335174,
+          24.665109299053753
+        ]
+      },
+      "properties" : {
+        "FID" : 405,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 406,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737605990220715,
+          24.665267670092163
+        ]
+      },
+      "properties" : {
+        "FID" : 406,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 407,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737704562984383,
+          24.665395719634041
+        ]
+      },
+      "properties" : {
+        "FID" : 407,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 408,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737630711470388,
+          24.665544490079075
+        ]
+      },
+      "properties" : {
+        "FID" : 408,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 409,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737746416249479,
+          24.665632880418638
+        ]
+      },
+      "properties" : {
+        "FID" : 409,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 410,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737584105476778,
+          24.665727396214173
+        ]
+      },
+      "properties" : {
+        "FID" : 410,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 411,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737635475444115,
+          24.665897237977205
+        ]
+      },
+      "properties" : {
+        "FID" : 411,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 412,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737698720284577,
+          24.665735073083205
+        ]
+      },
+      "properties" : {
+        "FID" : 412,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 413,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73787581185379,
+          24.66576596390572
+        ]
+      },
+      "properties" : {
+        "FID" : 413,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 414,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737978230091628,
+          24.665839554717028
+        ]
+      },
+      "properties" : {
+        "FID" : 414,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 415,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737933805487756,
+          24.66594171054593
+        ]
+      },
+      "properties" : {
+        "FID" : 415,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 416,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737812728728926,
+          24.665940086425589
+        ]
+      },
+      "properties" : {
+        "FID" : 416,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 417,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738228056751751,
+          24.665926431671572
+        ]
+      },
+      "properties" : {
+        "FID" : 417,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 418,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738209640794402,
+          24.665774157381069
+        ]
+      },
+      "properties" : {
+        "FID" : 418,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 419,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738285404567122,
+          24.665812170571478
+        ]
+      },
+      "properties" : {
+        "FID" : 419,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 420,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738329546125264,
+          24.665689088915183
+        ]
+      },
+      "properties" : {
+        "FID" : 420,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 421,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738555706498367,
+          24.665719425316414
+        ]
+      },
+      "properties" : {
+        "FID" : 421,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 422,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738346548307611,
+          24.665494557181894
+        ]
+      },
+      "properties" : {
+        "FID" : 422,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 423,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738504254601636,
+          24.665543605072365
+        ]
+      },
+      "properties" : {
+        "FID" : 423,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 424,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738683486228226,
+          24.665490755166086
+        ]
+      },
+      "properties" : {
+        "FID" : 424,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 425,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738518995090431,
+          24.665423844949931
+        ]
+      },
+      "properties" : {
+        "FID" : 425,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 426,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738376998895198,
+          24.665326782297971
+        ]
+      },
+      "properties" : {
+        "FID" : 426,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 427,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738720438452923,
+          24.665319916992129
+        ]
+      },
+      "properties" : {
+        "FID" : 427,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 428,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738555987908271,
+          24.665255996200834
+        ]
+      },
+      "properties" : {
+        "FID" : 428,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 429,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738414557339297,
+          24.665200785027761
+        ]
+      },
+      "properties" : {
+        "FID" : 429,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 430,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738306000775978,
+          24.665157162201332
+        ]
+      },
+      "properties" : {
+        "FID" : 430,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 431,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738307031813981,
+          24.664991313825784
+        ]
+      },
+      "properties" : {
+        "FID" : 431,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 432,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738480528245027,
+          24.665046761244568
+        ]
+      },
+      "properties" : {
+        "FID" : 432,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 433,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738776150963432,
+          24.665133120557794
+        ]
+      },
+      "properties" : {
+        "FID" : 433,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 434,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738679127844286,
+          24.664926122275997
+        ]
+      },
+      "properties" : {
+        "FID" : 434,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 435,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73849773207661,
+          24.664867176401149
+        ]
+      },
+      "properties" : {
+        "FID" : 435,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 436,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738277469498243,
+          24.664837371350313
+        ]
+      },
+      "properties" : {
+        "FID" : 436,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 437,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738283236444808,
+          24.664683030260459
+        ]
+      },
+      "properties" : {
+        "FID" : 437,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 438,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738511301222097,
+          24.664709159446559
+        ]
+      },
+      "properties" : {
+        "FID" : 438,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 439,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738626060762947,
+          24.664776032927019
+        ]
+      },
+      "properties" : {
+        "FID" : 439,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 440,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738332474245873,
+          24.664549725578652
+        ]
+      },
+      "properties" : {
+        "FID" : 440,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 441,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738007145492816,
+          24.664589274041816
+        ]
+      },
+      "properties" : {
+        "FID" : 441,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 442,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737965952621387,
+          24.664446226137329
+        ]
+      },
+      "properties" : {
+        "FID" : 442,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 443,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737355426545193,
+          24.665704362077435
+        ]
+      },
+      "properties" : {
+        "FID" : 443,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 444,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737243962659925,
+          24.665590808937193
+        ]
+      },
+      "properties" : {
+        "FID" : 444,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 445,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737424147839917,
+          24.665560074599867
+        ]
+      },
+      "properties" : {
+        "FID" : 445,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 446,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737171511703544,
+          24.665458876769851
+        ]
+      },
+      "properties" : {
+        "FID" : 446,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 447,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737426329443529,
+          24.665430888716926
+        ]
+      },
+      "properties" : {
+        "FID" : 447,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 448,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737125619071065,
+          24.665258476664306
+        ]
+      },
+      "properties" : {
+        "FID" : 448,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 449,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737395896153103,
+          24.66521237528173
+        ]
+      },
+      "properties" : {
+        "FID" : 449,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 450,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737162742815912,
+          24.665100194287621
+        ]
+      },
+      "properties" : {
+        "FID" : 450,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 451,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737327419170612,
+          24.665083986171862
+        ]
+      },
+      "properties" : {
+        "FID" : 451,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 452,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737227151044941,
+          24.664927252987091
+        ]
+      },
+      "properties" : {
+        "FID" : 452,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 453,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736974855305519,
+          24.664851165688944
+        ]
+      },
+      "properties" : {
+        "FID" : 453,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 454,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736813668860002,
+          24.664835043764644
+        ]
+      },
+      "properties" : {
+        "FID" : 454,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 455,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736874439525124,
+          24.664974283424407
+        ]
+      },
+      "properties" : {
+        "FID" : 455,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 456,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736885002334247,
+          24.665175081912025
+        ]
+      },
+      "properties" : {
+        "FID" : 456,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 457,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736949356907324,
+          24.665579779308263
+        ]
+      },
+      "properties" : {
+        "FID" : 457,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 458,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737026362795064,
+          24.665758301787534
+        ]
+      },
+      "properties" : {
+        "FID" : 458,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 459,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737125081464548,
+          24.665800242523524
+        ]
+      },
+      "properties" : {
+        "FID" : 459,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 460,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736992631472873,
+          24.665877079906011
+        ]
+      },
+      "properties" : {
+        "FID" : 460,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 461,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737127829852348,
+          24.666512691297726
+        ]
+      },
+      "properties" : {
+        "FID" : 461,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 462,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737106313363363,
+          24.666373009219804
+        ]
+      },
+      "properties" : {
+        "FID" : 462,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 463,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737081016703634,
+          24.666244133190219
+        ]
+      },
+      "properties" : {
+        "FID" : 463,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 464,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737201545180277,
+          24.666156666728025
+        ]
+      },
+      "properties" : {
+        "FID" : 464,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 465,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737369034273023,
+          24.666057907183404
+        ]
+      },
+      "properties" : {
+        "FID" : 465,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 466,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737515198502877,
+          24.666124427329102
+        ]
+      },
+      "properties" : {
+        "FID" : 466,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 467,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737411680232753,
+          24.666308573156734
+        ]
+      },
+      "properties" : {
+        "FID" : 467,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 468,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737433681461518,
+          24.666484127854329
+        ]
+      },
+      "properties" : {
+        "FID" : 468,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 469,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73727308961179,
+          24.666609120298698
+        ]
+      },
+      "properties" : {
+        "FID" : 469,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 470,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737246242764485,
+          24.666365451793148
+        ]
+      },
+      "properties" : {
+        "FID" : 470,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 471,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737359195336332,
+          24.666201530635682
+        ]
+      },
+      "properties" : {
+        "FID" : 471,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 472,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734464806585549,
+          24.666663004936023
+        ]
+      },
+      "properties" : {
+        "FID" : 472,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 473,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734373172948146,
+          24.666855386400648
+        ]
+      },
+      "properties" : {
+        "FID" : 473,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 474,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73432328250734,
+          24.667037730416713
+        ]
+      },
+      "properties" : {
+        "FID" : 474,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 475,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734291708638708,
+          24.667248809895245
+        ]
+      },
+      "properties" : {
+        "FID" : 475,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 476,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734502118864725,
+          24.667324177169448
+        ]
+      },
+      "properties" : {
+        "FID" : 476,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 477,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734910304479641,
+          24.667265764196504
+        ]
+      },
+      "properties" : {
+        "FID" : 477,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 478,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734954685526347,
+          24.667402797170784
+        ]
+      },
+      "properties" : {
+        "FID" : 478,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 479,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735204887297378,
+          24.667032228922629
+        ]
+      },
+      "properties" : {
+        "FID" : 479,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 480,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734973996851835,
+          24.667136483765926
+        ]
+      },
+      "properties" : {
+        "FID" : 480,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 481,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735018142031933,
+          24.667013403112545
+        ]
+      },
+      "properties" : {
+        "FID" : 481,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 482,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735128035215219,
+          24.666913500746134
+        ]
+      },
+      "properties" : {
+        "FID" : 482,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 483,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735024166506442,
+          24.666732290077228
+        ]
+      },
+      "properties" : {
+        "FID" : 483,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 484,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734880915681785,
+          24.666784730517524
+        ]
+      },
+      "properties" : {
+        "FID" : 484,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 485,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734704226478826,
+          24.666783730150136
+        ]
+      },
+      "properties" : {
+        "FID" : 485,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 486,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734911572642197,
+          24.666631903334405
+        ]
+      },
+      "properties" : {
+        "FID" : 486,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 487,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735051672952501,
+          24.666588467868571
+        ]
+      },
+      "properties" : {
+        "FID" : 487,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 488,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734857902111401,
+          24.666533842873978
+        ]
+      },
+      "properties" : {
+        "FID" : 488,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 489,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734684645740273,
+          24.666544763204413
+        ]
+      },
+      "properties" : {
+        "FID" : 489,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 490,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73459507208279,
+          24.666453086569302
+        ]
+      },
+      "properties" : {
+        "FID" : 490,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 491,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734694506447894,
+          24.666305464755212
+        ]
+      },
+      "properties" : {
+        "FID" : 491,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 492,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734855644841858,
+          24.666366437091703
+        ]
+      },
+      "properties" : {
+        "FID" : 492,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 493,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735012343074054,
+          24.666340753816097
+        ]
+      },
+      "properties" : {
+        "FID" : 493,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 494,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734805044191525,
+          24.666253392823336
+        ]
+      },
+      "properties" : {
+        "FID" : 494,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 495,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734377750563731,
+          24.667418262329825
+        ]
+      },
+      "properties" : {
+        "FID" : 495,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 496,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734286218857179,
+          24.667424076421174
+        ]
+      },
+      "properties" : {
+        "FID" : 496,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 497,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734250057974684,
+          24.667654103293707
+        ]
+      },
+      "properties" : {
+        "FID" : 497,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 498,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734262879354539,
+          24.667828565712231
+        ]
+      },
+      "properties" : {
+        "FID" : 498,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 499,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734360521632887,
+          24.66769352170386
+        ]
+      },
+      "properties" : {
+        "FID" : 499,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 500,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734510369921772,
+          24.667742064147529
+        ]
+      },
+      "properties" : {
+        "FID" : 500,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 501,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734655951540688,
+          24.66786241067771
+        ]
+      },
+      "properties" : {
+        "FID" : 501,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 502,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734378313595684,
+          24.668042534886766
+        ]
+      },
+      "properties" : {
+        "FID" : 502,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 503,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734621750478361,
+          24.668276589754296
+        ]
+      },
+      "properties" : {
+        "FID" : 503,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 504,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734505310604618,
+          24.668182225736885
+        ]
+      },
+      "properties" : {
+        "FID" : 504,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 505,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734524919587805,
+          24.668277679894327
+        ]
+      },
+      "properties" : {
+        "FID" : 505,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 506,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734591635554885,
+          24.668372603709471
+        ]
+      },
+      "properties" : {
+        "FID" : 506,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 507,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734561391619572,
+          24.668459051617155
+        ]
+      },
+      "properties" : {
+        "FID" : 507,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 508,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734575444153016,
+          24.668530649589599
+        ]
+      },
+      "properties" : {
+        "FID" : 508,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 509,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73476383995456,
+          24.668526136608929
+        ]
+      },
+      "properties" : {
+        "FID" : 509,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 510,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734851852447761,
+          24.668453389436444
+        ]
+      },
+      "properties" : {
+        "FID" : 510,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 511,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734779676421134,
+          24.668341784102342
+        ]
+      },
+      "properties" : {
+        "FID" : 511,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 512,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734820023501456,
+          24.668616395163987
+        ]
+      },
+      "properties" : {
+        "FID" : 512,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 513,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73492968194504,
+          24.668596025417173
+        ]
+      },
+      "properties" : {
+        "FID" : 513,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 514,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734908658645374,
+          24.668201603145921
+        ]
+      },
+      "properties" : {
+        "FID" : 514,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 515,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735005420168818,
+          24.668389471499733
+        ]
+      },
+      "properties" : {
+        "FID" : 515,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 516,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735098758624282,
+          24.668517581516863
+        ]
+      },
+      "properties" : {
+        "FID" : 516,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 517,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735119925470379,
+          24.668340344559187
+        ]
+      },
+      "properties" : {
+        "FID" : 517,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 518,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735190360107204,
+          24.668322808217521
+        ]
+      },
+      "properties" : {
+        "FID" : 518,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 519,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735047330015604,
+          24.668197649719957
+        ]
+      },
+      "properties" : {
+        "FID" : 519,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 520,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735128136023633,
+          24.668172820991074
+        ]
+      },
+      "properties" : {
+        "FID" : 520,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 521,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735268802743306,
+          24.668510882713292
+        ]
+      },
+      "properties" : {
+        "FID" : 521,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 522,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735366117653427,
+          24.668545664747171
+        ]
+      },
+      "properties" : {
+        "FID" : 522,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 523,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735317268825675,
+          24.668417053809698
+        ]
+      },
+      "properties" : {
+        "FID" : 523,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 524,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73547244920357,
+          24.668472710882586
+        ]
+      },
+      "properties" : {
+        "FID" : 524,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 525,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735197360210599,
+          24.669210592455418
+        ]
+      },
+      "properties" : {
+        "FID" : 525,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 526,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.734924074816583,
+          24.669034279581638
+        ]
+      },
+      "properties" : {
+        "FID" : 526,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 527,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736074829079712,
+          24.668655002045462
+        ]
+      },
+      "properties" : {
+        "FID" : 527,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 528,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736182078549305,
+          24.668747076570078
+        ]
+      },
+      "properties" : {
+        "FID" : 528,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 529,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736349184496603,
+          24.668619620109276
+        ]
+      },
+      "properties" : {
+        "FID" : 529,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 530,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736143795420048,
+          24.668528651600081
+        ]
+      },
+      "properties" : {
+        "FID" : 530,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 531,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73616109979293,
+          24.668356241753695
+        ]
+      },
+      "properties" : {
+        "FID" : 531,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 532,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736297381587534,
+          24.668272186382367
+        ]
+      },
+      "properties" : {
+        "FID" : 532,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 533,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736505336450662,
+          24.668553279678555
+        ]
+      },
+      "properties" : {
+        "FID" : 533,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 534,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736691049464518,
+          24.668640881686816
+        ]
+      },
+      "properties" : {
+        "FID" : 534,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 535,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736716878855596,
+          24.668809217574946
+        ]
+      },
+      "properties" : {
+        "FID" : 535,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 536,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736707675205245,
+          24.668418250092149
+        ]
+      },
+      "properties" : {
+        "FID" : 536,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 537,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736748338563444,
+          24.668231225620023
+        ]
+      },
+      "properties" : {
+        "FID" : 537,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 538,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736553512376403,
+          24.668341055930117
+        ]
+      },
+      "properties" : {
+        "FID" : 538,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 539,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736636098300202,
+          24.668060275908037
+        ]
+      },
+      "properties" : {
+        "FID" : 539,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 540,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737125920212534,
+          24.66828078609079
+        ]
+      },
+      "properties" : {
+        "FID" : 540,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 541,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73708937670137,
+          24.668482115455198
+        ]
+      },
+      "properties" : {
+        "FID" : 541,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 542,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737293555402204,
+          24.668483401117385
+        ]
+      },
+      "properties" : {
+        "FID" : 542,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 543,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737306448261023,
+          24.668275162765877
+        ]
+      },
+      "properties" : {
+        "FID" : 543,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 544,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737544114404336,
+          24.668430346316573
+        ]
+      },
+      "properties" : {
+        "FID" : 544,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 545,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737545859924595,
+          24.668268875181703
+        ]
+      },
+      "properties" : {
+        "FID" : 545,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 546,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737823267525911,
+          24.668168875596677
+        ]
+      },
+      "properties" : {
+        "FID" : 546,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 547,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737413696524612,
+          24.668657849055478
+        ]
+      },
+      "properties" : {
+        "FID" : 547,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 548,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737196091693733,
+          24.668825341974642
+        ]
+      },
+      "properties" : {
+        "FID" : 548,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 549,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737174913792629,
+          24.668710770857214
+        ]
+      },
+      "properties" : {
+        "FID" : 549,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 550,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737017454350891,
+          24.668680255852202
+        ]
+      },
+      "properties" : {
+        "FID" : 550,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 551,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736976742811883,
+          24.668863693104136
+        ]
+      },
+      "properties" : {
+        "FID" : 551,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 552,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737052198283912,
+          24.669218035513513
+        ]
+      },
+      "properties" : {
+        "FID" : 552,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 553,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737276151490178,
+          24.669229861695467
+        ]
+      },
+      "properties" : {
+        "FID" : 553,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 554,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737509410854351,
+          24.669058604345139
+        ]
+      },
+      "properties" : {
+        "FID" : 554,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 555,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737413985407642,
+          24.668969985215689
+        ]
+      },
+      "properties" : {
+        "FID" : 555,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 556,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.7376835796763,
+          24.668896982601623
+        ]
+      },
+      "properties" : {
+        "FID" : 556,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 557,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737932201054775,
+          24.668700436652916
+        ]
+      },
+      "properties" : {
+        "FID" : 557,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 558,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73816817258988,
+          24.668439452410443
+        ]
+      },
+      "properties" : {
+        "FID" : 558,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 559,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738073474336062,
+          24.668114029987393
+        ]
+      },
+      "properties" : {
+        "FID" : 559,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 560,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738360671061656,
+          24.668157431413288
+        ]
+      },
+      "properties" : {
+        "FID" : 560,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 561,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738108368519775,
+          24.6677907333866
+        ]
+      },
+      "properties" : {
+        "FID" : 561,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 562,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738075510225833,
+          24.667683469736446
+        ]
+      },
+      "properties" : {
+        "FID" : 562,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 563,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73830954144286,
+          24.667860220005565
+        ]
+      },
+      "properties" : {
+        "FID" : 563,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 564,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738378359756531,
+          24.667723106734172
+        ]
+      },
+      "properties" : {
+        "FID" : 564,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 565,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.7385459477184,
+          24.667922133171906
+        ]
+      },
+      "properties" : {
+        "FID" : 565,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 566,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738722124563168,
+          24.667667204413373
+        ]
+      },
+      "properties" : {
+        "FID" : 566,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 567,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738645890797656,
+          24.667546079123714
+        ]
+      },
+      "properties" : {
+        "FID" : 567,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 568,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738448886087959,
+          24.667494484965061
+        ]
+      },
+      "properties" : {
+        "FID" : 568,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 569,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738267826063606,
+          24.667460649720933
+        ]
+      },
+      "properties" : {
+        "FID" : 569,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 570,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737919081987329,
+          24.667511225485395
+        ]
+      },
+      "properties" : {
+        "FID" : 570,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 571,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738234628469002,
+          24.6673282752405
+        ]
+      },
+      "properties" : {
+        "FID" : 571,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 572,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738489304264981,
+          24.667289523652865
+        ]
+      },
+      "properties" : {
+        "FID" : 572,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 573,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738319536481946,
+          24.667219682935993
+        ]
+      },
+      "properties" : {
+        "FID" : 573,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 574,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738481273737982,
+          24.666501491558051
+        ]
+      },
+      "properties" : {
+        "FID" : 574,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 575,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738706871921543,
+          24.666974330935712
+        ]
+      },
+      "properties" : {
+        "FID" : 575,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 576,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738714544656808,
+          24.666815782646506
+        ]
+      },
+      "properties" : {
+        "FID" : 576,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 577,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738562773353195,
+          24.666721820349004
+        ]
+      },
+      "properties" : {
+        "FID" : 577,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 578,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738515845109774,
+          24.666880811593913
+        ]
+      },
+      "properties" : {
+        "FID" : 578,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 579,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73896388886218,
+          24.666866785729411
+        ]
+      },
+      "properties" : {
+        "FID" : 579,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 580,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738811753712959,
+          24.66674591919049
+        ]
+      },
+      "properties" : {
+        "FID" : 580,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 581,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73872379191635,
+          24.666531643143287
+        ]
+      },
+      "properties" : {
+        "FID" : 581,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 582,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738627551670163,
+          24.66643107452245
+        ]
+      },
+      "properties" : {
+        "FID" : 582,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 583,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738472267266339,
+          24.666319212710217
+        ]
+      },
+      "properties" : {
+        "FID" : 583,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 584,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738945832714322,
+          24.666257061387629
+        ]
+      },
+      "properties" : {
+        "FID" : 584,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 585,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738307750821889,
+          24.666105202235919
+        ]
+      },
+      "properties" : {
+        "FID" : 585,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 586,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738500956980566,
+          24.666117971463173
+        ]
+      },
+      "properties" : {
+        "FID" : 586,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 587,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738480238836871,
+          24.666037479450186
+        ]
+      },
+      "properties" : {
+        "FID" : 587,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 588,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738658017751781,
+          24.666119188972953
+        ]
+      },
+      "properties" : {
+        "FID" : 588,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 589,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738713910948334,
+          24.665897309735747
+        ]
+      },
+      "properties" : {
+        "FID" : 589,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 590,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738997622489237,
+          24.666070508530183
+        ]
+      },
+      "properties" : {
+        "FID" : 590,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 591,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738973471172486,
+          24.665978095951839
+        ]
+      },
+      "properties" : {
+        "FID" : 591,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 592,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738910711306815,
+          24.665933956640881
+        ]
+      },
+      "properties" : {
+        "FID" : 592,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 593,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738970496870138,
+          24.66566120599996
+        ]
+      },
+      "properties" : {
+        "FID" : 593,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 594,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739071016565362,
+          24.665594294819812
+        ]
+      },
+      "properties" : {
+        "FID" : 594,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 595,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739159823248883,
+          24.665386993077529
+        ]
+      },
+      "properties" : {
+        "FID" : 595,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 596,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739167172066196,
+          24.665204529569646
+        ]
+      },
+      "properties" : {
+        "FID" : 596,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 597,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73908546109535,
+          24.664799131935418
+        ]
+      },
+      "properties" : {
+        "FID" : 597,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 598,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739167296632679,
+          24.665017297214884
+        ]
+      },
+      "properties" : {
+        "FID" : 598,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 599,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738959142694398,
+          24.665503769333522
+        ]
+      },
+      "properties" : {
+        "FID" : 599,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 600,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738996704906043,
+          24.665381187479365
+        ]
+      },
+      "properties" : {
+        "FID" : 600,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 601,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739030239928255,
+          24.665189937249313
+        ]
+      },
+      "properties" : {
+        "FID" : 601,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 602,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739011641992377,
+          24.66500489635683
+        ]
+      },
+      "properties" : {
+        "FID" : 602,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 603,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738965931242134,
+          24.664876250978317
+        ]
+      },
+      "properties" : {
+        "FID" : 603,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 604,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.738716278728809,
+          24.664488379499776
+        ]
+      },
+      "properties" : {
+        "FID" : 604,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 605,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73881151752623,
+          24.664563366337298
+        ]
+      },
+      "properties" : {
+        "FID" : 605,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 606,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73884906680285,
+          24.664669141870153
+        ]
+      },
+      "properties" : {
+        "FID" : 606,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 607,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.739062088444562,
+          24.664627989102598
+        ]
+      },
+      "properties" : {
+        "FID" : 607,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 608,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735726110117284,
+          24.667120867938308
+        ]
+      },
+      "properties" : {
+        "FID" : 608,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 609,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.735988734141323,
+          24.667089206563933
+        ]
+      },
+      "properties" : {
+        "FID" : 609,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 610,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736635569688907,
+          24.669052940245525
+        ]
+      },
+      "properties" : {
+        "FID" : 610,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 611,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73651812701096,
+          24.668884440999634
+        ]
+      },
+      "properties" : {
+        "FID" : 611,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 612,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736468012882007,
+          24.669050045025742
+        ]
+      },
+      "properties" : {
+        "FID" : 612,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 613,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736490789243682,
+          24.669186125057465
+        ]
+      },
+      "properties" : {
+        "FID" : 613,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 614,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736659595527897,
+          24.668738616549504
+        ]
+      },
+      "properties" : {
+        "FID" : 614,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 615,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736601104425567,
+          24.668593849960526
+        ]
+      },
+      "properties" : {
+        "FID" : 615,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 616,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.73681095969782,
+          24.668627840941237
+        ]
+      },
+      "properties" : {
+        "FID" : 616,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 617,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736545290741148,
+          24.668161657647573
+        ]
+      },
+      "properties" : {
+        "FID" : 617,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 618,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736846733006296,
+          24.668436315060955
+        ]
+      },
+      "properties" : {
+        "FID" : 618,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 619,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736915755936067,
+          24.668217278523986
+        ]
+      },
+      "properties" : {
+        "FID" : 619,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 620,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.736747950569018,
+          24.668147413969766
+        ]
+      },
+      "properties" : {
+        "FID" : 620,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 621,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737532199119613,
+          24.668743117644542
+        ]
+      },
+      "properties" : {
+        "FID" : 621,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 622,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737607777864589,
+          24.668602579909908
+        ]
+      },
+      "properties" : {
+        "FID" : 622,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 623,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737828367306605,
+          24.668384823382123
+        ]
+      },
+      "properties" : {
+        "FID" : 623,
+        "FID_1" : 0
+      }
+    },
+    {
+      "type" : "Feature",
+      "id" : 624,
+      "geometry" : {
+        "type" : "Point",
+        "coordinates" : [
+          46.737981775288411,
+          24.668239437051021
+        ]
+      },
+      "properties" : {
+        "FID" : 624,
+        "FID_1" : 0
+      }
+    }
+  ]
+}
